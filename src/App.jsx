@@ -237,7 +237,7 @@ export default function App() {
         </div>
       )}
 
-      {activeTab === 'xammunition' && <Xammunition />}
+      {activeTab === 'xammunition' && <Xammunition onBack={() => setActiveTab('crucible')} />}
     </AppShell>
   )
 }

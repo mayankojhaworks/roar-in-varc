@@ -1,12 +1,12 @@
 import GlobalHeader from './GlobalHeader'
 
 export default function AppShell({ activeTab, onTabChange, children }) {
-  const isSmurfs = activeTab === 'quants-smurfs'
+  const hideHeader = activeTab === 'quants-smurfs' || activeTab === 'xammunition'
   return (
     <>
       <style>{`
         /* --- Global Setup --- */
-        /* Hide ROAR chrome over two seconds when opening Quants Smurfs. */
+        /* Hide ROAR chrome over two seconds when opening a practice workspace. */
         .roar-header-curtain {
           display: grid;
           grid-template-rows: 1fr;
@@ -134,9 +134,9 @@ export default function AppShell({ activeTab, onTabChange, children }) {
       `}</style>
 
       <div style={{ height: '100vh', width: '100vw', display: 'flex', flexDirection: 'column', padding: '15px', boxSizing: 'border-box' }}>
-        <div style={{ maxWidth: '1500px', width: '100%', margin: '0 auto', display: 'flex', flexDirection: 'column', height: '100%', gap: isSmurfs ? '0px' : '15px', transition: 'gap 2s ease' }}>
+        <div style={{ maxWidth: '1500px', width: '100%', margin: '0 auto', display: 'flex', flexDirection: 'column', height: '100%', gap: hideHeader ? '0px' : '15px', transition: 'gap 2s ease' }}>
           
-          <div className={`roar-header-curtain${isSmurfs ? ' is-hidden' : ''}`} aria-hidden={isSmurfs} inert={isSmurfs}>
+          <div className={`roar-header-curtain${hideHeader ? ' is-hidden' : ''}`} aria-hidden={hideHeader} inert={hideHeader}>
             <div className="roar-header-inner">
               <GlobalHeader activeTab={activeTab} onTabChange={onTabChange} />
             </div>

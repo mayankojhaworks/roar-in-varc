@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect, useState } from 'react'
+import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import { useLocalStorage } from '../../hooks/useLocalStorage'
 import crSource from '../../../content/raw/cr.txt?raw'
 import campusPhoto from './xlri-campus.webp'
@@ -130,7 +130,8 @@ function SessionHistory({ records, onSelect, exams, onReview }) {
   )
 }
 
-export default function Xammunition() {
+export default function Xammunition({ onBack }) {
+  const backButton = useRef(null)
   const [tab, setTab] = useState('rc')
   const [today, setToday] = useState(indiaDate)
   const [selectedDay, setSelectedDay] = useState(null)
@@ -140,6 +141,7 @@ export default function Xammunition() {
   const day = selectedDay ?? today
 
   useEffect(() => {
+    backButton.current?.focus({ preventScroll: true })
     const refresh = () => setToday(indiaDate())
     const id = window.setInterval(refresh, 1000)
     window.addEventListener('focus', refresh)
@@ -162,39 +164,44 @@ export default function Xammunition() {
   }
 
   return (
-    <div className="xam-page">
-      <div className="xam-wrap">
-        <header className="xam-hero">
-          <img src={campusPhoto} alt="" width="1600" height="542" />
-          <div className="xam-kicker">XAT practice</div>
-          <h1>Xammunition</h1>
-          <p>Practise XAT past papers, or work through the daily reading comprehension and critical reasoning sets from GMAT Club.</p>
-          <div className="xam-countdown">
-            <strong>{examCountdown(today)}</strong>
-            <span>XAT 2027 · <time dateTime="2027-01-03T14:00:00+05:30">3 January 2027, 2 pm IST</time></span>
-          </div>
-        </header>
-        <nav className="xam-nav" aria-label="Xammunition sections">
-          {tabs.map(([id, label]) => <button type="button" key={id} aria-pressed={tab === id} onClick={() => {
-            setTab(id)
-            setExamReview(null)
-            if (id === 'cr') setSelectedDay(null)
-          }}>{label}</button>)}
-        </nav>
-        <Suspense fallback={<p className="xam-panel" role="status">Loading practice…</p>}>
-        {tab === 'xat' && <XatPractice onComplete={(session) => setExams((previous) => [session, ...previous])} />}
-        {tab === 'rc' && <RcPractice today={today} />}
-        {tab === 'cr' && <CrPractice day={day} today={today} responses={records[day] ?? {}} onMark={mark} onToday={() => setSelectedDay(null)} />}
-        {tab === 'history' && (examReview
-          ? <XatReview session={examReview} onBack={() => setExamReview(null)} />
-          : <SessionHistory records={records} exams={exams} onReview={setExamReview}
-              onSelect={(date) => { setSelectedDay(date); setTab('cr') }} />)}
-        </Suspense>
-        <p className="xam-credit">
-          <a href="https://commons.wikimedia.org/wiki/File:Xlri_Campus,_Jamshedpur.jpg" target="_blank" rel="noopener noreferrer">XLRI Jamshedpur campus photo by Shahbaz26</a>
-          {' · '}<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> · Cropped in display
-        </p>
+    <section className="xam-workspace" aria-label="Xammunition">
+      <div className="xam-workspace-bar">
+        <button type="button" ref={backButton} onClick={onBack}>Back to Roar in VARC</button>
       </div>
-    </div>
+      <div className="xam-page">
+        <div className="xam-wrap">
+          <header className="xam-hero">
+            <img src={campusPhoto} alt="" width="1600" height="542" />
+            <div className="xam-kicker">XAT practice</div>
+            <h1>Xammunition</h1>
+            <p>Practise XAT past papers, or work through the daily reading comprehension and critical reasoning sets from GMAT Club.</p>
+            <div className="xam-countdown">
+              <strong>{examCountdown(today)}</strong>
+              <span>XAT 2027 · <time dateTime="2027-01-03T14:00:00+05:30">3 January 2027, 2 pm IST</time></span>
+            </div>
+          </header>
+          <nav className="xam-nav" aria-label="Xammunition sections">
+            {tabs.map(([id, label]) => <button type="button" key={id} aria-pressed={tab === id} onClick={() => {
+              setTab(id)
+              setExamReview(null)
+              if (id === 'cr') setSelectedDay(null)
+            }}>{label}</button>)}
+          </nav>
+          <Suspense fallback={<p className="xam-panel" role="status">Loading practice…</p>}>
+          {tab === 'xat' && <XatPractice onComplete={(session) => setExams((previous) => [session, ...previous])} />}
+          {tab === 'rc' && <RcPractice today={today} />}
+          {tab === 'cr' && <CrPractice day={day} today={today} responses={records[day] ?? {}} onMark={mark} onToday={() => setSelectedDay(null)} />}
+          {tab === 'history' && (examReview
+            ? <XatReview session={examReview} onBack={() => setExamReview(null)} />
+            : <SessionHistory records={records} exams={exams} onReview={setExamReview}
+                onSelect={(date) => { setSelectedDay(date); setTab('cr') }} />)}
+          </Suspense>
+          <p className="xam-credit">
+            <a href="https://commons.wikimedia.org/wiki/File:Xlri_Campus,_Jamshedpur.jpg" target="_blank" rel="noopener noreferrer">XLRI Jamshedpur campus photo by Shahbaz26</a>
+            {' · '}<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> · Cropped in display
+          </p>
+        </div>
+      </div>
+    </section>
   )
 }
