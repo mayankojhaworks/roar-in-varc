@@ -79,6 +79,15 @@
 
 .xam-kicker { color: #e4f49f; font-size: .8rem; font-weight: 750; letter-spacing: .14em; text-transform: uppercase; }
 .xam-hero h1 { font: 500 clamp(2.3rem, 6vw, 4.75rem)/1.13 Georgia, serif; letter-spacing: -.06em; margin: 7px 0 9px; overflow-wrap: anywhere; }
+.xam-byline {
+  display: inline-block;
+  color: #e0eddd;
+  font: 550 clamp(1rem, 2.5vw, 1.45rem)/1.25 system-ui, sans-serif;
+  letter-spacing: normal;
+  white-space: nowrap;
+}
+.xam-byline a { text-decoration: underline; text-underline-offset: .18em; }
+.xam-byline a:hover { color: #e4f49f; }
 .xam-hero p { color: #e0eddd; max-width: 35rem; }
 .xam-countdown {
   display: inline-flex;

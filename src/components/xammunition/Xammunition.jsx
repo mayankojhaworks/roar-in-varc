@@ -1,5 +1,6 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import { useLocalStorage } from '../../hooks/useLocalStorage'
+import { HEADER_CTA_HREF } from '../../utils/constants'
 import crSource from '../../../content/raw/cr.txt?raw'
 import campusPhoto from './xlri-campus.webp'
 import rcPassages from './gmat-rc.json'
@@ -172,8 +173,11 @@ export default function Xammunition({ onBack }) {
         <div className="xam-wrap">
           <header className="xam-hero">
             <img src={campusPhoto} alt="" width="1600" height="542" />
-            <div className="xam-kicker">XAT practice</div>
-            <h1>Xammunition</h1>
+            <div className="xam-kicker">XAT VALR AND DM PRACTICE</div>
+            <h1>
+              Xammunition{' '}
+              <span className="xam-byline">by <a href={HEADER_CTA_HREF} target="_blank" rel="noopener noreferrer">Mayank</a></span>
+            </h1>
             <p>Practise XAT past papers, or work through the daily reading comprehension and critical reasoning sets from GMAT Club.</p>
             <div className="xam-countdown">
               <strong>{examCountdown(today)}</strong>
