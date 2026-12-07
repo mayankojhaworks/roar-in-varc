@@ -1,10 +1,11 @@
-import { lazy, Suspense, useEffect, useRef, useState } from 'react'
+import { lazy, Suspense, useEffect, useState } from 'react'
 import { useLocalStorage } from '../../hooks/useLocalStorage'
 import { HEADER_CTA_HREF } from '../../utils/constants'
 import crSource from '../../../content/raw/cr.txt?raw'
 import campusPhoto from './xlri-campus.webp'
-import rcPassages from './gmat-rc.json'
-import { DAILY_RC_COUNT, dailyQuestions, examCountdown, formatDay, indiaDate, OUTCOMES, parseCrLinks, scoreDay } from './practice'
+import PreparationMirror from './PreparationMirror'
+import RcPractice from './RcPractice'
+import { dailyQuestions, examCountdown, formatDay, indiaDate, OUTCOMES, parseCrLinks, rcScore, scoreDay } from './practice'
 import './xammunition.css'
 import './dm-practice.css'
 
@@ -17,32 +18,6 @@ const tabs = [
   ['cr', 'GMAT Club CR'],
   ['history', 'Session history'],
 ]
-
-function RcPractice({ today }) {
-  const passages = dailyQuestions(rcPassages, today, DAILY_RC_COUNT)
-
-  return (
-    <section className="xam-panel xam-rc-panel" aria-labelledby="xam-rc-title">
-      <div className="xam-heading">
-        <div>
-          <h2 id="xam-rc-title">GMAT Club RC</h2>
-          <p>{passages.length} passages for <time dateTime={today}>{formatDay(today)}</time>. A new set starts at midnight IST.</p>
-        </div>
-      </div>
-      <ul className="xam-rc-grid">
-        {passages.map(({ id, title, url }) => (
-          <li key={id}>
-            <a href={url} target="_blank" rel="noopener noreferrer">
-              <span>{title}</span>
-              <span aria-hidden="true" className="xam-external">↗︎</span>
-              <span className="xam-rc-sr"> (opens in a new tab)</span>
-            </a>
-          </li>
-        ))}
-      </ul>
-    </section>
-  )
-}
 
 function DayMetrics({ score }) {
   return (
@@ -94,14 +69,17 @@ function CrPractice({ day, today, responses, onMark, onToday }) {
   )
 }
 
-function SessionHistory({ records, onSelect, exams, onReview }) {
-  const days = Object.keys(records).sort().reverse()
+function SessionHistory({ records, rcRecords, onSelect, onSelectRc, exams, onReview }) {
+  const days = [
+    ...Object.keys(records).map((day) => ({ day, type: 'CR', score: scoreDay(records[day]) })),
+    ...Object.keys(rcRecords).map((day) => ({ day, type: 'RC', score: rcScore(rcRecords[day]) })),
+  ].sort((a, b) => b.day.localeCompare(a.day))
   return (
     <section className="xam-panel" aria-labelledby="xam-history-title">
       <div className="xam-heading">
         <div>
           <h2 id="xam-history-title">Session history</h2>
-          <p>Review your XAT practice sessions and daily GMAT Club CR records.</p>
+          <p>Review your XAT practice sessions and daily GMAT Club RC and CR results.</p>
         </div>
       </div>
       {exams.length > 0 && <ul className="xam-days">
@@ -116,33 +94,33 @@ function SessionHistory({ records, onSelect, exams, onReview }) {
       </ul>}
       {days.length ? (
         <ul className="xam-days">
-          {days.map((day) => {
-            const score = scoreDay(records[day])
-            return (
-              <li key={day}>
-                <div><strong><time dateTime={day}>{formatDay(day)}</time></strong><p>{score.marked} marked · {score.accuracy} accuracy</p></div>
-                <button type="button" onClick={() => onSelect(day)}>Review day</button>
-              </li>
-            )
-          })}
+          {days.map(({ day, type, score }) => (
+            <li key={type + day}>
+              <div><strong>GMAT Club {type} · <time dateTime={day}>{formatDay(day)}</time></strong>
+                <p>{type === 'RC' ? score.count + ' passages logged' : score.marked + ' questions marked'} · {score.accuracy} accuracy</p>
+              </div>
+              <button type="button" onClick={() => (type === 'RC' ? onSelectRc : onSelect)(day)}>Review {type} day</button>
+            </li>
+          ))}
         </ul>
-      ) : !exams.length && <p className="xam-empty">Complete an XAT session or mark a CR question to start your history.</p>}
+      ) : !exams.length && <p className="xam-empty">Complete an XAT session or log a GMAT Club result to start your history.</p>}
     </section>
   )
 }
 
 export default function Xammunition({ onBack }) {
-  const backButton = useRef(null)
   const [tab, setTab] = useState('rc')
   const [today, setToday] = useState(indiaDate)
   const [selectedDay, setSelectedDay] = useState(null)
+  const [selectedRcDay, setSelectedRcDay] = useState(null)
+  const [rcRecords, setRcRecords] = useLocalStorage('roar-xammunition-gmat-rc-v1', {})
   const [records, setRecords] = useLocalStorage('roar-xammunition-gmat-cr-v1', {})
   const [exams, setExams] = useLocalStorage('roar-xammunition-dm-history-v1', [])
   const [examReview, setExamReview] = useState(null)
   const day = selectedDay ?? today
+  const rcDay = selectedRcDay ?? today
 
   useEffect(() => {
-    backButton.current?.focus({ preventScroll: true })
     const refresh = () => setToday(indiaDate())
     const id = window.setInterval(refresh, 1000)
     window.addEventListener('focus', refresh)
@@ -151,6 +129,10 @@ export default function Xammunition({ onBack }) {
       window.removeEventListener('focus', refresh)
     }
   }, [])
+
+  function saveRc(date, id, result) {
+    setRcRecords((previous) => ({ ...previous, [date]: { ...previous[date], [id]: result } }))
+  }
 
   function mark(id, outcome) {
     setRecords((previous) => {
@@ -167,18 +149,20 @@ export default function Xammunition({ onBack }) {
   return (
     <section className="xam-workspace" aria-label="Xammunition">
       <div className="xam-workspace-bar">
-        <button type="button" ref={backButton} onClick={onBack}>Back to Roar in VARC</button>
+        <button type="button" onClick={onBack}>Back to Roar in VARC</button>
+        <PreparationMirror exams={exams} crRecords={records} rcRecords={rcRecords} />
       </div>
       <div className="xam-page">
         <div className="xam-wrap">
           <header className="xam-hero">
             <img src={campusPhoto} alt="" width="1600" height="542" />
-            <div className="xam-kicker">XAT VALR AND DM PRACTICE</div>
-            <h1>
-              Xammunition{' '}
-              <span className="xam-byline">by <a href={HEADER_CTA_HREF} target="_blank" rel="noopener noreferrer">Mayank</a></span>
-            </h1>
-            <p>Practise XAT past papers, or work through the daily reading comprehension and critical reasoning sets from GMAT Club.</p>
+            <div className="xam-wordmark">
+              <div className="xam-kicker">XAT VALR AND DM PRACTICE</div>
+              <h1>
+                Xammunition{' '}
+                <span className="xam-byline">by <a href={HEADER_CTA_HREF} target="_blank" rel="noopener noreferrer">Mayank</a></span>
+              </h1>
+            </div>
             <div className="xam-countdown">
               <strong>{examCountdown(today)}</strong>
               <span>XAT 2027 · <time dateTime="2027-01-03T14:00:00+05:30">3 January 2027, 2 pm IST</time></span>
@@ -189,15 +173,17 @@ export default function Xammunition({ onBack }) {
               setTab(id)
               setExamReview(null)
               if (id === 'cr') setSelectedDay(null)
+              if (id === 'rc') setSelectedRcDay(null)
             }}>{label}</button>)}
           </nav>
           <Suspense fallback={<p className="xam-panel" role="status">Loading practice…</p>}>
           {tab === 'xat' && <XatPractice onComplete={(session) => setExams((previous) => [session, ...previous])} />}
-          {tab === 'rc' && <RcPractice today={today} />}
+          {tab === 'rc' && <RcPractice day={rcDay} today={today} results={rcRecords[rcDay] ?? {}} onSave={saveRc} onToday={() => setSelectedRcDay(null)} />}
           {tab === 'cr' && <CrPractice day={day} today={today} responses={records[day] ?? {}} onMark={mark} onToday={() => setSelectedDay(null)} />}
           {tab === 'history' && (examReview
             ? <XatReview session={examReview} onBack={() => setExamReview(null)} />
-            : <SessionHistory records={records} exams={exams} onReview={setExamReview}
+            : <SessionHistory records={records} rcRecords={rcRecords} exams={exams} onReview={setExamReview}
+                onSelectRc={(date) => { setSelectedRcDay(date); setTab('rc') }}
                 onSelect={(date) => { setSelectedDay(date); setTab('cr') }} />)}
           </Suspense>
           <p className="xam-credit">

@@ -40,6 +40,34 @@ function scoreQuestions(questions, answers) {
   return { correct, wrong, skipped: questions.length - correct - wrong, score: correct - 0.25 * wrong }
 }
 
+function sessionTiming(questions, run) {
+  const timing = {}
+  const rcSets = new Map()
+  const add = (type, seconds) => {
+    if (!seconds) return
+    const previous = timing[type] ?? { count: 0, seconds: 0 }
+    timing[type] = { count: previous.count + 1, seconds: previous.seconds + seconds }
+  }
+  for (const question of questions) {
+    const { set, id } = question
+    const seconds = run.times[id] ?? 0
+    if (set.category === 'Reading Comprehension') {
+      add('rcQuestion', seconds)
+      if (run.answers[id]) {
+        const passage = rcSets.get(set.id) ?? { answered: 0, seconds: 0, total: set.questions.length }
+        passage.answered++
+        passage.seconds += seconds
+        rcSets.set(set.id, passage)
+      }
+    } else if (set.section !== 'VALR') add('dmQuestion', seconds)
+    else if (!set.passage.length) add('standalone', seconds)
+  }
+  for (const { answered, total, seconds } of rcSets.values()) {
+    if (answered === total) add('rcPassage', seconds)
+  }
+  return timing
+}
+
 function Paragraphs({ lines, verse = false }) {
   if (verse) return <div className="xam-valr-poem">{lines.join('\n')}</div>
   const blocks = []
@@ -282,7 +310,7 @@ export default function XatPractice({ onComplete }) {
     const final = account(saved, Date.now())
     const completed = {
       ids: final.ids, answers: final.answers, times: final.times, elapsed: final.elapsed,
-      label: sessionLabel(questions),
+      label: sessionLabel(questions), timing: sessionTiming(questions, final),
       expired: expired || Boolean(final.limit && final.elapsed >= final.limit),
       completedAt: new Date().toISOString(), ...scoreQuestions(questions, final.answers),
     }

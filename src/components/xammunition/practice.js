@@ -61,3 +61,10 @@ export function scoreDay(responses) {
     accuracy: attempted ? Math.round(correct / attempted * 100) + '%' : '—',
   }
 }
+
+export function rcScore(records) {
+  const passages = Object.values(records)
+  const correct = passages.reduce((sum, result) => sum + result.correct, 0)
+  const total = passages.reduce((sum, result) => sum + result.total, 0)
+  return { count: passages.length, correct, total, accuracy: total ? Math.round(correct / total * 100) + '%' : '—' }
+}
