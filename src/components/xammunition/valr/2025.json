@@ -1,0 +1,952 @@
+[
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 1,
+        "body": [
+          "Read the following sentences carefully.",
+          "A. There are less cars on the road today.\nB. She is nicer than her sister.\nC. I have been here from Monday.\nD. I know how to swim.\nE. She is the girl that won the case competition.\nF. The media are divided on the issue.",
+          "Which of the following options contains only grammatically CORRECT sentences?"
+        ],
+        "options": [
+          [
+            "B, C & E"
+          ],
+          [
+            "A, D & E"
+          ],
+          [
+            "D, E & F"
+          ],
+          [
+            "A, D & F"
+          ],
+          [
+            "B, D & F"
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "The intended combination is B, D and F. There is a genuine ambiguity in this question because sentence E is also grammatical in standard English.",
+          "Sentence A uses “less” with individually countable cars. The expected formal comparative here is “fewer cars.” Sentence B correctly uses “nicer,” the comparative of “nice,” followed by “than.”",
+          "Sentence C describes a stay that began on Monday and continues into the present. The natural expression is “I have been here since Monday.” Sentence D correctly uses “know how to” followed by the base form of the verb to express an ability.",
+          "Sentence E uses “that” to introduce a defining relative clause identifying which girl is meant. English permits both “the girl who won” and “the girl that won.” Sentence F uses plural agreement with “the media,” understood as a number of outlets or voices. “The media are divided” is standard.",
+          "Options A, B and D each contain sentence A or C. Option E gives the intended three sentences. However, option C also contains only grammatical sentences, D, E and F. The wording of the question therefore allows both C and E."
+        ]
+      }
+    ],
+    "category": "Grammar",
+    "id": "2025-valr-1",
+    "year": 2025,
+    "section": "VALR",
+    "title": "Question 1"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 2,
+        "body": [
+          "Read the following sentences carefully.",
+          "A. The dean asked for additional funding.\nB. The boss discussed about the new project with his team.",
+          "C. Radhika is good in data interpretation.\nD. Neil is transitioning into a new phase of life.\nE. Rajat emphasized on the need for consistency in XAT preparation.\nF. This car is superior to the previous one in terms of efficiency.",
+          "Which of the following options contains only grammatically CORRECT sentences?"
+        ],
+        "options": [
+          [
+            "A, D & F"
+          ],
+          [
+            "A, B & C"
+          ],
+          [
+            "B, C & F"
+          ],
+          [
+            "C, E & F"
+          ],
+          [
+            "B, C & D"
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "The correct combination is A, D and F. The question tests how particular verbs and adjectives connect to the words that follow them.",
+          "Sentence A is correct. “Ask for” means to request something, so “asked for additional funding” is idiomatic. Sentence B is incorrect. “Discuss” takes the subject of the discussion as its direct object. The boss “discussed the new project with his team.” A noun such as “discussion” would allow “about.”",
+          "In sentence C, Radhika’s ability to perform a task is at issue. The standard expression for that meaning is “good at data interpretation.” Sentence D correctly uses “transitioning into” for movement from one phase of life to another.",
+          "Sentence E needs “emphasized the need.” The noun takes a different construction, as in “placed emphasis on the need.” Sentence F correctly uses “superior to” when comparing two cars. Option A contains all three accepted sentences. Options B, C and E contain sentence B, while option D contains both C and E."
+        ]
+      }
+    ],
+    "category": "Grammar",
+    "id": "2025-valr-2",
+    "year": 2025,
+    "section": "VALR",
+    "title": "Question 2"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 3,
+        "body": [
+          "Read the following sentences carefully.",
+          "When each_________________ generation grows up, it looks down on the next as if we all forget\nwhat it feels like to be______________. When most____________ think about their own youthful\nindiscretions they do so with a wink and a laugh. But when the same people think about those in\ntoday’s generation doing something similar, they _________________sound the alarm about a\ndecline in morality in next generation.",
+          "From the options below, choose the one that meaningfully fills up the blanks."
+        ],
+        "options": [
+          [
+            "preceding, succeeding, folks, cautiously"
+          ],
+          [
+            "young, young, seniors, carefully"
+          ],
+          [
+            "successive, young, adults, hypocritically"
+          ],
+          [
+            "succeeding, next, people, naturally"
+          ],
+          [
+            "old, older, youngsters, sincerely"
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "Option C completes the passage with “successive, young, adults, hypocritically.” The sharpest clue comes at the end. The same people laugh at their own past misbehaviour and treat similar conduct by young people today as a sign of moral decline. “Hypocritically” names that double standard.",
+          "“Each successive generation” establishes a pattern repeated over time. What people forget as they grow older is what it feels like to be “young.” “Adults” then supplies the group old enough to look back on its own youthful indiscretions.",
+          "In A, “what it feels like to be succeeding” changes the subject to success, and “cautiously” misses the double standard. In B, “seniors” could look back on their youth, but “carefully” gives no sense of their inconsistent judgement. In D, “to be next” leaves the comparison unexplained. In E, “older” reverses what the passage says people forget, and “sincerely” does not capture the irony."
+        ]
+      }
+    ],
+    "category": "Fill in the Blanks",
+    "id": "2025-valr-3",
+    "year": 2025,
+    "section": "VALR",
+    "title": "Question 3"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 4,
+        "body": [
+          "Read the following statement carefully.",
+          "A. Whatever that might be on Europa—far from the Sun, and beneath kilometres of ice—it will\nnot be sunlight.\nB. The final ingredient for a habitable world is a source of energy for life to exploit.\nC. On Earth almost every living thing ultimately depends on photosynthesis for its energy,\nincluding the rich ecosystems in the ocean depths, discovered in the 1980s and which helped\nthe idea of life on Europa gain a foothold.\nD. Their inhabitants do not benefit from sunlight directly, but their metabolisms are powered by\nchemicals created in the photosynthesising, oxygen-rich surface oceans far above.\nE. That is a bit of a problem.",
+          "Fill in the blanks meaningfully, in the above statement, from the following options."
+        ],
+        "options": [
+          [
+            "E, D, B, C, A"
+          ],
+          [
+            "B, A, E, C, D"
+          ],
+          [
+            "C, E, B, A, D"
+          ],
+          [
+            "D, E, C, B, A"
+          ],
+          [
+            "A, B, E, D, C"
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "Option B gives the order B, A, E, C, D. Begin with the two references that fix the sequence. B introduces the need for a source of energy. “Whatever that might be” in A refers to this source and rules out sunlight on Europa. E then calls this absence of sunlight “a bit of a problem.” At this point the reader has a reason to ask why sunlight matters so much.",
+          "C answers that question by turning to Earth. Even ecosystems deep in the ocean depend ultimately on photosynthesis. D follows C because “Their inhabitants” refers to the inhabitants of those deep-sea ecosystems. D explains the apparent puzzle. Sunlight never reaches the organisms directly, but chemical products from the sunlit surface sustain them.",
+          "Options A and D open with E or D before the relevant reference has been supplied. Option C places E before the difficulty on Europa has been identified and separates C from D. Option E opens with A before the energy source in B has been introduced and reverses C and D."
+        ]
+      }
+    ],
+    "category": "Para Jumble",
+    "id": "2025-valr-4",
+    "year": 2025,
+    "section": "VALR",
+    "title": "Question 4"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 5,
+        "body": [
+          "Read the following statements and answer the question that follows.",
+          "Employees complaining about mundane tasks are often ignored. There is a listlessness that\nsettles around them. A bored employee may continue to produce good results, but that can also\nbe because the tasks are repetitive, and the outcomes are expected.",
+          "Which of the following options can be BEST inferred from the passage?"
+        ],
+        "options": [
+          [
+            "Good performance makes organizations overlook their employees’ state of\nmind."
+          ],
+          [
+            "A bored employee must be a bad performer for the organization to take notice."
+          ],
+          [
+            "Boredom is a serious problem that needs immediate attention."
+          ],
+          [
+            "Mundane tasks create listlessness around good performers."
+          ],
+          [
+            "Listlessness settles around good performers who are bored."
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "Option A best explains why the complaints go unheard. The passage gives two facts that appear to pull in different directions. Employees describe their work as dull, yet their results can remain good. Repetitive tasks with predictable outcomes explain how both can be true. An organisation looking at the results can therefore miss how an employee feels about the work.",
+          "Option B turns this possible explanation into a necessary condition. We are never told that a fall in performance is the only way to attract attention. Option C recommends immediate action, whereas the passage describes a problem without assigning it a degree of urgency.",
+          "D and E are tempting because both repeat “listlessness.” In the passage, “them” refers to employees complaining about mundane tasks. Only afterwards does the author say that a bored employee may continue to perform well. Neither statement establishes a general claim about good performers as a group. A connects the observations and draws the stronger inference."
+        ]
+      }
+    ],
+    "category": "Critical Reasoning",
+    "id": "2025-valr-5",
+    "year": 2025,
+    "section": "VALR",
+    "title": "Question 5"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 6,
+        "body": [
+          "Read the following paragraph and answer the question that follows.",
+          "No man knows how bad he is till he has tried very hard to be good. A silly idea is current that\ngood people do not know what temptation means. This is an obvious lie. Only those who try to\nresist temptation know how strong it is. After all, you find out the strength of the German army\nby fighting against it, not by giving in. You find out the strength of a wind by trying to walk against\nit, not by lying down. A man who gives in to temptation after five minutes simply does not know\nwhat it would have been like an hour later. That is why bad people, in one sense, know very little\nabout badness — they have lived a sheltered life by always giving in.",
+          "Which of the following options can be BEST concluded from the passage?"
+        ],
+        "options": [
+          [
+            "Unless we are put to test for our beliefs, we do not know what our true beliefs\nare."
+          ],
+          [
+            "To claim to know anything we must apply it in a situation and then judge\nourselves."
+          ],
+          [
+            "Most of the population does not know what being bad or being good actually is."
+          ],
+          [
+            "To claim to be good people, we should know what temptation means."
+          ],
+          [
+            "How we label ourselves depends entirely on how much we have fought for that\nlabel."
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "Option A draws the closest parallel to the author’s argument. A person who gives in after five minutes knows what the first five minutes felt like. That person has no basis for saying how strong the temptation would have become after an hour. Likewise, lying down in a wind reveals little about the effort it takes to walk against it. Resistance gives a person evidence about the strength of a conviction.",
+          "Option A extends that reasoning to beliefs. A belief we profess is easier to assess once holding to it has actually cost us something. The passage is specifically about moral resolve, so A is best read in that sense.",
+          "Option B makes a claim about knowing anything at all. Option C introduces a claim about most people, although the author gives no evidence about their numbers. Option D turns the argument into a qualification for calling oneself good. Option E makes the effort spent defending a label the sole basis of identity. None preserves the link between facing a test and learning something about oneself."
+        ]
+      }
+    ],
+    "category": "Critical Reasoning",
+    "id": "2025-valr-6",
+    "year": 2025,
+    "section": "VALR",
+    "title": "Question 6"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 7,
+        "body": [
+          "Read the following paragraph and answer the question that follows.",
+          "A. The treaty tests of a budget deficit no bigger than 3% of the GDP and a public debt converging\ntowards a ceiling of 60% of a GDP seemed impossible for Italy to pass by 1999.\nB. That Belgium also had a public debt above 100 percent of GDP helped, as did a special euro\ntax Mr. Prodi introduced.\nC. Into the uncompromising environment came the first of a series of external shocks. One of\nthe earliest was entry into the European single currency, the euro, in 1999.\nD. But when it became clear in 1997 that Spain was determined to join from the start, Romano\nProdi, then Italian prime minister, decided that Italy, as a founder member of the bloc, must be\nthere too.\nE. Germany had more or less designed the 1992 Maastricht treaty’s convergence criteria to keep\nout a profligate, chronically indebted Italy.",
+          "Which of the following sequences is the MOST logically ordered?"
+        ],
+        "options": [
+          [
+            "E, D, B, A, C"
+          ],
+          [
+            "C, B, D, E, A"
+          ],
+          [
+            "A, B, C, D, E"
+          ],
+          [
+            "E, A, B, C, D"
+          ],
+          [
+            "C, E, A, D, B"
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "Option E gives the order C, E, A, D, B. C introduces the particular external shock under discussion, Italy’s entry into the euro. E explains why admission was in doubt by introducing the Maastricht treaty’s convergence criteria. A must follow E because “The treaty tests” names the two criteria and explains how hard they seemed for Italy to meet.",
+          "D supplies the turning point. “But” contrasts Italy’s apparent inability to qualify with Prodi’s determination to join once Spain’s intentions became clear. B then explains what helped him carry out that decision. “Mr. Prodi” refers back to the prime minister introduced by his full name in D.",
+          "Option A postpones the actual tests until after the account of what helped Italy. Option B mentions Mr. Prodi’s tax before introducing him. Option C places the tests before the treaty and the tax before Prodi’s decision. Option D gets E–A right, but again explains what helped Prodi before explaining what he decided to do."
+        ]
+      }
+    ],
+    "category": "Para Jumble",
+    "id": "2025-valr-7",
+    "year": 2025,
+    "section": "VALR",
+    "title": "Question 7"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 8,
+        "body": [
+          "Observe the cartoon below carefully and answer the question that follows.",
+          "(Cartoon by Tom Toro, originally published in The New Yorker on November 18, 2024. Used for\neducational purpose.)",
+          "{{VALR_IMAGE:2025-q8-cartoon.jpg}}",
+          "Which of the following options BEST explains the underlying message depicted in the cartoon?"
+        ],
+        "options": [
+          [
+            "Love is about caring for others even if it wears you out."
+          ],
+          [
+            "Our sense of identity is based on how others interpret us."
+          ],
+          [
+            "Our interpretation of others’ reality is mostly arbitrary."
+          ],
+          [
+            "Our sense of duty for others can overwhelm our sense of self."
+          ],
+          [
+            "Our understanding of others, based on our beliefs, may not be true."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "Option E captures the joke created by the two thought bubbles. The boy watches the dog chase the ball and thinks, “I love how he finds joy in the simple things.” The dog thinks that keeping the boy’s depression at bay is a crushing responsibility. The boy has observed the dog’s behaviour accurately. What he has misread is the reason for it.",
+          "Option A captures the burden expressed in the dog’s thought, but leaves out the boy’s mistaken explanation, which gives the cartoon its irony. Option B would require one character’s sense of identity to be shaped by the other’s judgement. Neither thought bubble shows that happening. Option C goes too far in calling interpretations “mostly arbitrary.” The boy has a plausible reason for his belief, even though the reader sees that it is mistaken. Option D also stays with the dog and adds a loss of self that the cartoon never depicts."
+        ]
+      }
+    ],
+    "category": "Cartoon Interpretation",
+    "id": "2025-valr-8",
+    "year": 2025,
+    "section": "VALR",
+    "title": "Question 8"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 9,
+        "body": [
+          "Read the following passage and answer the question that follows.",
+          "The lovely thing about the unsayable is that it is unsaid. As soon as it is said, it is sayable and\nloses all its mystery and ambiguity. Art exists so that the unsayable can be said without having\nto actually say it. We cloud it in secrecy and obfuscation. The mind is free to roam and all things\ncan be imagined, under the cover of darkness. How nice that is. The unsayable. How tired we\nare of having things explained to us. Having things said. How nice it is when people just shut …\nup.\"",
+          "Which of the following options can be BEST inferred from the passage?"
+        ],
+        "options": [
+          [
+            "Art echoes the language that is unintelligible."
+          ],
+          [
+            "Any piece of art defies expression."
+          ],
+          [
+            "Art expresses what humans cannot communicate in words."
+          ],
+          [
+            "Explaining an art metamorphoses into another piece of art."
+          ],
+          [
+            "Art unfolds the mystery of human tongues."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "Option C follows from the apparent contradiction that art allows something to be “said without having to actually say it.” Putting an experience into explicit words can settle its meaning too quickly. Art can communicate the experience while leaving the viewer free to imagine more than one meaning. This is the sense in which it expresses something words cannot fully convey.",
+          "Option A confuses an absence of explicit wording with unintelligibility. The viewer can respond meaningfully to art. Option B is too sweeping. The author treats art itself as a form of expression and makes no claim that every work resists every attempt at description. Option D invents a process by which explaining a work produces a second artwork. Option E shifts the subject to the mystery of human languages. The mystery the author values belongs to what an artwork can suggest while leaving it unsaid."
+        ]
+      }
+    ],
+    "category": "Critical Reasoning",
+    "id": "2025-valr-9",
+    "year": 2025,
+    "section": "VALR",
+    "title": "Question 9"
+  },
+  {
+    "passage": [
+      "Read the following passage and answer the THREE questions that follow.",
+      "No one argues that the rich should be rich because they were born to wealthy parents. Critics of\ninequality may complain that those who would abolish inheritance taxes, say, are implicitly\nendorsing hereditary privilege. But no one defends hereditary privilege outright or disputes the\nprinciple that careers should be open to talents. Most of our debates about access to jobs,\neducation, and public office proceed from the premise of equal opportunity. Our disagreements\nare less about the principle itself than about what it requires. For example, critics of affirmative\naction in hiring and college admissions argue that such policies are inconsistent with equality of\nopportunity, because they judge applicants on factors other than merit. Defenders of affirmative\naction reply that such policies are necessary to make equality of opportunity a reality for\nmembers of groups that have suffered discrimination or disadvantage. At the level of principle\nat least, and political rhetoric, meritocracy has won the day. In democracies throughout the\nworld, politicians of the center-left and center-right claim that their policies are the ones that\nwill enable all citizens, whatever their race or ethnicity, gender or class, to compete on equal\nterms and to rise as far as their efforts and talents will take them. When people complain about\nmeritocracy, the complaint is usually not about the ideal but about our failure to live up to it: The\nwealthy and powerful have rigged the system to perpetuate their privilege; the professional\nclasses have figured out how to pass their advantages on to their children, converting the\nmeritocracy into a hereditary aristocracy; colleges that claim to select students on merit give an",
+      "edge to the sons and daughters of the wealthy and the well-connected. According to this\ncomplaint, meritocracy is a myth, a distant promise yet to be redeemed."
+    ],
+    "questions": [
+      {
+        "number": 10,
+        "body": [
+          "Based on the passage, which of the following inferences CANNOT be drawn?"
+        ],
+        "options": [
+          [
+            "Though the wealthy can pass their advantages to their children, wealth and\nprivilege cannot undermine meritocracy."
+          ],
+          [
+            "Equality of opportunity is widely accepted in principle, but there is disagreement\nabout how to achieve it."
+          ],
+          [
+            "Meritocracy is seen by some as an unfulfilled promise, with the system still\nskewed in favour of the well-connected."
+          ],
+          [
+            "Hereditary privilege is not openly defended but can be perpetuated through\npolicies like the abolition of inheritance taxes."
+          ],
+          [
+            "Meritocracy is a popular ideal in political rhetoric, promoted across the political\nspectrum."
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "Option A is the inference that CANNOT be drawn. Its first half is supported. The wealthy can pass advantages to their children. Its second half says that this cannot undermine meritocracy. The closing example directly challenges that claim. A college can announce selection by merit while giving an advantage to applicants with wealthy, well-connected parents. The advantage changes who gets selected.",
+          "Option B follows from the disagreement over affirmative action. Both sides appeal to equal opportunity, yet they disagree about what it requires. Option C accurately reports the complaint in the closing sentence that the promise remains unfulfilled. Option D follows from the distinction at the start between openly defending hereditary privilege and supporting a policy that critics think would preserve it. Option E is supported by the reference to politicians on both the centre-left and the centre-right. These four statements can all be traced to the passage, leaving A.",
+          "Passage readability (estimated): Gunning Fog 19.6; Flesch–Kincaid Grade Level 16.2."
+        ]
+      },
+      {
+        "number": 11,
+        "body": [
+          "Which of the following can be BEST concluded from the passage?"
+        ],
+        "options": [
+          [
+            "Everybody admires meritocracy, until it is they or their children’s career on the\nline."
+          ],
+          [
+            "Meritocracy is a utopian system that is difficult to implement as the wealthy rigs\nthe system."
+          ],
+          [
+            "In an unequal society, any attempt to execute meritocracy perpetuates\ninequality."
+          ],
+          [
+            "Meritocracy is accepted by everyone, but not understood by anyone."
+          ],
+          [
+            "Meritocracy is desired by everybody, but despised by those rejected by it."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "Option C is the published answer. Its strongest support comes from the final part of the passage. Professional families can pass on advantages to their children, and colleges can favour well-connected applicants while claiming to select on merit. A system that formally opens competition to everyone can therefore reproduce inequalities that existed before the competition began.",
+          "Option B is the closest rival. It recognises the power of wealthy families, but calling meritocracy “utopian” goes beyond the author’s report that critics regard its promise as unfulfilled. A promise that has yet to be fulfilled need not be impossible to fulfil.",
+          "Option A invents a change of attitude when one’s own family is involved. D mistakes disagreement over implementation for universal incomprehension. E attributes resentment to rejected candidates without evidence. There is also a limitation in C itself. “Any attempt” is stronger than the passage warrants. The examples show how attempts can perpetuate inequality, rather than proving that every attempt necessarily does so.",
+          "Passage readability (estimated): Gunning Fog 19.6; Flesch–Kincaid Grade Level 16.2."
+        ]
+      },
+      {
+        "number": 12,
+        "body": [
+          "Based on the passage, which of the following will the defenders of affirmative action identify as\nthe main problem in the implementation of the meritocratic system?"
+        ],
+        "options": [
+          [
+            "Meritocratic system is based on structural bias."
+          ],
+          [
+            "Meritocratic system intentionally favours the rich."
+          ],
+          [
+            "Meritocratic system supports those having hereditary privileges."
+          ],
+          [
+            "Meritocratic system rewards individuals based on the outcome they produce."
+          ],
+          [
+            "Meritocratic system does not acknowledge the initial disadvantages in\nopportunities."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "Option E identifies the precise objection raised by defenders of affirmative action. Two applicants may be assessed by the same rule today even though discrimination has given them very different opportunities to acquire the qualifications being assessed. For the defenders, a common selection rule alone does not address that difference in starting conditions. This is why they can support affirmative action while still appealing to equality of opportunity.",
+          "Option A is close because initial disadvantages can be structural. But saying that the system itself is “based on structural bias” is broader than the stated objection and leaves the unequal starting points unspecified. B adds deliberate intent to favour the rich. C narrows the problem to inherited privilege, whereas the defenders refer to groups affected by discrimination or disadvantage more generally. D describes a possible basis for rewarding individuals. On its own it does not explain why the measures of merit may already reflect unequal opportunities.",
+          "Passage readability (estimated): Gunning Fog 19.6; Flesch–Kincaid Grade Level 16.2."
+        ]
+      }
+    ],
+    "category": "Reading Comprehension",
+    "id": "2025-valr-10",
+    "year": 2025,
+    "section": "VALR",
+    "title": "Passage 1"
+  },
+  {
+    "passage": [
+      "Read the following poem and answer the TWO questions that follow.",
+      "Look how you turned on\nthe ceiling fan—it’s too high,\nsee how it shakes and trembles.\nYou walk into this room\nwith your hot ideas\nand the ceiling fan has to work harder\nto cool down the room\nfor us. You walk into this room\nwith your crazy eyes\nand the ceiling fan\nwants to fly loose. It dreams\nof becoming a spider lily."
+    ],
+    "questions": [
+      {
+        "number": 13,
+        "body": [
+          "Which of the following statements BEST conveys the theme of the poem?"
+        ],
+        "options": [
+          [
+            "The poem conveys a subtle art of argumentation and counter-argumentation."
+          ],
+          [
+            "The poem talks about inner conflict resolved by an attempt to restore balance."
+          ],
+          [
+            "The poem talks about a conflict between transformation and escapism."
+          ],
+          [
+            "The poem conveys fear and anxiety due to the loss of stability."
+          ],
+          [
+            "The poem conveys quest for self during emotional turmoil."
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "Option D best captures the feeling that runs through the poem. The opening “Look” and “see” direct our attention to a fan turned up so high that it “shakes and trembles.” The repeated arrival of “you” intensifies the scene. By the final lines, the fan “wants to fly loose.” An everyday object that should make the room comfortable has become the clearest sign of how unsettled the room feels.",
+          "Option A would require an argument and an answering argument. The poem gives us one speaker addressing someone whose reply we never hear. B suggests that balance is restored, yet the poem ends with a wish. C picks up the striking spider-lily image, but escape and transformation are not shown struggling against each other. The imagined transformation can itself express the wish to escape. E turns that wish into a search for identity. The recurring images of trembling and coming loose give more consistent support to D."
+        ]
+      },
+      {
+        "number": 14,
+        "body": [
+          "What does the author BEST mean, when she says, “You walk into this room with your hot ideas\nand the ceiling fan has to work harder to cool down the room for us?”"
+        ],
+        "options": [
+          [
+            "That the person brings with him passionate intellectual and emotional energy."
+          ],
+          [
+            "That the person’s presence creates palpable tension in the room."
+          ],
+          [
+            "That the person’s hostile presence makes others feel unwelcomed."
+          ],
+          [
+            "That the person’s presence develops self-doubt in others."
+          ],
+          [
+            "That the person’s presence makes the ceiling fan lose its ability to handle\nintense energy."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "Option B best explains the effect of the whole image. “Hot ideas” suggests an intense presence, but the lines continue beyond the description of the visitor. The fan must now work harder “for us.” By imagining the visitor’s ideas as heat that everyone in the room can feel, the speaker makes the tension tangible.",
+          "Option A is the closest alternative. It offers a plausible account of “hot ideas,” but stops at a quality of the person who enters. It leaves unexplained why the speaker brings in the labour of the fan and the effect on everyone else. Option C adds hostility and a feeling of being unwelcome. Neither is established by intensity alone. Option D introduces self-doubt, for which there is no corresponding image or statement. Option E treats the fan’s capacity as the point of the lines. The fan working harder is how the speaker conveys the change in the room’s emotional atmosphere."
+        ]
+      }
+    ],
+    "category": "Poetry",
+    "id": "2025-valr-13",
+    "year": 2025,
+    "section": "VALR",
+    "title": "Poem 2"
+  },
+  {
+    "passage": [
+      "Read the following passage and answer the THREE questions that follow.",
+      "Recently a team of social scientists launched an experiment to test that hypothesis. They\nrecruited 1,500 entrepreneurs in West Africa—a mix of women and men in their 30s, 40s, and\n50s—who were running small startups in manufacturing, service, and commerce. They\nrandomly assigned the founders to one of three groups. One was a control group: they went\nabout their business as usual. The other two were training groups: they spent a week learning\nnew concepts, analyzing them in case studies of other entrepreneurs, and applying them to\ntheir own startups through role-play and reflection exercises. What differed was whether the\ntraining focused on cognitive skills or character skills. In cognitive skills training, the founders\ntook an accredited business course created by the International Finance Corporation. They\nstudied finance, accounting, HR, marketing, and pricing, and practiced using what they learned\nto solve challenges and seize opportunities. In character skills training, the founders attended a\nclass designed by psychologists to teach personal initiative. They studied proactivity, discipline,\nand determination, and practiced putting those qualities into action. Character skills training\nhad a dramatic impact. After founders had spent merely five days working on these skills, their\nfirms’ profits grew by an average of 30 percent over the next two years. That was nearly triple the\nbenefit of training in cognitive skills. Finance and marketing knowledge might have equipped\nfounders to capitalize on opportunities, but studying proactivity and discipline enabled them to\ngenerate opportunities. They learned to anticipate market changes rather than react to them.\nThey developed more creative ideas and introduced more new products. When they\nencountered financial obstacles, instead of giving up, they were more resilient and resourceful\nin seeking loans. Along with demonstrating that character skills can propel us to achieve greater\nthings, this evidence reveals that it’s never too late to build them…Character doesn’t set like\nplaster—it retains its plasticity. Character is often confused with personality, but they’re not the",
+      "same. Personality is your predisposition—your basic instincts for how to think, feel, and act.\nCharacter is your capacity to prioritize your values over your instincts. Knowing your principles\ndoesn’t necessarily mean you know how to practice them, particularly under stress or pressure.\nIt’s easy to be proactive and determined when things are going well. The true test of character is\nwhether you manage to stand by those values when the deck is stacked against you. If\npersonality is how you respond on a typical day, character is how you show up on a hard day.\nPersonality is not your destiny—it’s your tendency. Character skills enable you to transcend that\ntendency to be true to your principles. It’s not about the traits you have—it’s what you decide to\ndo with them. Wherever you are today, there’s no reason why you can’t grow your character\nskills starting now."
+    ],
+    "questions": [
+      {
+        "number": 15,
+        "body": [
+          "Which of the following views would the author BEST agree with?"
+        ],
+        "options": [
+          [
+            "Character skills risk abandoning your personality along with your instincts."
+          ],
+          [
+            "Our values and principles are always put to test by our personality."
+          ],
+          [
+            "Putting our values and principles to practice requires transcending our\npersonality."
+          ],
+          [
+            "Because principles clash with your personality, character is needed."
+          ],
+          [
+            "Our behavior is a function of our character not our personality."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "Option C best reflects the distinction the author draws near the end of the passage. Personality describes the way we tend to think, feel and act. Character becomes particularly visible when our first impulse would take us away from a principle we have chosen to follow. An entrepreneur may feel like giving up after a loan refusal and still decide to look for another lender. That decision illustrates what it means here to transcend a tendency.",
+          "Option A treats acting against a particular impulse as a risk of abandoning one’s personality altogether. B says that personality “always” tests our values, although the author says it can be easy to act on them when circumstances are favourable. D similarly assumes that principles and personality necessarily clash. E gives character exclusive responsibility for behaviour even though the author explicitly assigns personality a role in our typical responses. C allows for the capacity to act beyond those responses under pressure.",
+          "Passage readability (estimated): Gunning Fog 14.1; Flesch–Kincaid Grade Level 10.5."
+        ]
+      },
+      {
+        "number": 16,
+        "body": [
+          "Which of the following can be BEST inferred from the passage?"
+        ],
+        "options": [
+          [
+            "Character skills can compensate for poor cognitive skills."
+          ],
+          [
+            "Character skills can be built only if one believes in them."
+          ],
+          [
+            "Cognitive skills unlike character skills are always reactive."
+          ],
+          [
+            "Being aware of your character skills enable you to exercise them."
+          ],
+          [
+            "Sustainable success in life requires strong character skills."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "Option E is the best available inference. The two-year follow-up matters because the question concerns an implication beyond the immediate effect of attending a class. Entrepreneurs who practised initiative generated opportunities, developed products and persisted in seeking loans. These are ways of sustaining progress after the training has ended and when circumstances become difficult. The closing discussion extends that lesson beyond business.",
+          "Option A would require evidence that the character training specifically offset weak cognitive skills. The study compared forms of training without establishing that the participants lacked such skills. B invents a prerequisite that participants must first believe in character skills. C turns one contrast in the experiment into an absolute claim about all uses of cognitive skills. D confuses awareness with the ability to act, a distinction the author expressly makes.",
+          "E should still be read with care. The passage supports the importance of character for sustained success. A study of these entrepreneurs cannot establish that strong character is indispensable to every instance of success in life.",
+          "Passage readability (estimated): Gunning Fog 14.1; Flesch–Kincaid Grade Level 10.5."
+        ]
+      },
+      {
+        "number": 17,
+        "body": [
+          "Based on the passage, why would character skills help entrepreneurs more than cognitive\nskills?"
+        ],
+        "options": [
+          [
+            "One can be poor in finance and quantitative skills but really good in character\nskills."
+          ],
+          [
+            "Character skills enable you to generate opportunities rather than capitalize on\nexisting ones."
+          ],
+          [
+            "Character skills are industry agnostic in application."
+          ],
+          [
+            "Entrepreneurs are already aware of their business and are only missing\ncharacter skills."
+          ],
+          [
+            "Character skills prepare you for an uncertain future."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "Option E is the published answer. The question asks for the broader reason character skills gave the entrepreneurs an advantage. The founders learnt to anticipate market changes, develop new products and seek other sources of finance when they met obstacles. Preparing for an uncertain future covers all three outcomes. It includes both taking initiative before circumstances change and adapting when something goes wrong.",
+          "Option B is a particularly strong alternative because the passage explicitly contrasts capitalising on opportunities with generating them. B directly explains one advantage listed in the passage. Its limitation is scope. Creating an opportunity is only part of the account, while persistence in the face of a financial setback also helps explain the result. E brings the separate examples together. A reader choosing B has genuine textual support.",
+          "Option A describes a possible combination of abilities without explaining the training advantage. C claims applicability across industries, which would not by itself explain why character training outperformed cognitive training. D assumes the founders already had all the business knowledge they needed. The study makes no such finding.",
+          "Passage readability (estimated): Gunning Fog 14.1; Flesch–Kincaid Grade Level 10.5."
+        ]
+      }
+    ],
+    "category": "Reading Comprehension",
+    "id": "2025-valr-15",
+    "year": 2025,
+    "section": "VALR",
+    "title": "Passage 3"
+  },
+  {
+    "passage": [
+      "Read the following passage and answer the THREE questions that follow.",
+      "This fluidity and situational dependence is uniquely human. In other species, in-group/out-\ngroup distinctions reflect degrees of biological relatedness, or what evolutionary biologists call\n“kin selection.” Rodents distinguish between a sibling, a cousin, and a stranger by smell—fixed,\ngenetically determined pheromonal signatures—and adapt their cooperation accordingly.\nThose murderous groups of chimps are largely made up of brothers or cousins who grew up\ntogether and predominantly harm outsiders.\nHumans are plenty capable of kin-selective violence themselves, yet human group mentality is\noften utterly independent of such instinctual familial bonds. Most modern human societies rely\ninstead on cultural kin selection, a process allowing people to feel closely related to what are, in\na biological sense, total strangers. Often, this requires a highly active process of inculcation,\nwith its attendant rituals and vocabularies. Consider military drills producing “bands of",
+      "brothers,” unrelated college freshmen becoming sorority “sisters,” or the bygone value of\nwelcoming immigrants into “the American family.” This malleable, rather than genetically fixed,\npath of identity formation also drives people to adopt arbitrary markers that enable them to spot\ntheir cultural kin in an ocean of strangers—hence the importance various communities attach\nto flags, dress, or facial hair. The hipster beard, the turban, and the “Make America Great Again”\nhat all fulfill this role by sending strong signals of tribal belonging.\nMoreover, these cultural communities are arbitrary when compared to the relatively fixed logic\nof biological kin selection. Few things show this arbitrariness better than the experience of\nimmigrant families, where the randomness of a visa lottery can radically reshuffle a child’s\neducation, career opportunities, and cultural predilections. Had my grandparents and father\nmissed the train out of Moscow that they instead barely made, maybe I’d be a chain-smoking\nRussian academic rather than a Birkenstock-wearing American one, moved to tears by the\nheroism during the Battle of Stalingrad rather than that at Pearl Harbor. Scaled up from the level\nof individual family histories, our big-picture group identities—the national identities and\ncultural principles that structure our lives—are just as arbitrary and subject to the vagaries of\nhistory."
+    ],
+    "questions": [
+      {
+        "number": 18,
+        "body": [
+          "Based on the passage, how are rodents and humans similar to each other?"
+        ],
+        "options": [
+          [
+            "Both rodents and humans divide the world between “us” and “them.”"
+          ],
+          [
+            "Both rodents and humans can reign their instincts."
+          ],
+          [
+            "Both rodents and humans make their groups exclusive of brothers and cousins."
+          ],
+          [
+            "Both rodents and humans are hostile towards outsiders."
+          ],
+          [
+            "Both rodents and humans carry a genetically determined pheromonal signature."
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "Option A identifies the similarity at the right level. Rodents distinguish a sibling, a cousin and a stranger, and the distinction affects cooperation. Humans also recognise some people as belonging to their group and others as outsiders. The passage then explains why the membership of a human group can change so readily. A military “brother” can be a biological stranger. The shared feature is the distinction between insiders and outsiders. The basis for drawing it differs.",
+          "Option B attributes deliberate control over instincts to rodents, for which the passage gives no evidence. C imposes the same rule about brothers and cousins on both species, whereas the examples show different ways of assigning membership. D turns a difference in cooperation into hostility. A rodent’s behaving differently toward a stranger does not establish that it attacks strangers. E transfers a specific mechanism from rodents to humans. The passage identifies pheromonal signatures only in its account of rodents.",
+          "Passage readability (estimated): Gunning Fog 21.6; Flesch–Kincaid Grade Level 17.3."
+        ]
+      },
+      {
+        "number": 19,
+        "body": [
+          "What does the author BEST mean when they say, “This fluidity and situational dependence is\nuniquely human?”"
+        ],
+        "options": [
+          [
+            "Humans' kin selection is not based on instinctual familial bonds while relating to\nstrangers."
+          ],
+          [
+            "Humans’ in-group/out-group thinking is influenced by their space and time."
+          ],
+          [
+            "Humans use cognitive architecture to detect any potential cues about social\ncoalitions and alliances."
+          ],
+          [
+            "The implicit traits that humans associate with can change over time."
+          ],
+          [
+            "Humans are uniquely progressive and ever evolving."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "Option B explains both “fluidity” and “situational dependence.” The passage asks us to imagine the same family catching or missing a train. Its descendants’ ancestry would be the same, yet growing up in another country and another historical setting could change whom they regard as their people. “Space and time” in B captures those circumstances, and “in-group/out-group thinking” identifies exactly what changes with them.",
+          "Option A explains how a human can feel close to a biological stranger. That is part of the argument, but it does not explain why someone might come to identify with one particular community in one setting and another elsewhere. C proposes a mental mechanism for detecting alliances that the author never discusses. D refers vaguely to changing traits, whereas the examples concern membership and allegiance. E turns flexibility into progress. Changing one’s sense of belonging does not necessarily mean developing in a better direction.",
+          "Passage readability (estimated): Gunning Fog 21.6; Flesch–Kincaid Grade Level 17.3."
+        ]
+      },
+      {
+        "number": 20,
+        "body": [
+          "What does the author BEST mean when they refer to the Battle of Stalingrad and Pearl Harbour?"
+        ],
+        "options": [
+          [
+            "Our identities and emotional attachments are subject to erratic interpretation of\nhistory."
+          ],
+          [
+            "Humans do not follow any specific logic when they develop association with a\nparticular cultural community."
+          ],
+          [
+            "Humans’ relationship with any specific place depends upon their lineage and\nancestry."
+          ],
+          [
+            "Humans’ interpretation of specific events depends on their emotional\nassociation with them."
+          ],
+          [
+            "Humans are capable of selective violence towards each other."
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "Option D is the closest answer to the question about the two battles. Imagine that the author’s family had missed the train from Moscow. A different upbringing might have made the heroism at Stalingrad the event that moved the author to tears. In the life the author actually describes, Pearl Harbor evokes that response. The example concerns the emotional significance a historical event acquires for a particular person.",
+          "Option A suggests an erratic reading of history. Nothing implies that the author misunderstands either event or changes the facts. Option B draws on the wider discussion of arbitrary cultural membership, but “do not follow any specific logic” is too sweeping. The passage itself explains how upbringing, rituals and symbols shape affiliation. C makes ancestry decisive, although the imagined alternatives hold ancestry constant. E focuses on the violence of the battles. What matters to the example is the author’s response to the people remembered for their heroism.",
+          "Passage readability (estimated): Gunning Fog 21.6; Flesch–Kincaid Grade Level 17.3."
+        ]
+      }
+    ],
+    "category": "Reading Comprehension",
+    "id": "2025-valr-18",
+    "year": 2025,
+    "section": "VALR",
+    "title": "Passage 4"
+  },
+  {
+    "passage": [
+      "Read the following passage and answer the THREE questions that follow.",
+      "… Work, for many on the career track, is greedy. The individual who puts in overtime, weekend\ntime, or evening time will earn a lot more—so much more that, even on an hourly basis, the\nperson is earning more.\n…The greediness of work means that couples with children or other care responsibilities would\ngain by doing a bit of specialization. This specialization doesn’t mean catapulting back to the\nworld of Leave It to Beaver. Women will still pursue demanding careers. But one member of the\ncouple will be on call at home, ready to leave the office or workplace at a moment’s notice. That\nperson will have a position with considerable flexibility and will ordinarily not be expected to\nanswer an e-mail or a call at ten p.m. That parent will not have to cancel an appearance at\nsoccer practice for an M&A. The other parent, however, will be on call at work and do just the\nopposite. The potential impact on promotion, advancement, and earnings is obvious. The work\nof professionals and managers has always been greedy. Lawyers have always burned the\nmidnight oil. Academics have always been judged for their cerebral output and are expected not\nto turn their brains off in the evenings. Most doctors and veterinarians were once on call 24/7.\nThe value of greedy jobs has greatly increased with rising income inequality, which has soared\nsince the early 1980s. Earnings at the very upper end of the income distribution have ballooned.",
+      "The worker who jumps the highest gets an ever-bigger reward. The jobs with the greatest\ndemands for long hours and the least flexibility have paid disproportionately more, while\nearnings in other employments have stagnated. Thus, positions that have been more difficult for\nwomen to enter in the first place, such as those in finance, are precisely the ones that have seen\nthe greatest increases in income in the last several decades. The private equity associate who\nsees the deal through from beginning to end, who did the difficult modeling, and who went to\nevery meeting and late-night dinner, will have maximum chance for a big bonus and the sought-\nafter promotion. Rising inequality in earnings may be one important reason why the gender pay\ngap among college graduates has remained flat in the last several decades, despite\nimprovements in women’s credentials and positions. It may be the reason why the gender\nearnings gap for college graduates became larger than that between men and women in the\nentire population in the late 1980s and early 1990s. Women have been swimming upstream,\nholding their own but going against a strong current of endemic income inequality. Greedy work\nalso means that couple equity has been, and will continue to be, jettisoned for increased family\nincome. And when couple equity is thrown out the window, gender equality generally goes with\nit, except among same-sex unions. Gender norms that we have inherited get reinforced in a host\nof ways to allot more of the childcare responsibility to mothers, and more of the family care to\ngrown daughters."
+    ],
+    "questions": [
+      {
+        "number": 21,
+        "body": [
+          "Which of the following statements CANNOT be inferred from the passage?"
+        ],
+        "options": [
+          [
+            "Many of those toiling hard on the career track are greedy."
+          ],
+          [
+            "Women can be equally greedy as men."
+          ],
+          [
+            "The root of all problems in the world is greed."
+          ],
+          [
+            "Flexibility in work may result in relatively lesser income."
+          ],
+          [
+            "Jobs that extract the most out of the workforce also pay more."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "Option C is the intended answer to this CANNOT-be-inferred question. The passage explains a specific pay structure and some of its effects on families. Nothing in that argument justifies a claim about the root of all problems in the world. Both “all problems” and the switch to greed as a universal motive go well beyond the evidence.",
+          "D follows from the trade-off facing the parent who needs flexibility. E describes the premium commanded by the demanding jobs under discussion. Pay can rise even on an hourly basis for someone consistently available at inconvenient times.",
+          "There is a wording problem with A and B. The author calls work “greedy” because it demands disproportionate access to the worker’s time. A and B apply that adjective to people. One can infer that people of either sex can pursue demanding careers, but pursuing such a career does not establish personal greed. C is the clearest intended exclusion. Read literally, A and B are also unsupported as claims about personal motives.",
+          "Passage readability (estimated): Gunning Fog 13.8; Flesch–Kincaid Grade Level 11.1."
+        ]
+      },
+      {
+        "number": 22,
+        "body": [
+          "Which of the following about greedy work is CORRECT, as per the passage?"
+        ],
+        "options": [
+          [
+            "With more women coming into the workforce, work itself is becoming greedier."
+          ],
+          [
+            "Employees willing to sacrifice their leisure and time with families must be\nrewarded with higher pay."
+          ],
+          [
+            "Organizations prefer only those who surrender their everything to the\norganization."
+          ],
+          [
+            "Greedy work is a result of greedy corporations, who reward greedy people."
+          ],
+          [
+            "Work that requires more time investment and dedication tend to pay more, and\nhence are sought after."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "Option E describes the economic incentive that defines greedy work in this passage. Consider the private equity associate who follows a deal from beginning to end, including the late-night dinners. That person has a better chance of a large bonus and a desirable promotion. Being available at particular times therefore carries a premium, which makes these positions financially attractive despite their demands.",
+          "Option A reverses the suggested relationship. The author examines how demanding work affects women’s careers and gives no evidence that women’s entry made work more demanding. Option B changes a description of what employers pay into a judgement about what they must pay. Option C adds “only” and extends the claim to all employees preferred by organisations. Flexible jobs also exist in the passage. Option D reads “greedy” as a moral judgement on corporations and workers. The term identifies a job’s demands on time, and E explains the reward attached to meeting them.",
+          "Passage readability (estimated): Gunning Fog 13.8; Flesch–Kincaid Grade Level 11.1."
+        ]
+      },
+      {
+        "number": 23,
+        "body": [
+          "Based on the passage, which of the following options BEST summarizes the author’s views?"
+        ],
+        "options": [
+          [
+            "Greedy work is the single most important reason for the gender pay gap we see\nin the society."
+          ],
+          [
+            "In heterosexual unions, women must pay a price to see their husbands rise to\nfame."
+          ],
+          [
+            "As women try to fight against gender norms, greedy work is their most\nformidable enemy."
+          ],
+          [
+            "Greedy work reinforces extant gender norms, leading to gender pay gap."
+          ],
+          [
+            "Greedy work results in a men’s club, ensuring that women do not get to be a part."
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "Option D connects the two halves of the argument. First, a couple can raise its combined income if one partner remains available for the work that pays a premium while the other is available for care. Second, existing gender norms influence who takes each role. When mothers assume more of the care, they also lose more opportunities to earn the premium. This explains how an arrangement that makes financial sense for a household can help sustain the wider gender pay gap.",
+          "Option A calls greedy work the “single most important” cause. The author says rising earnings inequality “may be one important reason,” which leaves room for other causes. B substitutes a husband’s fame for the actual incentive, household income. C calls greedy work women’s most formidable enemy without comparing it with other obstacles and misses the household decision. E suggests deliberate exclusion from a men’s club. The author’s explanation works even when women enter the profession and improve their qualifications.",
+          "Passage readability (estimated): Gunning Fog 13.8; Flesch–Kincaid Grade Level 11.1."
+        ]
+      }
+    ],
+    "category": "Reading Comprehension",
+    "id": "2025-valr-21",
+    "year": 2025,
+    "section": "VALR",
+    "title": "Passage 5"
+  },
+  {
+    "passage": [
+      "Read the following passage and answer the THREE questions that follow.",
+      "You may laugh at a hat, but what you are making fun of, in this case, is not the piece of felt or\nstraw, but the shape that men have given it, -- the human caprice whose mould it has assumed.\nIt is strange that so important a fact, and such a simple one too, has not attracted to a greater\ndegree the attention of philosophers. Several have defined man as \"an animal which laughs.\"\nThey might equally well have defined him as an animal which is laughed at; for if any other\nanimal, or some lifeless object, produces the same effect, it is always because of some\nresemblance to man, of the stamp he gives it or the use he puts it to.\nHere I would point out, as a symptom equally worthy of notice, the ABSENCE OF FEELING which\nusually accompanies laughter. It seems as though the comic could not produce its disturbing\neffect unless it fell, so to say, on the surface of a soul that is thoroughly calm and unruffled.\nIndifference is its natural environment, for laughter has no greater foe than emotion. I do not\nmean that we could not laugh at a person who inspires us with pity, for instance, or even with\naffection, but in such a case we must, for the moment, put our affection out of court and\nimpose silence upon our pity. In a society composed of pure intelligences there would probably\nbe no more tears, though perhaps there would still be laughter; whereas highly emotional souls,\nin tune and unison with life, in whom every event would be sentimentally prolonged and re-\nechoed, would neither know nor understand laughter. Try, for a moment, to become interested\nin everything that is being said and done; act, in imagination, with those who act, and feel with\nthose who feel; in a word, give your sympathy its widest expansion: as though at the touch of a\nfairy wand you will see the flimsiest of objects assume importance, and a gloomy hue spread\nover everything. Now step aside, look upon life as a disinterested spectator: many a drama will\nturn into a comedy. It is enough for us to stop our ears to the sound of music, in a room where\ndancing is going on, for the dancers at once to appear ridiculous. How many human actions\nwould stand a similar test? Should we not see many of them suddenly pass from grave to gay,",
+      "on isolating them from the accompanying music of sentiment? To produce the whole of its\neffect, then, the comic demands something like a momentary anesthesia of the heart. Its\nappeal is to intelligence, pure and simple."
+    ],
+    "questions": [
+      {
+        "number": 24,
+        "body": [
+          "What does the author BEST mean when they say, “it seems as though the comic could not\nproduce its disturbing effect unless it fell, so to say, on the surface of a soul that is thoroughly\ncalm and unruffled?”"
+        ],
+        "options": [
+          [
+            "Unless one is emotionally detached from the event, it is impossible to\nappreciate a comical view."
+          ],
+          [
+            "To appreciate humour with an unsettling tone, people benefit from being in a\ncalm state."
+          ],
+          [
+            "Comics are the most effective when the audience is unaware of the context."
+          ],
+          [
+            "Comical behaviour disturbs those more deeply whose minds are calm and\ncomposed."
+          ],
+          [
+            "Relaxed people tend to find edgy or disturbing comedy funnier."
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "Option A best captures what the author means by a “calm and unruffled” soul. We can feel pity for someone and still laugh at something the person does, but at the moment of laughter, the author says, we briefly put pity aside. The relevant distance is emotional distance from what we are watching. The silent dancers illustrate the point. Once the spectator stops sharing the feeling carried by the music, the same movements can appear ridiculous.",
+          "B and E interpret “disturbing” as a description of a particular kind of edgy or unsettling humour. The passage is explaining how the comic produces its effect generally. B also reduces the condition to a helpful mood, while E treats relaxation as a personal preference. C mistakes a change of attitude for ignorance of the context. D reverses the emphasis by suggesting that calm observers suffer a deeper disturbance. The author is explaining how they come to see the comic aspect in the first place.",
+          "Passage readability (estimated): Gunning Fog 16.4; Flesch–Kincaid Grade Level 12.7."
+        ]
+      },
+      {
+        "number": 25,
+        "body": [
+          "Based on the passage, which of the following statements CANNOT be inferred?"
+        ],
+        "options": [
+          [
+            "Comic happens in a setting of emotional detachment, having a sense of\ndistance."
+          ],
+          [
+            "Inanimate objects can become a subject of laughter because they may project\nhuman characteristics."
+          ],
+          [
+            "Humour only springs from experiences that demand momentary anesthesia."
+          ],
+          [
+            "When strong emotions are involved, laughter cannot be evoked."
+          ],
+          [
+            "When you laugh at a hat, you laugh at a human being it represents."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "Option C is the inference that CANNOT be drawn. The author’s “momentary anesthesia of the heart” describes what the spectator does: for a moment, the spectator suspends sympathy and views an action from outside. C transfers that requirement to the experience itself, as though only a special class of events could give rise to humour. The dancers show precisely why that transfer fails. The event stays the same while the spectator’s way of seeing it changes.",
+          "Option A states the emotional distance the author describes. B follows from the claim that even an object can carry the stamp of human choice or use. E applies that principle to the hat. The amusing feature is a human fancy expressed in its shape. D is supported when read as referring to strong feelings that remain active at the moment of observation. The author allows that we may care deeply about the person and still laugh once that feeling is briefly suspended.",
+          "Passage readability (estimated): Gunning Fog 16.4; Flesch–Kincaid Grade Level 12.7."
+        ]
+      },
+      {
+        "number": 26,
+        "body": [
+          "Based on the passage, which of the following statements will the author BEST agree with?"
+        ],
+        "options": [
+          [
+            "Comedy is simply a funny way of being serious."
+          ],
+          [
+            "Life is a tragedy when seen in close up but a comedy in long-shot."
+          ],
+          [
+            "Comedy is an escape, not from truth but from despair."
+          ],
+          [
+            "A person who knows how to laugh at himself will never cease to be amused."
+          ],
+          [
+            "Comedy is but tragedy, cunningly disguised and popularized for the multitude."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "Option B translates the author’s change of viewpoint into the visual language of a close-up and a long shot. In a close-up, we can imagine ourselves in the participant’s position and share the emotion of the scene. In a long shot, we can stand back and notice the pattern of the behaviour. The author illustrates this with dancing. Remove the music that carries us along, and movements that seemed expressive a moment ago can look ridiculous. The actions themselves need not change.",
+          "Option A treats comedy as a way of communicating a serious intention. The passage is concerned with how an observer perceives an action. Option C assigns comedy a purpose, escape from despair, that the author never gives it. Option D shifts to the lasting personal benefits of laughing at oneself. Option E suggests that someone disguises tragedy to appeal to a mass audience. The change in B requires only a change in the spectator’s distance, which is why it fits.",
+          "Passage readability (estimated): Gunning Fog 16.4; Flesch–Kincaid Grade Level 12.7."
+        ]
+      }
+    ],
+    "category": "Reading Comprehension",
+    "id": "2025-valr-24",
+    "year": 2025,
+    "section": "VALR",
+    "title": "Passage 6"
+  }
+]

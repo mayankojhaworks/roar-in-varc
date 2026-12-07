@@ -68,7 +68,19 @@ function Paragraphs({ lines, verse = false }) {
         ))}</tr>)}</tbody>
       </table>
     </div>
-  ) : <p key={i}>{block.line}</p>)
+  ) : (
+    renderPassageLine(block.line, i)
+  ))
+}
+
+function renderPassageLine(line, key) {
+  const image = line.match(/^\{\{VALR_IMAGE:(\d{4}-q\d+-cartoon\.(?:png|jpg))\}\}$/)
+  if (image) {
+    return <figure className="xam-valr-figure" key={key}>
+      <img src={import.meta.env.BASE_URL + 'xammunition/valr/' + image[1]} alt="Cartoon for this question" />
+    </figure>
+  }
+  return <p key={key}>{line}</p>
 }
 
 function Exam({ run, questions, seconds, onChoose, onJump, onFlag, onExit, onSubmit }) {
@@ -123,7 +135,7 @@ function Exam({ run, questions, seconds, onChoose, onJump, onFlag, onExit, onSub
             onClick={() => jump(i)}>{i + 1}</button>
         ))}
       </nav>
-      <div className={'xam-dm-content' + (question.set.passage.length ? '' : ' xam-xat-standalone')} ref={content}>
+      <div className={'xam-dm-content' + (question.set.passage.length ? '' : ' xam-xat-standalone')} ref={content} data-reflow={question.set.section === 'VALR' && question.set.year === 2025}>
         {question.set.passage.length > 0 && <section className="xam-dm-reading" tabIndex={0} key={question.set.id} aria-label={question.set.section === 'VALR' ? 'Passage' : 'Caselet'}>
           <Paragraphs lines={question.set.passage} verse={question.set.category === 'Poetry'} />
         </section>}

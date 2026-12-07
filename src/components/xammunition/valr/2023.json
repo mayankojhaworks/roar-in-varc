@@ -1,0 +1,1153 @@
+[
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 1,
+        "body": [
+          "Arrange the following into a meaningful sequence:",
+          "",
+          "1. I’m not sure when I first became aware of the Singularity.",
+          "2. In the almost half century that I've immersed myself in computer and related technologies, I've sought to understand the meaning and purpose of the continual upheaval that I have witnessed at many levels.",
+          "3. Gradually, I've become aware of a transforming event looming in the first half of the twenty first century.",
+          "4. I'd have to say it was a progressive awakening.",
+          "5. Just as a black hole in space dramatically alters the patterns of matter and energy accelerating toward its event horizon, this impending Singularity in our future is increasingly transforming every institution and aspect of human life, from sexuality to spirituality."
+        ],
+        "options": [
+          [
+            "4,1,2,3,5"
+          ],
+          [
+            "1,3,4,5,2"
+          ],
+          [
+            "1,2,3,4,5"
+          ],
+          [
+            "4,3,1,5,2"
+          ],
+          [
+            "3,1,2,4,5"
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "Sentence 1 introduces both the subject, the Singularity, and a question about the narrator’s experience: when did the awareness begin? Sentence 3 answers that question with “Gradually” and identifies what the narrator came to see. Sentence 4 looks back on that process and names it a “progressive awakening”. Sentence 5 expands the idea of an approaching event through the black-hole comparison. Sentence 2 then places this reflection in the context of the narrator’s long career.",
+          "",
+          "The closest rival is 1,2,3,4,5. It supplies the career background early and reads plausibly. The reason to prefer option 2 is the immediate exchange between 1 and 3: uncertainty about a first moment is answered by the idea of gradual recognition. Orders beginning with 4 leave “it” without an established reference. This is a best-sequence judgement; the alternative beginning 1,2 is intelligible.",
+          "",
+          "Notice the two different time spans. The “first half of the twenty first century” dates the anticipated event; the “almost half century” dates the narrator’s own engagement with technology. Sentence 2 therefore works as a retrospective close. It explains why this particular observer has spent so long trying to understand the upheaval described in sentence 5. In option 5, beginning with sentence 3 also means the reader meets an unnamed “transforming event” before the narrator introduces the Singularity. These clues favour option 2 without making the link 1–3 a grammatical necessity.",
+          "",
+          "Reference check: MBA Karo Q.8 (B) | Cracku Q.2 (B)."
+        ]
+      }
+    ],
+    "category": "Para Jumble",
+    "id": "2023-valr-1",
+    "year": 2023,
+    "section": "VALR",
+    "title": "Question 1"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 2,
+        "body": [
+          "Arrange the following into a meaningful sequence:",
+          "",
+          "1. Our knowledge about life developed over the centuries thanks to the many philosophers, physicists, chemists and biologists, who examined such complex matters according to their different points of view.",
+          "2. Out of this long history, I wish to quote here only one date, the year 1953.",
+          "3. In that year, Miller and Urey carried out their famous experiment about the primordial universal soup, whose foundations had already been expounded by the Russian chemist Alexandre Oparin in 1924.",
+          "4. From a mixture of five gases, methane, ammonia, carbon dioxide, hydrogen and water vapor, and an electric discharge as the source of energy, complex molecules were produced, including amino acids."
+        ],
+        "options": [
+          [
+            "1,4,2,3"
+          ],
+          [
+            "1,3,4,2"
+          ],
+          [
+            "1,2,3,4"
+          ],
+          [
+            "2,3,1,4"
+          ],
+          [
+            "3,1,2,4"
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "“This long history” in sentence 2 requires an earlier account of a long history. Sentence 1 supplies exactly that by surveying centuries of enquiry into life. Sentence 2 then narrows the account to 1953. “In that year” in sentence 3 must point back to 1953; the mention of 1924 comes later, as background to the experiment. Sentence 4 tells us what the experiment used and what it produced. The progression is centuries of enquiry, one year, one experiment, then its result.",
+          "",
+          "Option 1 gets the year link right but presents the apparatus and result before identifying the experiment. Option 2 introduces “that year” before the reader has a year to refer to. These reference words make this sequence more tightly determined than Q.1.",
+          "",
+          "A useful way to test the order is to replace each backward reference with its full meaning. “Out of this long history” becomes “out of the centuries of investigation just mentioned”; “in that year” becomes “in 1953”. Both replacements work consecutively in 1–2–3. Sentence 4 supplies the result of the 1953 experiment; attaching it to the 1924 reference would wrongly shift credit for the experiment from Miller and Urey to the person who supplied earlier theoretical groundwork.",
+          "",
+          "Reference check: MBA Karo Q.11 (B) | Cracku Q.8 (E)."
+        ]
+      }
+    ],
+    "category": "Para Jumble",
+    "id": "2023-valr-2",
+    "year": 2023,
+    "section": "VALR",
+    "title": "Question 2"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 3,
+        "body": [
+          "Read the following paragraph and answer the question that follows.",
+          "The fundamental laws that govern the smallest constituents of matter and energy, when applied to the Universe over long enough cosmic timescales, can explain everything that will ever emerge. This means that the formation of literally everything in our Universe, from atomic nuclei to atoms to simple molecules to complex molecules to life to intelligence to consciousness and beyond, can all be understood as something that emerges directly from the fundamental laws underpinning reality, with no additional laws and forces.",
+          "",
+          "Which of the following can be BEST inferred from the paragraph above?"
+        ],
+        "options": [
+          [
+            "Fundamental laws operating in the Universe and in an atom are the same."
+          ],
+          [
+            "Fundamental laws undergo a change from atom to the Universe."
+          ],
+          [
+            "Everything in the Universe fundamentally occurs randomly."
+          ],
+          [
+            "All phenomena in the Universe fundamentally occur spontaneously."
+          ],
+          [
+            "All phenomena in the Universe are fundamentally dependent on long cosmic timescales."
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "The author starts with laws operating at the smallest scale and claims that those laws can also account for larger structures and more complex phenomena. The decisive qualification is that no extra laws or forces are required as the explanation moves from atoms to the wider universe. Option 1 expresses that continuity. It need not mean that an atom and a galaxy behave identically; the same underlying laws can give rise to different outcomes.",
+          "",
+          "Option 5 borrows “long enough cosmic timescales” but changes the claim. The passage gives the laws enough time to account for the whole history of emergence. It does not say that every individual event takes a cosmically long time. Option 2 proposes a change in laws. Neither randomness in option 3 nor spontaneity in option 4 follows from the existence of an underlying explanation.",
+          "",
+          "A counterexample exposes the error in option 5. Suppose an individual rearrangement of atoms takes only a moment. That would be entirely consistent with the claim that, given a long enough history, the same laws account for the emergence of life. It would be inconsistent with the claim that every phenomenon requires a long timescale. The passage supports an inference about which laws apply across scales. It gives no minimum duration for any particular event.",
+          "",
+          "Reference check: MBA Karo Q.7 (C) | Cracku Q.12 (C)."
+        ]
+      }
+    ],
+    "category": "Critical Reasoning",
+    "id": "2023-valr-3",
+    "year": 2023,
+    "section": "VALR",
+    "title": "Question 3"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 4,
+        "body": [
+          "Which of the following sentences have the CORRECT usage of punctuation?"
+        ],
+        "options": [
+          [
+            "Italy is famous for its composers and musicians, France, for its chefs and philosophers, and Poland, for its mathematicians and logicians."
+          ],
+          [
+            "Italy is famous for its composers and musicians, France for its chefs and philosophers, Poland for its mathematicians and logicians."
+          ],
+          [
+            "Italy is famous for its composers and musicians. France for its chefs and philosophers. Poland for its mathematicians and logicians."
+          ],
+          [
+            "Italy is famous for their composers and musicians; France, for their chefs and philosophers; Poland for their mathematicians and logicians."
+          ],
+          [
+            "Italy is famous, for their composers and musicians; France, for their chefs and philosophers; Poland for their mathematicians and logicians."
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "Read the sentence aloud while mentally restoring the omitted words: Italy is famous for one thing, France is famous for another, and Poland is famous for a third. Option 1 writes the full predicate once. The commas after “France” and “Poland” mark the places where “is famous” is understood, and “and” introduces the last member of the series. Each country also has the singular possessive “its”.",
+          "",
+          "Option 2 drops both the internal omission marks and the final conjunction, making the structure harder to follow. Option 3 puts full stops before two groups of words that lack an expressed main verb. Semicolons can legitimately separate elaborate items in a series; their presence alone does not disqualify options 4 and 5. Those versions handle the two shortened constructions inconsistently and switch to “their”. Option 5 also inserts a comma between “famous” and its complement “for …”.",
+          "",
+          "The commas in option 1 do two jobs. After “musicians” and “philosophers”, they separate the three country entries. Immediately after “France” and “Poland”, they signal that the reader should supply the predicate already used for Italy. The internal commas are a recognised way of marking an omission, not a rule requiring a comma after every country name. This explains why restoring the missing words is a better test than simply counting punctuation marks.",
+          "",
+          "Reference check: MBA Karo Q.4 (B) | Cracku Q.11 (E)."
+        ]
+      }
+    ],
+    "category": "Punctuation",
+    "id": "2023-valr-4",
+    "year": 2023,
+    "section": "VALR",
+    "title": "Question 4"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 5,
+        "body": [
+          "Fill up the blanks with appropriate words.",
+          "",
+          "Oil painting did to appearance what capital did to social____________. It reduced everything to the __________of objects. Everything became __________because everything became a commodity. All reality was mechanically__________ by its materiality."
+        ],
+        "options": [
+          [
+            "Reality, randomness, saleable, located"
+          ],
+          [
+            "Relations, equality, exchangeable, measured"
+          ],
+          [
+            "Construction, minuteness, commercial, evaluated"
+          ],
+          [
+            "Justice, level, expensive, understood"
+          ],
+          [
+            "Setup, understanding, useless, identified"
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "Start with the third blank, where “because” gives the strongest clue. A commodity can be exchanged. Calling everything a commodity therefore explains why everything became “exchangeable”. It does not explain why everything became expensive, useless or small. Now check the rest of the option. “Social relations” naturally names the relationships affected by capital. Treating things on a common footing as objects makes them comparable; that is the sense of “equality” here. Their material qualities then supply the basis on which they are “measured”.",
+          "",
+          "Option 1 is tempting because a commodity is saleable. But “randomness of objects” gives no basis for the comparison, and being “located” by materiality does not complete the argument about valuation. One plausible word cannot rescue the rest of that set.",
+          "",
+          "The analogy pairs two changes: capital changes relations between people, and oil painting changes how appearances are represented. Read “equality” in the economic sense invited by “commodity”: very different things can be treated as comparable objects of exchange. The claim is not that a loaf of bread and a jewel have equal prices. “Measured” completes the same thought because the sentence has moved from social or aesthetic differences to a material basis for comparison.",
+          "",
+          "Reference check: MBA Karo Q.9 (C) | Cracku Q.9 (B)."
+        ]
+      }
+    ],
+    "category": "Fill in the Blanks",
+    "id": "2023-valr-5",
+    "year": 2023,
+    "section": "VALR",
+    "title": "Question 5"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 6,
+        "body": [
+          "Read the following sentences carefully.",
+          "",
+          "1. The exam will begin from 2:00 p.m. on January 8th.",
+          "2. While entering into the college building, he saw the statue of Mahatma Gandhi.",
+          "3. The government has entered into a discussion with the local bodies for keeping the streets clean.",
+          "4. I will start my world tour from Sri Lanka.",
+          "5. Amitabh Bacchan is married with Jaya Bacchan",
+          "6. I have been working on this project for three weeks.",
+          "From the following, choose the option having all the CORRECT sentences."
+        ],
+        "options": [
+          [
+            "1, 2, 5"
+          ],
+          [
+            "3, 4, 6"
+          ],
+          [
+            "2, 3, 5"
+          ],
+          [
+            "4, 5, 6"
+          ],
+          [
+            "1, 3, 4"
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "Sentence 3 uses “enter into” with an activity: one can enter into a discussion or an agreement. Sentence 4 uses “from” to identify the geographical starting point of a journey. Sentence 6 uses “for” with a duration, and the present perfect continuous makes sense for work that began earlier and is continuing. Together they give 3, 4 and 6.",
+          "",
+          "The contrast between sentences 2 and 3 is particularly useful. With a building as the direct object, standard exam usage is “enter the college building”. The idiom “enter into a discussion” does not license “enter into” indiscriminately. For the exam’s single starting time in sentence 1, the expected form is “begin at 2:00 p.m.” In sentence 5 the relationship is expressed by “married to”. Option 5 gets 3 and 4 right but includes sentence 1 in place of 6.",
+          "",
+          "The choices can also be narrowed without relying on which phrasing sounds familiar. Sentence 5 appears in options 1, 3 and 4. Correcting “married with” to “married to” eliminates all three. Options 2 and 5 now share sentences 3 and 4, so the decision is between 6 and 1. “For three weeks” answers “for how long?”, whereas “2:00 p.m.” answers “at what time?”. That distinction settles the pair. “From” would be natural if the speaker were specifying a time range, such as “from two to four”.",
+          "",
+          "Reference check: MBA Karo Q.1 (E) | Cracku Q.7 (B)."
+        ]
+      }
+    ],
+    "category": "Grammar",
+    "id": "2023-valr-6",
+    "year": 2023,
+    "section": "VALR",
+    "title": "Question 6"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 7,
+        "body": [
+          "Read the following sentences carefully.",
+          "",
+          "1. The boss accused her employee for stealing information.",
+          "2. The boss had better discuss the issue with the employee concerned.",
+          "3. The India of 2022 is very different from the India of 1947.",
+          "4. The government is committed to providing people with food.",
+          "5. He is good in playing the piano.",
+          "",
+          "From the following, identify the option with INCORRECT sentences."
+        ],
+        "options": [
+          [
+            "1, 2"
+          ],
+          [
+            "2, 3"
+          ],
+          [
+            "3, 4"
+          ],
+          [
+            "4, 5"
+          ],
+          [
+            "1, 5"
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "The question asks for the incorrect sentences. In sentence 1, the construction is “accuse someone of doing something”. The word “for” would fit a different construction, such as “criticise someone for doing something”. In sentence 5, ability in an activity is expressed by “good at playing the piano”. These are sentences 1 and 5.",
+          "",
+          "The other three contain forms that can look unusual but have a clear grammatical explanation. “Had better” in sentence 2 takes the base verb “discuss”. In sentence 3, “the India of 2022” identifies India as it was at a particular time, so the definite article is justified. In sentence 4, “to” in “committed to” is a preposition and can be followed by “providing”. Option 1 is a trap for anyone who spots the first error and stops checking the pair.",
+          "",
+          "Two small substitutions make the errors easier to hear. Turn sentence 1 into a noun phrase: “the accusation of theft” points back to “accused … of stealing”. Turn sentence 5 into a question: “What is he good at?” naturally takes “playing the piano” as its answer. By contrast, sentence 4 survives a noun substitution: “committed to the project” and “committed to providing food” have the same structure. Seeing “to” followed by an -ing form is therefore no reason to mark sentence 4 incorrect.",
+          "",
+          "Reference check: MBA Karo Q.12 (C) | Cracku Q.5 (C)."
+        ]
+      }
+    ],
+    "category": "Grammar",
+    "id": "2023-valr-7",
+    "year": 2023,
+    "section": "VALR",
+    "title": "Question 7"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 8,
+        "body": [
+          "Read the following excerpt carefully.",
+          "",
+          "In the future, hydrogen may form a significant part of our energy systems. Today it is mostly used in oil refineries and fertiliser but in the future hydrogen could power our cars, heat our homes, and fuel industry. A recent McKinsey study suggested that in less than 25 years, hydrogen could account for 18% of global energy consumption and reduce carbon dioxide emissions from current levels by some 6 gigatons….",
+          "",
+          "Which of the following sentences will MOST logically complete the above excerpt?"
+        ],
+        "options": [
+          [
+            "The impact of such a change in the energy system would be huge, potentially generating $2,500 billion in revenue globally and creating more than 30 million jobs."
+          ],
+          [
+            "Earlier, experts thought that hydrogen fuel would be too expensive."
+          ],
+          [
+            "Despite the potential, 90% of the general population knew nothing about hydrogen technology."
+          ],
+          [
+            "Germany unsuccessfully experimented with trains fuelled by hydrogen."
+          ],
+          [
+            "Hydrogen can be made through reformation, electrolysis, or pyrolysis, comes labelled in different colours from simple green to more complicated turquoise, can be stored as a gas, cryogenic liquid, converted to ammonia or even borane and then finally made useful through a fuel cell, engine, or burner."
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "The excerpt moves from current uses of hydrogen to much wider possible uses, then quantifies the potential change in energy consumption and emissions. Option 1 begins with “such a change”, which refers directly to the shift just described. Its figures for possible revenue and jobs extend the projection into economic consequences. “Potentially” also preserves the cautious language of “may” and “could”.",
+          "",
+          "Option 5 contains relevant information about hydrogen, but relevance to the topic is insufficient. It changes the question from what widespread adoption could achieve to how the fuel is made and stored. Options 2, 3 and 4 introduce past doubts, public awareness or an unsuccessful trial. Any could start a paragraph about obstacles, but the given excerpt has prepared the reader for the scale and effects of adoption.",
+          "",
+          "Look at the units in the final sentence: years, percentage of consumption and gigatons of emissions. Option 1 continues the same kind of estimate in two more units, revenue and jobs. It says what the projected transition could amount to, at the same global scale and on the same future-facing terms. The German train in option 4 changes both scale and direction, from a worldwide projection to one unsuccessful past trial, without a linking sentence to explain why that exception has become the focus.",
+          "",
+          "Reference check: MBA Karo Q.6 (E) | Cracku Q.10 (A)."
+        ]
+      }
+    ],
+    "category": "Para Completion",
+    "id": "2023-valr-8",
+    "year": 2023,
+    "section": "VALR",
+    "title": "Question 8"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 9,
+        "body": [
+          "Read the following passage and answer the question that follows.",
+          "",
+          "More people signed up for Harvard’s online courses in a year, for example, than have attended the university in its 377 years of existence. In the same spirit, there are more unique visits each month to the WebMD network, a collection of health websites, than to all the doctors working in the United States. In the legal world, three times as many disagreements each year amongst eBay traders are resolved using ‘online dispute resolution’ than there are lawsuits filed in the entire US court system. On its sixth birthday, the Huffington Post had more unique monthly visitors than the website of the New York Times, which is almost 164 years of age. The British tax authorities use a fraud-detection system that holds more data than the British Library (which has copies of every book ever published in the UK). In 2014, the US tax authorities received electronic tax returns from almost 48 million people who had used online tax preparation software rather than a tax professional to help them. The architectural firm Gramazio & Kohler used a group of autonomous flying robots to assemble a structure out of 1500 bricks. The consulting firm Accenture has 750 hospital nurses on its staff, while Deloitte, founded as an audit practice 170 years ago, now has over 200,000 professionals and its own full-scale corporate university set in a 700,000-square-foot campus in Texas.",
+          "",
+          "The author of the above paragraph is trying to conclude something by citing different pieces of evidence. What could the author be trying to prove?"
+        ],
+        "options": [
+          [
+            "How old firms are dying."
+          ],
+          [
+            "How new organizational forms are emerging"
+          ],
+          [
+            "How automation is taking away jobs traditionally done by humans."
+          ],
+          [
+            "How professionals are getting replaced by technology"
+          ],
+          [
+            "What old firms can do to survive."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "Look for an explanation broad enough to cover the last two examples as well as the first ones. Online teaching, digital dispute resolution and tax software show familiar professional services being delivered in new ways and at a different scale. The nurses employed by a consultancy and the university run by an accounting firm show something else: organisations are also taking on functions previously associated with other kinds of institutions. Option 2 covers both changes.",
+          "",
+          "Options 3 and 4 fit the robots and perhaps the tax software, but cannot explain why Accenture employs nurses or Deloitte operates a university. Those examples concern organisations bringing professionals and activities together in new combinations. Option 1 also fails on the long-established firms adapting successfully. Option 5 turns the examples into advice about survival, although the author offers observations rather than a prescription.",
+          "",
+          "The strongest test is to try to falsify each proposed conclusion using an example from the paragraph itself. Harvard’s online enrolment figures show an old institution reaching people through a new channel. They do not show Harvard dying, or its teachers losing their jobs. Deloitte’s university likewise expands what an existing firm does. An account of organisational change survives both examples. A blanket claim about replacement or decline needs employment or survival evidence that the paragraph never supplies.",
+          "",
+          "Reference check: MBA Karo Q.2 (D) | Cracku Q.3 (A)."
+        ]
+      }
+    ],
+    "category": "Critical Reasoning",
+    "id": "2023-valr-9",
+    "year": 2023,
+    "section": "VALR",
+    "title": "Question 9"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 10,
+        "body": [
+          "Read the following statements.",
+          "The leave policy is bound to be unpopular either with the management or among workers. If the leave policy is unpopular with the management, it should be modified. We should adopt a new policy if it is unpopular with workers.",
+          "If the above statements are true, which one of the following MUST also be true?"
+        ],
+        "options": [
+          [
+            "We should attempt to popularize the leave policy among either the management or workers."
+          ],
+          [
+            "We should modify the leave policy only if this will not reduce its popularity among workers."
+          ],
+          [
+            "We should modify the leave policy if modification will not reduce its popularity with the management."
+          ],
+          [
+            "If the leave policy is popular among workers, then we should adopt a new policy."
+          ],
+          [
+            "If the leave policy is popular with the management, then we should adopt a new policy."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "Assume the condition in option 5: management likes the existing policy. The first premise says that at least one of the two groups finds it unpopular. Management has just been ruled out, so workers must be the dissatisfied group. The last premise supplies the consequence of worker dissatisfaction: adopt a new policy. Every step follows even if the original “either” leaves open the possibility that both groups might dislike the policy in some other case.",
+          "",
+          "Option 4 makes the revealing reverse mistake. If workers like the policy, management must be the dissatisfied group. Management dissatisfaction triggers modification; the premises do not require adoption of a new policy in that case. Options 1–3 introduce strategies about winning popularity or predicting the effect of modifications. No premise makes any of those strategies necessary.",
+          "",
+          "Try the allowed case in which workers like the policy and management dislikes it. Following the stated rule, the organisation modifies the existing policy and keeps it. Every premise can still be true. Option 4 would nevertheless require a new policy, so this one case proves it is not a necessary conclusion. There is no corresponding counterexample to option 5: once management likes the policy, the first rule forces worker dissatisfaction, and the last rule explicitly requires replacement.",
+          "",
+          "Reference check: MBA Karo Q.10 (E) | Cracku Q.1 (C)."
+        ]
+      }
+    ],
+    "category": "Critical Reasoning",
+    "id": "2023-valr-10",
+    "year": 2023,
+    "section": "VALR",
+    "title": "Question 10"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 11,
+        "body": [
+          "Read the following passage and answer the question that follows.",
+          "As a generation, we are rethinking what we are to others. Our technological prowess has become a wireless lifeline for others. Some of us apply ourselves to innovation: hackathons and other forms of technological creativity. Our families look to us to know how to use technology both to waste time and to make meaning. Some of us set up Facetime for those denied face‐to‐face time. We show them it will be OK, that digital relationships are real relationships – though in fact we are not always sure.",
+          "Which of the following, will be a most MEANINGFUL conclusion of the passage?"
+        ],
+        "options": [
+          [
+            "Change is the only constant in life, so people must embrace technology"
+          ],
+          [
+            "Technological advancement helps society derive meaning from work"
+          ],
+          [
+            "The Pandemic has increased societal dependence on technology"
+          ],
+          [
+            "Technology usage has changed social relations for this generation"
+          ],
+          [
+            "Technology is destroying families and communities"
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "The opening asks what this generation has become “to others”. The examples answer that question. Family members turn to them for help; people separated physically depend on them to arrange contact; even the distinction between a digital relationship and a real one has become a matter for discussion. Option 4 captures the change in roles and relationships without requiring the writer to resolve every doubt about it.",
+          "",
+          "Option 3 offers a plausible background for remote contact but names a pandemic the passage never identifies. Option 2 shifts the focus to meaning derived from work. Option 5 gives a wholly destructive account despite examples of people helping one another. Option 1 turns the description into a broad duty to embrace technology. The last line’s uncertainty is a good reason to avoid either a blanket endorsement or a blanket condemnation.",
+          "",
+          "The final admission of doubt is evidence in its own right. The speaker can arrange a video call and still wonder what kind of relationship it creates. That uncertainty leaves room for both gains and losses. It also shows that the change extends beyond owning a device: members of a family now rely on one another differently, and they have to reconsider what counts as being present for someone. Option 4 accommodates both observations, while the sweeping prescription in option 1 resolves a question the speaker deliberately leaves open.",
+          "",
+          "Reference check: MBA Karo Q.3 (E) | Cracku Q.6 (D)."
+        ]
+      }
+    ],
+    "category": "Critical Reasoning",
+    "id": "2023-valr-11",
+    "year": 2023,
+    "section": "VALR",
+    "title": "Question 11"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 12,
+        "body": [
+          "When facing various challenges, people in today’s digital world heavily rely on private, online information-seeking behaviour. Individuals who experience depression will often attempt to understand their predicament and seek remedy by searching the Internet for depression-related information and treatment. A recent report says that there exists evidence of many searches comprising the word depression, during and just after the elections, in country Y. So, it can be concluded that the election is experienced by many people in country Y as a truly psychologically traumatizing event—and as such as being potentially depressionogenic.",
+          "",
+          "Which of the following statements MOST seriously weakens the conclusion drawn in the passage?"
+        ],
+        "options": [
+          [
+            "Per day sale of anti-depression drugs is constant across the years in country Y."
+          ],
+          [
+            "Many people do not use the Internet in country X."
+          ],
+          [
+            "Election is a festival in some countries, people happily choose their leader by casting votes."
+          ],
+          [
+            "A survey in country Y shows that an election can cause a significant increase in the average level of depression."
+          ],
+          [
+            "Depression-related advertisements are on the rise during and just after the election in country Y."
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "The report counts searches for the word “depression”. The author uses those searches to infer that the election caused psychological distress. There are two gaps in that reasoning. We do not know whether there were more searches than usual, and the search term alone tells us little about why someone typed it.",
+          "",
+          "Option 1 is the keyed answer. It gives us a separate observation from country Y: daily sales of antidepressants remained steady. If election-related distress had led more people to seek treatment with those medicines, we might expect sales to rise. Steady sales weaken that expectation. The evidence is indirect, since someone who feels distressed may search for information without buying medicine.",
+          "",
+          "Option 5 is a credible rival. More depression-related advertising around the election gives people another reason to search at precisely that time. That possibility weakens the link between searches and distress, even though the option leaves open how many searches the advertisements might explain. The distinction is that option 1 checks the proposed increase in distress against a separate indicator, while option 5 offers another explanation for the searches. Option 2 concerns country X, option 3 describes elections in unspecified countries, and option 4 supports the author’s conclusion.",
+          "",
+          "Reference check: MBA Karo Q.5 (A) | Cracku Q.4 (E)."
+        ]
+      }
+    ],
+    "category": "Critical Reasoning",
+    "id": "2023-valr-12",
+    "year": 2023,
+    "section": "VALR",
+    "title": "Question 12"
+  },
+  {
+    "passage": [
+      "2023VALR-POEM-Q.13-14",
+      "",
+      "Read the poem and answer the TWO questions that follow.",
+      "",
+      "The slow person you left behind when, finally,",
+      "you mastered the world, and scaled the heights you now command,",
+      "where is he while you",
+      "walked around the shaved lawn in your plus fours,",
+      "organizing with an electric clipboard",
+      "your big push to tomorrow?",
+      "Oh, I have come across him, yes, I have, more than once,",
+      "coaxing his battered grocery cart down the freeway meridian,",
+      "Others see in you sundry mythic types distinguished",
+      "not just in themselves but by the stories",
+      "we put in with beginnings, ends, surprises:",
+      "the baby Oedipus on the hillside with his broken feet",
+      "or the dog whose barking saves the grandmother",
+      "flailing in the millpond beyond the weir,",
+      "dragged down by her woolen skirt.",
+      "He doesn’t see you as a story, though.",
+      "He feels you as his atmosphere. When your sun shines,",
+      "he chorteles. When your barometric pressure drops",
+      "and the thunder heads gather,",
+      "he huddles under the overpass and writes me long letters with",
+      "the study little pencil he steals from the public library.",
+      "He asks me to look out for you."
+    ],
+    "questions": [
+      {
+        "number": 13,
+        "body": [
+          "Which of the following BEST captures the theme of the poem?"
+        ],
+        "options": [
+          [
+            "The poem is exploring the lives of the rich and the poor"
+          ],
+          [
+            "The poem is examining a loss of trust between old friends"
+          ],
+          [
+            "The poem is celebrating success and moaning losses"
+          ],
+          [
+            "The poem is analysing a person’s past and present"
+          ],
+          [
+            "The poem is meaninglessly brooding over the past"
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "The opening asks what became of the person “you left behind” when you became successful. The poem then gives the two figures different ways of moving through the world: one plans the next achievement and the other pushes a battered cart. Yet their lives remain connected. Changes in the successful person’s fortunes register as changes in the other’s weather, and the supposedly discarded figure still asks the speaker to look after the successful one. Option 4 explains both their separation and their continuing relationship as a way of examining past and present selves.",
+          "",
+          "Option 1 captures the difference in circumstances but misses why one figure experiences the other so intimately. Option 2 requires a breach of trust for which there is little evidence. The last gesture is protective. Options 3 and 5 impose a simple verdict of celebration or pointless regret on a poem that keeps both figures in view.",
+          "",
+          "The detail that most resists a simple rich-versus-poor reading is the final request. The person with the battered cart asks the speaker to look after the successful figure. If the poem merely contrasted prosperity with hardship, we might expect concern to flow the other way. Here the apparently abandoned figure remains invested in the life that has moved on. That ending gives the first question, about the self one “left behind”, a second meaning: the past has survived the very act of leaving it behind.",
+          "",
+          "Reference check: MBA Karo Q.19 (D) | Cracku Q.19 (D)."
+        ]
+      },
+      {
+        "number": 14,
+        "body": [
+          "Which of the following statements BEST interprets the lines “He doesn’t see you as a story, though/He feels you as his atmosphere”?"
+        ],
+        "options": [
+          [
+            "Your present subsumes your past"
+          ],
+          [
+            "You are not a narrative of the past"
+          ],
+          [
+            "You are larger than life"
+          ],
+          [
+            "You are haunted by your past"
+          ],
+          [
+            "You are an extension of the past"
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "First establish the direction of the comparison. “He” is the slower figure left behind; “you” is the figure who has gone on to succeed. An atmosphere surrounds someone, and changes in it affect what that person feels and does. The next lines illustrate this: sunshine brings delight; falling pressure sends him into shelter. The present self has become the encompassing reality within which the earlier self continues to live. That is the sense of “subsumes” in option 1. It means includes or encompasses, rather than erases.",
+          "",
+          "Option 5 says the present grew out of the past, a plausible general observation, but it reverses the emphasis of this image. Option 4 similarly makes the successful figure the one experiencing the haunting. Option 2 picks up the word “story” yet misses the positive meaning supplied by “atmosphere”. Option 3 captures importance without explaining dependence.",
+          "",
+          "The two sentences also contrast ways of knowing someone. Other people can cast the successful figure as a hero in a story with a beginning and an ending. The slower figure experiences that same person more immediately, as conditions under which he lives day by day. “Larger than life” would explain why outsiders might mythologise the person; it does little to explain why the slower figure shelters when the pressure drops. The change of weather is what makes the direction of the dependence clear.",
+          "",
+          "Reference check: MBA Karo Q.20 (B) | Cracku Q.20 (D)."
+        ]
+      }
+    ],
+    "category": "Poetry",
+    "id": "2023-valr-13",
+    "year": 2023,
+    "section": "VALR",
+    "title": "Poem 1"
+  },
+  {
+    "passage": [
+      "2023VALR-RC-Q.15-17",
+      "",
+      "Read the following passage and answer the THREE questions that follow.",
+      "",
+      "Socrates believed that akrasia (meaning procrastination) was, strictly speaking, impossible, since we could not want what is bad for us; if we act against our own interests, it must be because we don’t know what’s right. Loewenstein, similarly, is inclined to see the procrastinator as led astray by the “visceral” rewards of the present. As the nineteenth-century Scottish economist John Rae put it, “The prospects of future good, which future years may hold on us, seem at such a moment dull and dubious, and are apt to be slighted, for objects on which the daylight is falling strongly, and showing us in all their freshness just within our grasp.” Loewenstein also suggests that our memory for the intensity of visceral rewards is deficient: when we put off preparing for that meeting by telling ourselves that we’ll do it tomorrow, we fail to take into account that tomorrow the temptation to put off work will be just as strong.",
+      "",
+      "Ignorance might also affect procrastination through what the social scientist Jon Elster calls “the planning fallacy.” Elster thinks that people underestimate the time “it will take them to complete a given task, partly because they fail to take account of how long it has taken them to complete similar projects in the past and partly because they rely on smooth scenarios in which accidents or unforeseen problems never occur.”"
+    ],
+    "questions": [
+      {
+        "number": 15,
+        "body": [
+          "According to the passage, in regard to time, which of the following statements gives the BEST reason for procrastination?"
+        ],
+        "options": [
+          [
+            "Time is not planned according to the task"
+          ],
+          [
+            "Time is taken as linear in the task"
+          ],
+          [
+            "Time is estimated according to the new task"
+          ],
+          [
+            "Time is underestimated for a particular task"
+          ],
+          [
+            "Time is not taken into account"
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "“In regard to time” directs attention specifically to Elster’s planning fallacy. Imagine someone allots an afternoon to a task that took two days on each previous attempt. The person has planned the task and taken time into account, but the estimate is too short. The passage identifies two ways this happens: overlooking previous experience and picturing a smooth run with no unforeseen delays. Option 4 names the error precisely.",
+          "",
+          "Option 1 describes poor planning too generally; it does not tell us which way the estimate goes wrong. Option 3 mentions the new task but loses the underestimate. Option 5 says time is ignored altogether, although an estimate has plainly been made. Nothing in the passage requires the view about linear time introduced in option 2.",
+          "",
+          "Separate the two explanations offered by the passage. Loewenstein asks why an immediate reward seems so attractive; Elster asks why someone believes there will be enough time later. The phrase “in regard to time” steers this question towards Elster. A person who knows a task will take six hours but chooses to watch a film may illustrate temptation. A person who sets aside two hours for a task that has repeatedly taken six illustrates the particular error the answer requires.",
+          "",
+          "Reference check: MBA Karo Q.21 (D) | Cracku Q.16 (D)."
+        ]
+      },
+      {
+        "number": 16,
+        "body": [
+          "Which of the following statements can be BEST inferred from the passage about procrastination?"
+        ],
+        "options": [
+          [
+            "It is an act against our own interests because of our ignorance."
+          ],
+          [
+            "It is a tendency of postponing the present work to the future."
+          ],
+          [
+            "It is a success of self-regulation and planning."
+          ],
+          [
+            "It is an irrational delay of task despite potentially negative consequences."
+          ],
+          [
+            "It is a mistake that happens due to myopic vision and linear thinking."
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "Socrates supplies the starting problem: how could people knowingly choose what goes against their interests? His answer invokes ignorance. The subsequent writers give that idea more specific forms. A person misjudges how powerful tomorrow’s temptations will be, or misjudges how much time a job will require. In both cases, a mistaken understanding makes a self-defeating delay look reasonable at the moment of choice. Option 1 connects the phenomenon to the explanation developed in the passage.",
+          "",
+          "Option 4 is a good general description of procrastination and the closest competitor. But the question asks what can be inferred from this discussion. Calling delay irrational describes the outcome; it leaves out the errors of judgement that the authors investigate. Option 2 also includes sensible postponements. Option 3 reverses the planning failure, and option 5 adds “linear thinking”, a cause the authors do not identify.",
+          "",
+          "“Ignorance” here has specific objects. It can mean poor knowledge of how strongly a reward will tempt us tomorrow, or a faulty estimate of the time a task will take. A procrastinator can be well informed about the deadline and still make either error. That is why option 1 says more than “the consequences may be bad”. Option 4 would fit even someone who accurately foresaw the delay, its cost and every temptation involved. Such a case bypasses precisely the failures of understanding explored by the authors.",
+          "",
+          "Reference check: MBA Karo Q.22 (A) | Cracku Q.17 (C)."
+        ]
+      },
+      {
+        "number": 17,
+        "body": [
+          "Which of the following is the meaning that comes CLOSEST to “our memory for the intensity of visceral rewards is deficient” as suggested by Loewenstein?"
+        ],
+        "options": [
+          [
+            "Our brain does not capture the intensity of pleasure we get by procrastination."
+          ],
+          [
+            "Our brain partially captures the memory of rewards we get by procrastination."
+          ],
+          [
+            "Our brain does not differentiate memories of different rewards we get by procrastinating."
+          ],
+          [
+            "Our brain does not support us with memories which can stop us from procrastinating further."
+          ],
+          [
+            "Our brain does not support us in recalling intense memories while procrastinating further."
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "Suppose you put off preparing for a meeting because watching a film feels more appealing tonight. You remember the film when you plan tomorrow’s work. What you underestimate is how tempting another film will feel tomorrow evening. That is the difficulty Loewenstein identifies: remembering what you enjoyed does not guarantee that you will remember the strength of its pull when you make your next plan.",
+          "",
+          "Option 4 captures the consequence. If you could draw fully on tonight’s experience, you would have a reason to question the promise that tomorrow will be easier. Without that warning, you may postpone the work again.",
+          "",
+          "Options 1 and 2 are close because they mention pleasure or memory. Both locate the reward in procrastination itself. The passage allows a simpler explanation: the reward comes from whatever you choose to do instead of working. Option 2 also says only that the memory is partial. Loewenstein identifies exactly what we underestimate and why that matters for our next decision. Option 3 introduces difficulty distinguishing one reward from another. Option 5 describes difficulty recalling intense memories in general. Neither captures the mistake we make when planning tomorrow’s work.",
+          "",
+          "Reference check: MBA Karo Q.23 (E) | Cracku Q.18 (B)."
+        ]
+      }
+    ],
+    "category": "Reading Comprehension",
+    "id": "2023-valr-15",
+    "year": 2023,
+    "section": "VALR",
+    "title": "Passage 2"
+  },
+  {
+    "passage": [
+      "2023VALR-RC-Q.18-20",
+      "",
+      "Read the following passage and answer the THREE questions that follow.",
+      "",
+      "Interpretation in our own time, however, is even more complex. For the contemporary zeal for the project of interpretation is often prompted not by piety toward the troublesome text (which may conceal an aggression), but by an open aggressiveness, an overt contempt for appearances. The old style of interpretation was insistent, but respectful; it erected another meaning on top of the literal one. The modern style of interpretation excavates, and as it excavates, destroys; it digs “behind” the text, to find a sub-text which is the true one. The most celebrated and influential modern doctrines, those of Marx and Freud, actually amount to elaborate systems of hermeneutics, aggressive and impious theories of interpretation. All observable phenomena are bracketed, in Freud’s phrase, as manifest content. This manifest content must be probed and pushed aside to find the true meaning—the latent content beneath. For Marx, social events like revolutions and wars; for Freud, the events of individual lives (like neurotic symptoms and slips of the tongue) as well as texts (like a dream or a work of art)—all are treated as occasions for interpretation. According to Marx and Freud, these events only seem to be intelligible. Actually, they have no meaning without interpretation. To understand is to interpret. And to interpret is to restate the phenomenon, in effect to find an equivalent for it.",
+      "Thus, interpretation is not (as most people assume) an absolute value, a gesture of mind situated in some timeless realm of capabilities. Interpretation must itself be evaluated, within a historical view of human consciousness. In some cultural contexts, interpretation is a liberating act. It is a means of revising, of transvaluing, of escaping the dead past. In other cultural contexts, it is reactionary, impertinent, cowardly and stifling."
+    ],
+    "questions": [
+      {
+        "number": 18,
+        "body": [
+          "What does the author mean by “Thus, interpretation is not…a gesture of mind situated in some timeless realm of capabilities?”"
+        ],
+        "options": [
+          [
+            "Interpretation is an act of mind which is situated in a changeless domain."
+          ],
+          [
+            "Interpretation is about erecting another meaning on top of the literal one."
+          ],
+          [
+            "Interpretation is being evaluative of the meaning created by an authority."
+          ],
+          [
+            "Interpretation is about revisiting and reinventing meanings."
+          ],
+          [
+            "Interpretation is act of understanding, developed by timeless experts."
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "Read the sentence immediately after the quotation. The author says interpretation must itself be evaluated historically. An approach that helps people escape an inherited way of seeing in one setting can become restrictive in another. The earlier contrast between adding a meaning to the text and digging beneath it offers a concrete example of interpretive practices changing. Option 4 is the closest available answer: meanings are revisited and can be made anew. More precisely, the value of doing so also changes with the cultural setting.",
+          "",
+          "Options 1 and 5 retain the very timelessness that the sentence rejects. Option 2 gives a real description from the passage, but it applies specifically to the older style. Option 3 narrows the issue to judging meaning supplied by an authority. Neither the quoted line nor the explanation following it imposes that restriction.",
+          "",
+          "There are two levels of judgement in the last paragraph. At the first level a reader interprets a work. At the second level the author asks what that practice of interpretation achieves in a particular society: does it free readers to reconsider inherited assumptions, or does it impose another rigid framework? “Timeless” is rejected at this second level. Option 4 is an approximation because it describes the capacity for renewed meanings; the passage goes further by asking when that renewal helps and when it stifles.",
+          "",
+          "Reference check: MBA Karo Q.16 (D) | Cracku Q.13 (E)."
+        ]
+      },
+      {
+        "number": 19,
+        "body": [
+          "According to the passage, which of the following is NOT an act of interpretation?"
+        ],
+        "options": [
+          [
+            "Critical appreciation of a literary text"
+          ],
+          [
+            "Labelling a text as blasphemous"
+          ],
+          [
+            "Investigating class-conflict in Charles Dicken’s novels"
+          ],
+          [
+            "Searching for underlying themes in a historical document"
+          ],
+          [
+            "Finding underlying causes of a social evil described in a book"
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "The passage treats interpretation as an attempt to say what a text, event or symptom means, often by looking beneath its appearance. Investigating conflict between social classes in a novel, uncovering a theme in a document and seeking causes beneath a depicted social evil all perform that operation. Critical appreciation can likewise explain how a literary work creates meaning.",
+          "",
+          "Option 2, as worded, supplies only a verdict: the text is labelled blasphemous. It classifies the work against a religious standard without identifying a meaning beneath the words. A reader might reach such a verdict after a detailed interpretation. The option describes only the act of labelling, however, and the question asks which stated activity least resembles the interpretive work defined by the passage.",
+          "",
+          "Compare two possible comments on the same book. “This book is blasphemous” states a classification. “The courtroom in this book represents the author's conflict with religious authority” proposes a second level of meaning and identifies a feature of the work that carries it. The second comment illustrates the passage’s sense of interpretation. The difference lies in what the reader actually does with the text. A religious subject can be interpreted just as readily as a political or psychological one.",
+          "",
+          "Reference check: MBA Karo Q.17 (E) | Cracku Q.14 (C)."
+        ]
+      },
+      {
+        "number": 20,
+        "body": [
+          "Which of the following BEST differentiates manifest content from the latent content?"
+        ],
+        "options": [
+          [
+            "Manifest content is loaded whereas latent content is elusive"
+          ],
+          [
+            "Manifest content is obscure whereas latent content is lucid"
+          ],
+          [
+            "Manifest content is a superset whereas latent content is a subset"
+          ],
+          [
+            "Manifest content is apparent whereas latent content is hidden"
+          ],
+          [
+            "Manifest content is natural whereas latent content is cultural"
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "The author supplies a near-definition. What can be observed belongs to the manifest level; the interpreter probes beneath it to uncover latent content. In the example of a dream, the dream as remembered and described would be the starting material. The significance an interpreter believes the dream conceals would be latent. Option 4 reproduces that distinction in the fewest assumptions.",
+          "",
+          "“Hidden” describes accessibility, not necessarily difficulty once something has been uncovered. That is why option 2's obscure/lucid pairing is unhelpful. Option 1 uses vague adjectives that fail to distinguish the two levels. Option 3 invents a relationship between sets, and option 5 assigns one level to nature and the other to culture. The passage uses none of those distinctions.",
+          "",
+          "A slip of the tongue provides another example from the passage. The word a person actually utters belongs to the manifest material. An analyst’s account of the wish or conflict the slip might express belongs to the latent level. The utterance could itself be confusing, and the proposed explanation could be perfectly clear once stated. That possibility shows why “obscure” and “lucid” in option 2 measure something different from “manifest” and “latent”.",
+          "",
+          "Reference check: MBA Karo Q.18 (B) | Cracku Q.15 (A)."
+        ]
+      }
+    ],
+    "category": "Reading Comprehension",
+    "id": "2023-valr-18",
+    "year": 2023,
+    "section": "VALR",
+    "title": "Passage 3"
+  },
+  {
+    "passage": [
+      "2023VALR-RC-Q.21-23",
+      "",
+      "Read the following passage and answer the THREE questions that follow.",
+      "",
+      "Corporations continue to ignore the threat of global warming, probably because global warming is a hyper-object, very difficult to touch and feel. Because hyper-objects have much wider time-space boundaries than human beings, we tend to consider hyper-objects as given and non-existent. Therefore, it is very difficult to deal with hyper-objects as their common understanding is lacking. Some of us continue to believe that global warming is blown out of proportion-it is not a serious threat. Even those who understood hyper-objects have yet to figure out right response to them.",
+      "",
+      "The lack of understanding and response from corporations to “climate change” is evident from the fact that most of businesses have remained largely human-centric. Some businesses have adopted green practices- voluntarily, or involuntary. These efforts attempt to reduce emissions through better energy efficiency. Though laudable, the efforts have failed to make any significant dent at the global level; the planet continues to get warmer. Moreover, most of the efforts are still in the sphere of “business as usual” and “what is good for us”.",
+      "",
+      "Business as usual, the current model of economic production and distribution is deeply flawed as it is based mainly on the capitalistic ethos of free-market legitimized through private property, competition, and unlimited consumption. The word “free” has come to mean that there are no constraints on individuals, and the word market has come to mean that buying and selling are the primary mechanisms, and everything is a transaction. Private property gives individuals/nations a chance to create legal rights to own more and more, subject to very little constraints. It is evident in income inequalities witnessed across the world. The very notion of ownership is control-oriented and human-centric that promotes unlimited extraction from environment, hyper-nationalism, and hyper-individualism. The extraction and exploitation of the environment has served our economic interests, and led to the growth and survival of businesses. However, it has also led to the destruction of environment. Global warming is the response of nature to human actions driven by businesses operating on the principles of surplus, predictability, control, hyper-rationality, linearity, and quantification. In other words, “business as usual” has yet to dance to the rhythm of nature."
+    ],
+    "questions": [
+      {
+        "number": 21,
+        "body": [
+          "According to the passage, which of the following will be closest to the idea of hyper-object?"
+        ],
+        "options": [
+          [
+            "How a technology company contributed to the development of a mobile phone technology."
+          ],
+          [
+            "How regular exercise makes our body healthy."
+          ],
+          [
+            "How the Earth, over centuries, takes less time to revolve around the Sun."
+          ],
+          [
+            "How temperature fluctuates because of seasons."
+          ],
+          [
+            "How hard work leads to better grades for students."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "The author describes a hyper-object by the mismatch between its scale and the scale of ordinary human experience. An individual can experience a hot afternoon but cannot experience a centuries-long global trend as one directly observable event. Option 3 reproduces that mismatch: it describes a change at a planetary scale over centuries. The question asks for the closest analogy; selecting it does not require independently establishing the astronomical claim.",
+          "",
+          "Option 4 is tempting because seasonal temperature sounds closer in subject matter to global warming. Yet seasonal fluctuations can be experienced directly within a year, whereas the defining feature here is the difficulty of apprehending the phenomenon as a whole. Options 1, 2 and 5 describe relationships that can be investigated within familiar organisations, individual lives or school terms.",
+          "",
+          "Scale belongs to the phenomenon, rather than to the effort needed to learn about it. A complicated piece of phone technology could take a student years to understand, yet its development can still be traced to a particular enterprise and project. Conversely, a change spanning centuries might be easy to describe in one sentence while remaining impossible for a single observer to witness from beginning to end. Option 3 makes that second distinction visible. “Closest” asks for a match to the passage’s definition, not for the topic that sounds most environmental.",
+          "",
+          "Reference check: MBA Karo Q.13 (C) | Cracku Q.21 (D)."
+        ]
+      },
+      {
+        "number": 22,
+        "body": [
+          "Based on the passage, which of the following is NOT an example of human-centric statement?"
+        ],
+        "options": [
+          [
+            "We should plant trees as they provide us with Oxygen."
+          ],
+          [
+            "We should use natural resources for economic growth."
+          ],
+          [
+            "We should respect nature for its inherent intelligence."
+          ],
+          [
+            "We should not cut trees as it causes excessive floods, destroying crops and human habitats."
+          ],
+          [
+            "We should preserve nature for our future generations."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "Look at the reason each option gives for valuing nature. It is possible to recommend conservation while still treating human welfare as the final measure of value. Option 1 values trees for the oxygen they provide us. Option 4 defends trees because floods threaten crops and homes. Option 5 takes a long view, but its beneficiaries are still future human beings. Option 2 explicitly makes economic growth the purpose of using resources.",
+          "",
+          "Option 3 alone locates the reason for respect in nature itself. The word “inherent” does the decisive work: nature has a quality that merits respect independently of a service it performs for human beings. That is why this is the answer to the negative stem, even though several of the other options recommend environmentally protective actions.",
+          "",
+          "A quick check is to remove the human beneficiary from each argument and see whether the stated reason survives. Remove people who need oxygen from option 1, or future generations from option 5, and each loses the reason it gave. In option 3 the stated quality would still belong to nature even if no human received a benefit. This test separates a claim about intrinsic value from a claim about usefulness. It does not require denying that planting trees or preventing floods can be worthwhile.",
+          "",
+          "Reference check: MBA Karo Q.14 (A) | Cracku Q.22 (A)."
+        ]
+      },
+      {
+        "number": 23,
+        "body": [
+          "Which of the following statement(s) is NOT in consonance with the author’s views, as expressed in the passage?",
+          "",
+          "1. Patents should be respected.",
+          "2. Trading of shares on the free stock markets should be promoted.",
+          "3. Building a beautiful resort on a hilltop."
+        ],
+        "options": [
+          [
+            "3 only"
+          ],
+          [
+            "1 & 2 only"
+          ],
+          [
+            "1 & 3 only"
+          ],
+          [
+            "2 & 3 only"
+          ],
+          [
+            "1, 2 & 3"
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "Take the three statements in turn. A patent grants an exclusive right over an invention. An unqualified endorsement of patents therefore sits uneasily with the author’s criticism of ownership as a means of control. Encouraging share trading expresses approval of the market-centred outlook the final paragraph challenges. A hilltop resort, described solely as a beautiful human development, likewise fits the practice of valuing a natural setting for what people can make of it. Read as expressions of the outlook described, all three conflict with the author’s position.",
+          "",
+          "Statement 3 involves the largest inference. The passage supplies no facts about a particular resort’s construction or ecological impact. Calling it beautiful does not itself answer the author’s concern about whose interests development serves. Equally, the argument does not establish that the author would reject every possible patent or resort under every condition. Option 5 is the best thematic match among the combinations offered.",
+          "",
+          "Read the word “NOT” against the author's own account of “business as usual”. Statement 1 connects to the legal power to own; statement 2 connects to buying and selling as a dominant mechanism; statement 3 invites a judgement of a landscape by the amenity people can build there. Each draws on a different element of the final paragraph. This explains why choosing only 2 and 3 overlooks the role of private property, while choosing only 1 and 2 overlooks the author’s challenge to human-centred valuation. The resort example is a thematic inference, so avoid inventing a claim that it certainly destroys its surroundings.",
+          "",
+          "Reference check: MBA Karo Q.15 (B) | Cracku Q.23 (C)."
+        ]
+      }
+    ],
+    "category": "Reading Comprehension",
+    "id": "2023-valr-21",
+    "year": 2023,
+    "section": "VALR",
+    "title": "Passage 4"
+  },
+  {
+    "passage": [
+      "2023VALR-RC-Q.24-26",
+      "",
+      "Read the following passage and answer the THREE questions that follow.",
+      "",
+      "It is harder and harder to make sense of life. Everything is changing, all the time, at a faster and faster pace. Our civilization is struggling to keep up with exponential technology and disruptive change. Our age-old institutions, politics, economics, ethics, religion and laws, even our environment, are so fundamentally challenged, that we risk collapse. Our stories have gotten so divorced from reality, so divisive, so inflexible and so inept to adapt to and explain our present, let alone guide us towards a better future, that we often feel like helpless passengers on a Titanic spaceship Earth. No wonder Aristotle observed that “When the storytelling goes bad in a society, the result is decadence.”",
+      "But why is this the case? And, perhaps more importantly, how is it that bad storytelling can keep, if not bring, a whole society down? Is that not simply overstating the power of story?",
+      "Literary theorist Kenneth Burke famously noted: “Stories are equipment for human living. We need storytelling in order to make certain sense out of life.” If that is true then our equipment for living has gone obsolete. And unless we upgrade it we are going to go obsolete too.",
+      "It was this process that Fred Polak had in mind in 1961 while observing:",
+      "Any student of the rise and fall of cultures cannot fail to be impressed by the role played in this historical succession by the image of the future. The rise and fall of images precede or accompany the rise and fall of cultures. As long as a society’s image is positive and flourishing, the flower of culture is in full bloom. Once the image begins to decay and lose its vitality, however, the culture does not long survive.",
+      "That is why we desperately need a new story. A story that will not only help us make sense of the world today but also unite us as a species of human beings. A story that will motivate us to stop bickering and resolve our common problems. A story that will inspire us to achieve our common goals and guide us towards a better future for all sentient beings on our planet.",
+      "We have to rewrite the human story. Because the old stories that brought us thus far are no longer useful. They’ve lost their vision and grandeur. They’ve become petty and short-sighted. They’re stuck in a past that never was at the expense of a future that can be. They divide us and keep us bickering while our civilization is facing unprecedented diversity and depth of existential challenges. Those stories are not simply our history. They are now our chains. And unless we break them, they will be our death sentence.",
+      "So, it is worth exploring if or how new stories, good stories can bring us up.",
+      "The human story that brought us into the 21st century was written and rewritten several times. The latest major update was perhaps during the industrial revolution. It is time to rewrite it again. We need a new story. A brave story. An unreasonable story. A story that can inspire, unite and motivate us to break free from the past and create the best possible future."
+    ],
+    "questions": [
+      {
+        "number": 24,
+        "body": [
+          "According to the passage, which of the following is NOT associated with bad storytelling in a society?"
+        ],
+        "options": [
+          [
+            "It’s inability to create a future image that is positive and flourishing."
+          ],
+          [
+            "It is inclusive."
+          ],
+          [
+            "It cannot stop bickering."
+          ],
+          [
+            "Its ability to create a compelling goal for some sections."
+          ],
+          [
+            "They were written before 21st Century."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "The negative stem asks for a quality that does not belong with the author’s account of bad storytelling. The passage repeatedly returns to division, quarrelling and an inability to imagine a common future. Inclusiveness points in the opposite direction: the desired new story should unite people around problems they share. Option 2 therefore has direct support.",
+          "",
+          "Option 4 is the closest trap. A story may inspire one section of society powerfully while setting it against everyone else. A compelling goal for a faction is consistent with the author's criticism. Option 5 is imprecise: an old story is not automatically a bad one. Still, the passage does associate the exhausted narratives under discussion with an earlier historical period. The strongest answer is the quality the author positively wants in the replacement story.",
+          "",
+          "The word “associated” matters. A narrative’s age can be associated with the obsolete stories discussed here without age being the test of whether any particular narrative is bad. Likewise, the ability to unite a faction can coexist with conflict across society. Inclusiveness has a different status: the proposed new story must bring humanity together across precisely those divisions. When a negative stem offers both an imperfectly worded association and a quality running directly against the description, the latter is the stronger exception.",
+          "",
+          "Reference check: MBA Karo Q.24 (E) | Cracku Q.24 (D)."
+        ]
+      },
+      {
+        "number": 25,
+        "body": [
+          "Which of the following options BEST captures the essence of a GOOD STORY?"
+        ],
+        "options": [
+          [
+            "Life is full of sorrows and only death can provide a solution."
+          ],
+          [
+            "Compared to other nations, our nation has played a special role in progress of humanity."
+          ],
+          [
+            "Laying of railways led to economic and industrial development of India."
+          ],
+          [
+            "India has a glorious past, it had 25% share of global economy before arrival of the British"
+          ],
+          [
+            "Everyone and I are a part of the universe."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "The author gives the good story a job to do: give people with different histories a reason to see a future together. Option 5 makes the speaker part of the same whole as everyone else. It is a brief statement rather than a developed narrative, but the stem asks for the essence of a good story. Shared belonging best meets that test.",
+          "",
+          "Option 2 might inspire national pride, yet it does so by distinguishing one nation from the rest. Option 4 likewise centres a single nation and looks back to past glory, a tendency the author specifically criticises. Option 3 may describe a genuine public achievement, but it gives neither a shared future nor a unifying aspiration. Option 1 forecloses the possibility of a better future altogether.",
+          "",
+          "A fact can be inspiring without answering the question this writer has posed. A story about railways could become a story about people cooperating for the future, but option 3 as written only reports an economic consequence. Option 4 similarly asks the reader to admire past achievement. Option 5 places “I” and “everyone” inside one shared world. Of the printed choices it most directly supplies a reason to see another person’s future as connected to one’s own. It need not display every quality of the ideal story to be the best available match.",
+          "",
+          "Reference check: MBA Karo Q.25 (E) | Cracku Q.25 (A)."
+        ]
+      },
+      {
+        "number": 26,
+        "body": [
+          "Read the following statements:",
+          "",
+          "1. A story without connections and coherence.",
+          "2. A story that talks about recreating the past glory.",
+          "3. A story may not be factually true.",
+          "4. A story that is meaningful and compelling for humanity",
+          "",
+          "Which of the above statements can be ASSOCIATED with the meaning of “unreasonable story”, as used in the passage?"
+        ],
+        "options": [
+          [
+            "1&2"
+          ],
+          [
+            "2&3"
+          ],
+          [
+            "1&3"
+          ],
+          [
+            "2&4"
+          ],
+          [
+            "3&4"
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "Use the sentences surrounding “unreasonable”. The writer calls for a brave story that could move humanity beyond the limits of its existing outlook and towards a future that does not yet exist. Such a story can imagine possibilities beyond currently established facts. That supports the carefully qualified “may” in statement 3. Statement 4 supplies the positive requirement: the story must be meaningful and compelling enough to move people towards a common purpose. Together they give option 5.",
+          "",
+          "Statement 1 treats “unreasonable” as incoherent. An incoherent account could hardly help people make sense of the world or act together. Statement 2 looks backwards to the restoration of past glory, repeating the very habit the writer wants to escape. Nor does statement 3 mean the author recommends deceiving people; an imagined future can give direction without presenting itself as a record of something that has already happened.",
+          "",
+          "A useful distinction is between an imaginative aim and an incoherent account. A community can tell a coherent story about the kind of society it hopes to become, even though that society does not yet exist. That illustrates why statements 3 and 4 can coexist. Statement 1 would remove the connections people need if a story is to guide them. Statement 2 would confine their ambition to recovering an earlier world. Both would defeat the purpose expressed by the final verbs, to inspire, unite and motivate.",
+          "",
+          "Reference check: MBA Karo Q.26 (E) | Cracku Q.26 (E)."
+        ]
+      }
+    ],
+    "category": "Reading Comprehension",
+    "id": "2023-valr-24",
+    "year": 2023,
+    "section": "VALR",
+    "title": "Passage 5"
+  }
+]

@@ -1,0 +1,947 @@
+[
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 1,
+        "body": [
+          "Read the following sentences carefully.",
+          "1. Everybody were late.\n2. I will ask you if I need help.\n3. Please revert to me at the earliest possible.\n4. The report that the committee submitted was well received.\n5. She is accustomed to work late.",
+          "Which of the following options consists of only grammatically CORRECT sentences?"
+        ],
+        "options": [
+          [
+            "4, 5"
+          ],
+          [
+            "1, 3"
+          ],
+          [
+            "1, 4"
+          ],
+          [
+            "2, 4"
+          ],
+          [
+            "3, 5"
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "Test each sentence before looking at the combinations. In sentence 2, “if I need help” describes a possible future condition. English normally uses the present simple in this clause and “will” in the main clause. Sentence 4 also works. Set aside the relative clause “that the committee submitted” and the core sentence reads “The report was well received.” The singular verb agrees with “report.”",
+          "Sentence 1 needs “Everybody was late” because “everybody” takes a singular verb. In sentence 3, “at the earliest possible” leaves the expected noun unstated. “Please reply at the earliest possible opportunity” expresses the intended request. Sentence 5 needs “accustomed to working late.” Here “to” is a preposition and takes the -ing form of the verb. Only sentences 2 and 4 survive, giving D."
+        ]
+      }
+    ],
+    "category": "Grammar",
+    "id": "2026-valr-1",
+    "year": 2026,
+    "section": "VALR",
+    "title": "Question 1"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 2,
+        "body": [
+          "Read the following excerpt carefully.",
+          "When we encounter new situations, concepts, or problems, we make _________of them by________them onto older experience and structures. Far from being a_______ mental shortcut, analogy is a process by which humans generalize, adapt, and grow in______________.",
+          "Which of the following options BEST fills up the blanks in the above excerpt?"
+        ],
+        "options": [
+          [
+            "meaning, linking, inconsequential, life"
+          ],
+          [
+            "use, engaging, quick, confidence"
+          ],
+          [
+            "fun, connecting, serious, skills"
+          ],
+          [
+            "sense, mapping, minor, understanding"
+          ],
+          [
+            "most, relating, comprehensive, experiences"
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "Read the second blank together with the word immediately after it. We can “map” something new “onto” something familiar. That is exactly how an analogy works: features of a situation we already understand help us make sense of a new one. The first two blanks therefore give “make sense of them by mapping them onto older experience and structures.”",
+          "“Far from being” signals a reversal. Calling analogy a “minor” shortcut understates its importance, and the rest of the sentence explains why: it enables people to generalize, adapt and grow in “understanding.” A comes close on the first blank, but “linking” would normally take “to” here. B gives no natural reading of “engaging them onto.” C introduces ridicule through “make fun of,” and E would require “make the most of.” Only D fits both the language and the argument throughout."
+        ]
+      }
+    ],
+    "category": "Fill in the Blanks",
+    "id": "2026-valr-2",
+    "year": 2026,
+    "section": "VALR",
+    "title": "Question 2"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 3,
+        "body": [
+          "{{VALR_IMAGE:2026-q3-cartoon.png}}",
+          "Which of the following options BEST explains the underlying message of the cartoon?"
+        ],
+        "options": [
+          [
+            "The truth is more powerful than manipulation."
+          ],
+          [
+            "It is easier to trust selfish assurances, than altruistic promises."
+          ],
+          [
+            "People prioritize certitude even if their interests are at stake."
+          ],
+          [
+            "People submit to the honest hypocrites."
+          ],
+          [
+            "Leaders should always be transparent with their intentions."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "The wolf’s billboard reads “I AM GOING TO EAT YOU.” A sheep’s response is “He tells it like it is.” The humour lies in what the sheep chooses to praise. The wolf has made his intentions perfectly clear, but the very thing he has made clear is that he plans to eat the sheep. The sheep gives him credit for speaking plainly and overlooks what his promise means for its own safety. That preference for certainty, even at a personal cost, is the point of C.",
+          "E is tempting because the wolf is transparent. A caption criticising a secretive leader might support E. Here the caption draws attention to the sheep’s judgment. A stages a contest between truth and manipulation that the cartoon never resolves. B introduces an altruistic promise when the billboard offers only a threat. D calls the wolf a hypocrite, although his stated intention is entirely consistent with his being a predator."
+        ]
+      }
+    ],
+    "category": "Cartoon Interpretation",
+    "id": "2026-valr-3",
+    "year": 2026,
+    "section": "VALR",
+    "title": "Question 3"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 4,
+        "body": [
+          "Read the following sentences carefully.",
+          "1. The hybrid workplace is failing to live up to expectations in a number of ways.\n2. By one estimate, spending an average of three days each week in the office can limit encounters between any two workers by 64% compared with pre-pandemic norms.\n3. Many people hanker after the socializing, camaraderie and shared experience, even if getting used to it may take time.\n4. For one thing, it is no substitute for the buzz and the chatter of the pre-pandemic office.\n5. Even small amount of remote work can have a big impact on the frequency of face-to-face interactions in the office.",
+          "Which of the following options BEST arranges the above sentences in a logical sequence?"
+        ],
+        "options": [
+          [
+            "5,1,2,4,3"
+          ],
+          [
+            "1,4,3,5,2"
+          ],
+          [
+            "1,4,2,5,3"
+          ],
+          [
+            "2,5,3,4,1"
+          ],
+          [
+            "3,4,5,2,1"
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "Sentence 1 introduces the subject and announces that hybrid work disappoints “in a number of ways.” Sentence 4 picks up both parts: “it” refers to the hybrid workplace, and “For one thing” introduces the first disappointment. Sentence 3 then gives that loss a human consequence. People miss precisely the sociability that sentence 4 calls the “buzz and the chatter” of the office.",
+          "Sentences 5 and 2 form a second pair. Sentence 5 makes a general claim about the frequency of encounters, and sentence 2 supplies an estimate of the size of that effect. The resulting order is 1–4–3–5–2. C is the strongest distractor because it preserves 1–4, but it gives the numerical estimate before the claim it illustrates and leaves the observation about camaraderie stranded at the end. A, D and E all postpone the sentence that introduces the subject."
+        ]
+      }
+    ],
+    "category": "Para Jumble",
+    "id": "2026-valr-4",
+    "year": 2026,
+    "section": "VALR",
+    "title": "Question 4"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 5,
+        "body": [
+          "Read the following sentences carefully.",
+          "1. She described about the journey.\n2. We are awaiting her reply.\n3. She is superior to us.\n4. She requested for more time.\n5. She is angry with her friend.\n6. She insisted for an apology.",
+          "Which of the following options contains only grammatically INCORRECT sentences?"
+        ],
+        "options": [
+          [
+            "1, 4, 6"
+          ],
+          [
+            "2, 3, 5"
+          ],
+          [
+            "1, 3, 4"
+          ],
+          [
+            "2, 4, 5"
+          ],
+          [
+            "1, 2, 6"
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "The question asks for the incorrect sentences. In sentence 1, “describe” takes the thing described as its direct object: “She described the journey.” Sentence 4 has the same problem with “request”: “She requested more time.” The noun construction “a request for more time” may make the original sound familiar, but the verb in this sentence takes “more time” directly. Sentence 6 needs the preposition “on”: “She insisted on an apology.”",
+          "The other three constructions are standard. We “await a reply,” so sentence 2 needs no preposition. The comparison after “superior” takes “to,” as in sentence 3. “Angry with” can introduce the person who has caused the anger, as it does in sentence 5. Hence 1, 4 and 6 are the complete incorrect set. Every other option includes at least one correct sentence."
+        ]
+      }
+    ],
+    "category": "Grammar",
+    "id": "2026-valr-5",
+    "year": 2026,
+    "section": "VALR",
+    "title": "Question 5"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 6,
+        "body": [
+          "Read the following excerpt carefully.",
+          "Reliability is magnetic because humans are hardwired to avoid risk, so once you prove yourself trustworthy and reliable, you become the default choice for opportunities without ever asking for them.",
+          "Which of the following options, IF TRUE, will BEST CONTRADICT the idea of the excerpt?"
+        ],
+        "options": [
+          [
+            "People gravitate towards those who consistently reduce uncertainty."
+          ],
+          [
+            "Being dependable turns a person into the most favourite one."
+          ],
+          [
+            "Predictability becomes a competitive advantage in a chaotic world."
+          ],
+          [
+            "Opportunities only come to those who actively chase them."
+          ],
+          [
+            "Those that are not preferred for critical tasks are unreliable."
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "The claim to test is that a dependable person can receive opportunities without asking. D makes actively chasing an opportunity a necessary condition for receiving it. Consider a colleague who is offered a project solely because the manager trusts her past work. The excerpt allows exactly this case. D rules it out. The word “only” makes the contradiction decisive.",
+          "A explains why a manager might prefer the dependable colleague. B restates the preference for dependable people, and C supplies a setting in which their predictability is valuable. E makes a questionable inference about people passed over for critical tasks, but even if it were true, a reliable person could still receive an unsolicited offer. A weak inference from a claim does not automatically contradict that claim."
+        ]
+      }
+    ],
+    "category": "Critical Reasoning",
+    "id": "2026-valr-6",
+    "year": 2026,
+    "section": "VALR",
+    "title": "Question 6"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 7,
+        "body": [
+          "Read the following sentences carefully.",
+          "1. Any viewer of crime dramas might think, though, that there is a better way.\n2. What would really speed things up would be a means of sampling an entire habitat at one go.\n3. But, these, too must first be detected and collected—and they will identify only the animal that dropped them.",
+          "4. Ecologists have thought of this, and it certainly works for things like animal droppings.\n5. Just as DNA traces on an unwashed glass or a carelessly discarded cigarette butt can place a suspect as having been in a particular place, so can DNA shed by a creature as it goes about its business.",
+          "Which of the following options BEST arranges the above sentences in a logical sequence?"
+        ],
+        "options": [
+          [
+            "2,3,4,1,5"
+          ],
+          [
+            "1,5,4,3,2"
+          ],
+          [
+            "3,4,5,1,2"
+          ],
+          [
+            "1,4,5,2,3"
+          ],
+          [
+            "4,3,5,2,1"
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "Start with the two references that constrain the order. Sentence 1 invites the reader to think of a crime drama. Sentence 5 supplies the relevant scene: investigators can place a suspect at a location through traces of DNA. It then extends the analogy to detecting animals. “This” in sentence 4 now has a specific referent, the idea of using DNA left behind by an animal. Sentence 4 illustrates the method with animal droppings.",
+          "Sentence 3 must follow 4 closely. “These, too” are the droppings that have to be found, and “the animal that dropped them” confirms the reference. Once the reader understands the limitation of collecting evidence animal by animal, sentence 2 offers the improvement: sample the whole habitat at once. The sequence is 1–5–4–3–2. The MBA Karo PDF gives D, but its order places sentence 2 between “droppings” and “these” and delays the objection until after the proposed improvement. B, the Cracku key, preserves both the references and the development of the argument."
+        ]
+      }
+    ],
+    "category": "Para Jumble",
+    "id": "2026-valr-7",
+    "year": 2026,
+    "section": "VALR",
+    "title": "Question 7"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 8,
+        "body": [
+          "Read the following passage and answer the question that follows.",
+          "Of the six American winners of science Nobels this year, three were born outside the United States. In this century, the émigré fraction of U.S. Nobels in physics, chemistry and medicine now stands at 40 percent.",
+          "The nation’s long history of scientific feats, exemplified by Nobels, helped build a number of trillion-dollar companies in Silicon Valley as well as the world’s most dynamic economy and its wealth of social benefits, economists say.",
+          "Which of the following can be BEST concluded from the above passage?"
+        ],
+        "options": [
+          [
+            "Immigration is the key to all scientific achievement in the USA."
+          ],
+          [
+            "Silicon Valley must ensure that the government does not block immigration to the USA."
+          ],
+          [
+            "Any government policy, that dissuades immigration of good talent to the USA, will impact the American economy."
+          ],
+          [
+            "Immigrants have contributed immensely to the wealth of the USA through their scientific contributions."
+          ],
+          [
+            "The government should dissuade immigration to increase the non-émigré fraction of U.S. Nobels."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "The first paragraph establishes that immigrant scientists account for a substantial share of American science Nobel winners. The second connects American scientific achievement with the growth of highly valuable businesses and the wider economy. Put the two ideas together and there is an economic reason to care whether talented scientists can come to the US. A policy that deters them can affect one source of future scientific and economic gains. Both PDFs key C on this reading.",
+          "D is a serious alternative because it connects the same two paragraphs without forecasting policy effects. Its difficulty is “immensely”: the passage quantifies the immigrant share of Nobel winners, but gives no estimate of the wealth attributable to their work. C also uses stronger language than the evidence warrants: “any” such policy “will” have an impact is a prediction, not a demonstrated certainty. A claims too much with “all.” B assigns Silicon Valley a political duty, and E recommends discouraging immigration to change a statistic. Neither recommendation follows from the evidence."
+        ]
+      }
+    ],
+    "category": "Critical Reasoning",
+    "id": "2026-valr-8",
+    "year": 2026,
+    "section": "VALR",
+    "title": "Question 8"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 9,
+        "body": [
+          "Read the following passage and answer the question that follows.",
+          "When it comes to innovation and entrepreneurship, most of us now believe that failure isn’t a bad thing. In fact, it is often a necessary ingredient on the road to success. Because we know that success might come after numerous attempts, many of which might fail but eventually add up to that elusive success. Yet, when it comes to our individual careers, if there is one thing we still consider taboo, it is the dreaded pay cut.",
+          "A pay cut is still considered as a mark of personal failure. We instinctively baulk from career options, no matter how interesting they might be, the moment we realize that we must accept a salary cut.",
+          "Which of the following can be BEST concluded from the passage?"
+        ],
+        "options": [
+          [
+            "If an employee cannot accept a pay cut, they cannot explore alternative career options."
+          ],
+          [
+            "When attempting to switch careers, an employee should be ready to take some risks."
+          ],
+          [
+            "Employees perceive their worth based on their current salaries."
+          ],
+          [
+            "An employee who is willing to accept a pay cut is an entrepreneurial person."
+          ],
+          [
+            "When an employee fails in their current job, prospective companies will hire them only if they accept a pay cut."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "The revealing phrase is “a mark of personal failure.” A lower salary could simply mean that a different job pays less. The employees described here attach a further meaning to it: accepting less money feels like a verdict on how well they themselves have done. That explains why an interesting opportunity can lose its appeal as soon as the salary becomes known. C captures this link between perceived worth and current pay.",
+          "B offers reasonable career advice, but the author is explaining a reaction employees already have. A turns reluctance to consider some lower-paid jobs into an inability to explore any alternatives. D misuses the opening comparison: willingness to take a pay cut cannot establish that someone is entrepreneurial. E introduces prospective employers and their hiring conditions, whereas the passage examines the employee’s own judgment."
+        ]
+      }
+    ],
+    "category": "Critical Reasoning",
+    "id": "2026-valr-9",
+    "year": 2026,
+    "section": "VALR",
+    "title": "Question 9"
+  },
+  {
+    "passage": [
+      "Instructions [10 - 12 ]",
+      "Read the following passage and answer the THREE questions that follow.",
+      "As the post-World War II generation of liberal democratic leaders forged new, highly successful domestic and international institutions and policies throughout the West, the weaknesses of liberal democracy that dominated the two decades after World War I faded from view. But they did not disappear.",
+      "First, because liberal democracy restrains majorities, it slows the achievement of goals that majorities support. This generates frustration with institutional restraints, and an unacknowledged envy of authoritarian systems that can act quickly and decisively. China can build huge cities in the time that it takes the United States to review the environmental impact of small highway projects. Liberal democracy requires more patience than many possess.",
+      "Second, liberal democracy requires tolerance for minority views and ways of life to which many citizens are deeply opposed. It is natural to feel that if we consider certain views or ways of life to be odious, we should use public power to suppress them. In many such cases, liberal democracy requires us to restrain this impulse, a psychological burden that some will find unbearable.",
+      "This leads directly to the third inherent problem of liberal democracy—the distinction it requires us to make between civic identity and personal or group identity. For example, although we may consider certain religious views false and even dangerous, we must, for civic purposes, accept those who hold these views as our equals. They may freely express these views; they may organize to promote them; they may vote, and their votes are given the same weight as ours. The same goes for race, ethnicity, gender, and all the particularities that distinguish us from one another.",
+      "This requirement often goes against the grain of natural sentiments. We want the public sphere to reflect what we find most valuable about our private commitments. Liberal democracy prevents us from fully translating our personal identities into our public lives as citizens. This too is not always easy to bear. The quest for wholeness —for a political community, or even a world, that reflects our most important commitments—is a deep yearning to which illiberal leaders can always appeal.",
+      "Nor is the fourth inherent difficulty of liberal democracy—the necessity of compromise—easy to bear. If what I want is good and true, why should I agree that public decisions must incorporate competing views? James Madison gives us the answer: in circumstances of liberty, diversity of views is inevitable, and unless those who agree with us form a majority so large as to be irresistible, the alternative to compromise is inaction, which is often more damaging, or oppression, which always is."
+    ],
+    "questions": [
+      {
+        "number": 10,
+        "body": [
+          "According to the passage, which of the following BEST explains why liberal democracy needs patience?"
+        ],
+        "options": [
+          [
+            "Because liberal democracy at its core is more conservative."
+          ],
+          [
+            "Because liberal democracy has to ensure that all views are considered before taking a decision."
+          ],
+          [
+            "Because liberal democratic institutions that enable protection of minorities restrain majorities from acting unilaterally."
+          ],
+          [
+            "Because liberal democracy believes that minority views matter more than majority views."
+          ],
+          [
+            "Because liberal democracy believes environmental impact is more important than human progress."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "The passage gives the reason in the first sentence of its discussion of patience. A majority may already agree on a goal, yet democratic institutions restrict how quickly it can impose that goal. Environmental review illustrates the resulting delay. Even if a majority supports a highway, its support alone does not settle whether construction can begin. C identifies the restraint that makes patience necessary.",
+          "B is close because considering other views can take time. Its claim that all views must be considered before a decision is broader than anything the author says and misses the point that a majority is subject to institutional limits. A attributes delay to ideological conservatism. D mistakes protection of minorities for giving them greater weight than the majority. E turns the highway example into a sweeping ranking of environmental protection above human progress."
+        ]
+      },
+      {
+        "number": 11,
+        "body": [
+          "According to the passage, how does the second problem of liberal democracy lead to the third problem?"
+        ],
+        "options": [
+          [
+            "While some find certain views personally distasteful, they will permit those views to exist in the public sphere."
+          ],
+          [
+            "The more we find some views unacceptable, the more liberal democracy forces us to accept it in a public space."
+          ],
+          [
+            "We tolerate unpopular views since the view holder has a right to express and follow them."
+          ],
+          [
+            "By tolerating the views we disagree with, we suffer from multiple identities."
+          ],
+          [
+            "While we tolerate views that we disagree with, we have to demonstrate that we tolerate them by allowing them to coexist among us."
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "Follow the person in the author’s religious example. As a private individual, she may regard another citizen’s beliefs as false or dangerous. As a citizen, she must accept that person as her equal, with the same right to speak, organise and vote. The second problem is having to tolerate views she strongly opposes. The third arises because doing so asks her to distinguish her private convictions from the obligations of her civic identity. D is the only option to identify that tension between identities.",
+          "“Suffer from multiple identities” is an awkward description. The burden arises when the demands of the two roles pull in different directions. A describes allowing an objectionable view to exist. C gives a rights-based reason for doing so, and E describes coexistence. All three largely stay with the second problem. B adds an unsupported relationship in which stronger disapproval supposedly produces greater pressure to accept a view."
+        ]
+      },
+      {
+        "number": 12,
+        "body": [
+          "According to the passage, which of the following reasons BEST explains why “necessity of compromise” is a difficulty for liberal democracy?"
+        ],
+        "options": [
+          [
+            "We do not like compromising on anything we badly want."
+          ],
+          [
+            "Since our core beliefs define who we are, we want to see that reflected in public space."
+          ],
+          [
+            "Liberal democracy makes us endure divergent behaviours in public sphere."
+          ],
+          [
+            "While we believe our views are correct, to accept that others’ views deserve merit is not always easy."
+          ],
+          [
+            "Since liberal democracy is supposed to protect our rights, compromising on them seems incompatible with liberty."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "The difficulty begins with a citizen who believes her position is good and true. Why should a public decision incorporate a competing position that she considers wrong? Madison’s answer is that liberty permits people to disagree. Unless one side can command an overwhelming majority, refusing to compromise risks either preventing action or imposing one side’s will. E, the answer in both supplied keys, captures the apparent paradox: accepting limits on what one can secure may feel contrary to liberty, although liberty itself makes compromise necessary.",
+          "E’s reference to compromising on rights needs care. The author is discussing compromise over public decisions and does not say that citizens must surrender basic rights. D is therefore a close alternative. It captures the citizen’s reluctance, but giving a competing view a place in a decision does not require judging that view to have merit. A reduces a political difficulty to wanting something badly. B and C fit the earlier discussions of public identity and tolerance more closely than the final paragraph on compromise."
+        ]
+      }
+    ],
+    "category": "Reading Comprehension",
+    "id": "2026-valr-10",
+    "year": 2026,
+    "section": "VALR",
+    "title": "Passage 1"
+  },
+  {
+    "passage": [
+      "Instructions [13 - 15 ]",
+      "Read the following passage and answer the THREE questions that follow.",
+      "When people who are talking don't share the same culture, knowledge, values, and assumptions, mutual understanding can be especially difficult. Such understanding is possible through the negotiation of meaning. To negotiate meaning with someone, you have to become aware of and respect both the differences in your backgrounds and when these differences are important. You need enough diversity of cultural and personal experience to be aware that divergent world views exist and what they might be like. You also need patience, a certain flexibility in world view, and a generous tolerance for mistakes, as well as a talent for finding the right metaphor to communicate the relevant parts of unshared experiences or to highlight the shared experiences while deemphasizing the others. Metaphorical imagination is a crucial skill in creating rapport and in communicating the nature of unshared experience. This skill consists, in large measure, of the ability to bend your world view and adjust the way you categorize your experience. Problems of mutual understanding are not exotic; they arise in all extended conversations where understanding is important.",
+      "When it really counts, meaning is almost never communicated according to the CONDUIT metaphor, that is, where one person transmits a fixed, clear proposition to another by means of expressions in a common language, where both parties have all the relevant common knowledge, assumptions, values, etc. When the chips are down, meaning is negotiated: you slowly figure out what you have in common, what it is safe to talk about, how you can communicate unshared experience or create a shared vision. With enough flexibility in bending your world view and with luck and skill and charity, you may achieve some mutual understanding.",
+      "Communication theories based on the CONDUIT metaphor turn from the pathetic to the evil when they are applied indiscriminately on a large scale, say, in government surveillance or computerized files. There, what is most crucial for real understanding is almost never included, and it is assumed that the words in the file have meaning in themselves—disembodied, objective, understandable meaning. When a society lives by the CONDUIT metaphor on a large scale, misunderstanding, persecution, and much worse are the likely products."
+    ],
+    "questions": [
+      {
+        "number": 13,
+        "body": [
+          "Based on the passage, which of the following reasons BEST explains why metaphorical imagination is a crucial skill?"
+        ],
+        "options": [
+          [
+            "Because it helps individuals to bridge the gap that occurs while sharing lived experiences."
+          ],
+          [
+            "Because it explains complex ideas in the simplest and relatable ways."
+          ],
+          [
+            "Because it builds empathy and social understanding."
+          ],
+          [
+            "Because it helps in aligning individual’s cultural knowledge with others."
+          ],
+          [
+            "Because it turns the unfamiliar into something we can connect with."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "Imagine trying to describe an experience to someone who has never had it. Repeating the description in greater detail may leave the listener with the same difficulty. A well-chosen metaphor can give the listener a point of reference within an experience they already understand. That is why the author connects metaphorical imagination with the ability to adjust how we categorise experience. E identifies what the metaphor actually does: it makes something unfamiliar intelligible through a connection.",
+          "A is the closest alternative. “Bridge the gap” names the desired result, while E explains how the gap is bridged. B assumes complexity is the obstacle, even though an experience can be simple and still be unfamiliar. C describes rapport or empathy that may result. D assumes that people must bring their cultural knowledge into alignment, whereas the passage allows understanding between people whose backgrounds remain different."
+        ]
+      },
+      {
+        "number": 14,
+        "body": [
+          "Which of the following statements BEST conveys the premise of the passage?"
+        ],
+        "options": [
+          [
+            "Large-scale communication systems, built on the CONDUIT metaphor, fuel misunderstanding and fracture social order."
+          ],
+          [
+            "Effective communication is not merely an exchange of information, but it is an exchange of overview."
+          ],
+          [
+            "For actual understanding in human interactions, we should acknowledge the limits of our own world view."
+          ],
+          [
+            "For human interaction, effortless understanding is a rare convenience."
+          ],
+          [
+            "Metaphors are not merely a part of speech, but a cognitive bridge between communicators."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "The passage begins with a difficulty that can arise even when two people speak the same language. A speaker may assume that a listener attaches the same significance to a word, although their experiences give it different associations. Negotiating meaning therefore begins with recognising that one’s own assumptions and categories may not be shared. C supplies the premise that makes sense of the entire argument, from everyday conversation to the danger of treating words in official files as self-explanatory.",
+          "E is persuasive because metaphor provides one way to communicate across different experiences. It describes a tool the author recommends after the need for negotiation has been established. A gives a consequence of ignoring that need on a large scale. B’s “exchange of overview” does not explain why meaning must be negotiated. D merely observes that understanding can require effort and leaves the reason for that effort unexplained."
+        ]
+      },
+      {
+        "number": 15,
+        "body": [
+          "Based on the passage, which of the following statements BEST explains the limitations of “CONDUIT metaphors” in communication?"
+        ],
+        "options": [
+          [
+            "CONDUIT metaphors treat abstract ideas as tangibles rather than fluid and dynamic."
+          ],
+          [
+            "CONDUIT metaphors ease the shared work needed to co-create understanding."
+          ],
+          [
+            "CONDUIT metaphors aim at simplifying ideas rather than exploring the complexities."
+          ],
+          [
+            "CONDUIT metaphors work on the assumption that words have inherent fixed meanings."
+          ],
+          [
+            "CONDUIT metaphors ignore the significant efforts needed to interpret the messages."
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "In the CONDUIT model, a speaker places a definite meaning into words and a listener retrieves it. The last paragraph exposes the flaw through the example of a file. A later reader may have the words but lack the history, assumptions and circumstances that gave them their meaning. Treating the file as self-explanatory assumes that meaning resides fully in the words themselves. D states that assumption directly.",
+          "E identifies a real consequence: the model underestimates the work of interpretation. But saying that interpretation takes effort still leaves open why it does. D gives the author’s deeper objection. A draws on the physical imagery of a conduit without identifying what goes wrong between speakers. B credits the model with making shared work easier, although it assumes that work away. C confuses the problem of interpreting an utterance in context with the different task of simplifying a complex idea."
+        ]
+      }
+    ],
+    "category": "Reading Comprehension",
+    "id": "2026-valr-13",
+    "year": 2026,
+    "section": "VALR",
+    "title": "Passage 2"
+  },
+  {
+    "passage": [
+      "Instructions [16 - 18 ]",
+      "Read the following passage and answer the THREE questions that follow.",
+      "Disparate as these targets might initially appear, there is a through line in the trolls’ targeting practices: the concept of exploitability. Trolls believe that nothing should be taken seriously, and therefore regard public displays of sentimentality, political conviction, and/or ideological rigidity as a call to trolling arms. In this way, lulz functions as a pushback against any and all forms of attachment, a highly ironic stance given how attached trolls are to the pursuit of lulz.",
+      "The final marker of trolling is the trolls’ insistence on and celebration of anonymity. The ability to obscure one’ s offline identity has a number of immediate behavioral implications. Most obviously, anonymity allows trolls to engage in behaviors they would never replicate in professional or otherwise public settings, either because the specific behaviors would be considered socially unacceptable, or because the trolls’ online persona would clash with their offline circumstances — for example, if the troll in question were a schoolteacher or nurse. Even if the person behind the troll avoided explicitly bigoted speech or behavior, his or her extracurricular interests would likely upset or merely baffle family members and coworkers, further reinforcing the importance, perhaps even necessity, of keeping one’ s real-life identity under wraps.",
+      "Conversely, successful trolling is often dependent on the target’s lack of anonymity, or at least their willingness to disclose real-life attachments, interests, and vulnerabilities. This, according to the troll, is grounds for immediate trolling, since in the trolls’ minds, the Internet is — at least should be — an attachment-free zone. The trolling mantra “Nothing should be taken seriously” suggests as much, and functions both as a rallying cry and post hoc justification for trollish behavior. Trolls believe that, by wearing their hearts (or political affiliations, or sexual preferences, or other aspects of identity) on their sleeves, their targets are asking to be taught a lesson. Trolling is thus framed by trolls in explicitly pedagogical terms. Maybe next time, trolls argue, the target won’ t be so stupid. Maybe next time they won’ t be such obvious trollbait. In this way, trolls are — at least in their own minds — doing their targets a favor."
+    ],
+    "questions": [
+      {
+        "number": 16,
+        "body": [
+          "Based on the passage, which of the following can be BEST inferred about the behaviour of trolls?"
+        ],
+        "options": [
+          [
+            "Trolls target those who are weak and likely to be hurt by the attacks."
+          ],
+          [
+            "Trolls aggressively engage with those who are invested in what they care about."
+          ],
+          [
+            "Trolls gravitate towards public forums to magnify the impact of their attacks."
+          ],
+          [
+            "Trolls use offensive and provocative comments to emotionally upset the targets."
+          ],
+          [
+            "Trolls attack those who they believe have wronged them or violated social norms."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "What makes someone a target in the trolls’ eyes? The author’s answer is “exploitability.” A public declaration of loyalty, affection or political conviction discloses something a person takes seriously. It gives a troll a subject on which a provocation is likely to matter to that person. B captures this basis for choosing targets. The irony is that the trolls themselves are strongly attached to the amusement they get from challenging other people’s attachments.",
+          "A confuses displaying a commitment with being personally weak. A forceful, confident campaigner could qualify as a target for precisely that reason. D describes a possible tactic but does not explain the pattern that unites the targets. C assumes the choice of forum is meant to maximise impact. E introduces retaliation or the enforcement of generally accepted social norms. The rule the trolls claim to enforce is their own belief about how people should behave online."
+        ]
+      },
+      {
+        "number": 17,
+        "body": [
+          "Based on the passage, which of the following statements BEST conveys why trolls prefer anonymity?"
+        ],
+        "options": [
+          [
+            "Anonymity frees trolls from biographical constraints to create caricatured versions of themselves."
+          ],
+          [
+            "Anonymity allows trolls to express their impulses, aggressions and fascinations."
+          ],
+          [
+            "Anonymity lets trolls go against the social norms and express their repressed selves covertly."
+          ],
+          [
+            "Anonymity grants trolls freedom to pursue the interests they shy away from their visible lives."
+          ],
+          [
+            "Anonymity helps trolls in liberating themselves from confronting their own moral contradictions."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "The passage gives two reasons a troll might avoid being identified. The conduct itself may be socially unacceptable, or it may conflict with the professional or personal identity that others know. A person whose online remarks would astonish family members or colleagues can make them without having those remarks connected to their offline life. C covers both the freedom to cross social boundaries and the concealment that makes this possible. “Repressed selves” here means aspects of conduct the person would ordinarily hold back in public.",
+          "B captures freedom of expression but leaves out the conflict with offline expectations. D is close, especially for the example of a private interest that might baffle colleagues, but understates the importance of conduct that others would actively condemn. A assumes that a troll creates an exaggerated version of their real personality. E makes anonymity a means of avoiding private moral reflection, whereas the passage stresses avoiding recognition by other people."
+        ]
+      },
+      {
+        "number": 18,
+        "body": [
+          "Based on the passage, what does the author BEST convey by the statement, “trolls are — at least in their own minds — doing their targets a favor?”"
+        ],
+        "options": [
+          [
+            "Trolls use their online harassment as a form of corrective social conditioning."
+          ],
+          [
+            "Trolls help their victims in identifying and fixing their mistakes."
+          ],
+          [
+            "Trolls make their targets strong and resilient against any kind of bullying."
+          ],
+          [
+            "Trolls shame their subjects to introspect and reflect on what they share online."
+          ],
+          [
+            "Trolls scare away their victims from being themselves ever again online."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "The phrase “at least in their own minds” separates the trolls’ justification from the author’s judgment. Trolls say the target has learnt a lesson: openly showing what matters to you makes you vulnerable to attack. The practical effect they hope for is that the target will think twice before revealing genuine commitments online. E, the answer in both PDFs, points to that deterrent effect. “Ever again” is stronger than the evidence: the passage establishes how trolls justify their conduct, without establishing a permanent change in any victim.",
+          "A is a particularly strong alternative because “corrective social conditioning” closely matches the trolls’ claim to be teaching a lesson. It describes the method broadly, while E identifies the particular behaviour their harassment discourages. D narrows the lesson to introspection and leaves out the pressure to conceal attachments. B treats the targets as having made genuine mistakes, adopting the trolls’ judgment. C promises resilience against any bullying, an outcome the author neither observes nor predicts."
+        ]
+      }
+    ],
+    "category": "Reading Comprehension",
+    "id": "2026-valr-16",
+    "year": 2026,
+    "section": "VALR",
+    "title": "Passage 3"
+  },
+  {
+    "passage": [
+      "Instructions [19 - 21 ]",
+      "Read the following passage and answer the THREE questions that follow.",
+      "Later, I realized that reviewing the history of nuclear physics served another purpose as well: It gave the lie to the naive belief that the physicists could have come together when nuclear fission was discovered (in Nazi Germany!) and agreed to keep the discovery a secret, thereby sparing humankind the nuclear burden. No. Given the development of nuclear physics up to 1938, development that physicists throughout the world pursued in all innocence of any intention of finding the engine of a new weapon of mass destruction—only one of them, the remarkable Hungarian physicist Leo Szilard, took that possibility seriously—the discovery of nuclear fission was inevitable. To stop it, you would have had to stop physics. If German scientists hadn’t made the discovery when they did, British, French, American, Russian, Italian, or Danish scientists would have done so, almost certainly within days or weeks. They were all working at the same cutting edge, trying to understand the strange results of a simple experiment bombarding uranium with neutrons. Here was no Faustian bargain, as movie directors and other naifs still find it intellectually challenging to imagine. Here was no evil machinery that the noble scientists might have hidden from the politicians and the generals. To the contrary, here was a new insight into how the world works, an energetic reaction, older than the earth, that science had finally devised the instruments and arrangements to coax forth. “Make it seem inevitable,” Louis Pasteur used to advise his students when they prepared to write up their discoveries. But it was. To wish that it might have been ignored or suppressed is barbarous. “Knowledge,” Niels Bohr once noted, “is itself the basis for civilization.” You cannot have the one without the other; the one depends upon the other. Nor can you have only benevolent knowledge; the scientific method doesn’t filter for benevolence. Knowledge has consequences, not always intended, not always comfortable, not always welcome. The earth revolves around the sun, not the sun around the earth. “It is a profound and necessary truth,” Robert Oppenheimer would say, “that the deep things in science are not found because they are useful; they are found because it was possible to find them.”",
+      "...Bohr proposed once that the goal of science is not universal truth. Rather, he argued, the modest but relentless goal of science is “the gradual removal of prejudices.” The discovery that the earth revolves around the sun has gradually removed the prejudice that the earth is the center of the universe. The discovery of microbes is gradually removing the prejudice that disease is a punishment from God. The discovery of evolution is gradually removing the prejudice that Homo sapiens is a separate and special creation."
+    ],
+    "questions": [
+      {
+        "number": 19,
+        "body": [
+          "Based on the passage, which of the following would the author BEST agree with?"
+        ],
+        "options": [
+          [
+            "Science is not benevolent."
+          ],
+          [
+            "Science is inconsiderate."
+          ],
+          [
+            "Science is amoral."
+          ],
+          [
+            "Science is the ultimate truth."
+          ],
+          [
+            "Science is immoral."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "The author says the scientific method does not select discoveries according to whether their consequences will be welcome. Researchers can establish how the world works before anyone knows what uses the discovery will have. “Amoral” in C describes that feature of the method: a scientific finding is accepted on evidential grounds, independently of whether its consequences would be judged good or bad.",
+          "A is tempting because the author denies that we can have only benevolent knowledge. But a process that gives no guarantee of benevolent outcomes can still produce many of them. E’s “immoral” would mean actively wrong, which adds a moral condemnation the author never makes. B attributes personal insensitivity to a method. D conflicts with Bohr’s more modest account of science as gradually removing prejudices rather than delivering an ultimate, final truth."
+        ]
+      },
+      {
+        "number": 20,
+        "body": [
+          "Based on the passage, which of the following statements is DEFINITELY NOT true?"
+        ],
+        "options": [
+          [
+            "Science gradually removes false beliefs about the world."
+          ],
+          [
+            "Scientific discoveries are driven by utility not by the pursuit of truth."
+          ],
+          [
+            "For a civilization, knowledge creation is its core activity regardless of its nature."
+          ],
+          [
+            "Science does not promise only positive outcomes."
+          ],
+          [
+            "The wheel of scientific progress cannot be stopped."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "Because the stem asks for what is DEFINITELY NOT true, look for a claim the passage directly contradicts. B makes usefulness the driving force behind scientific discovery. Oppenheimer’s observation explicitly rejects that account of fundamental discoveries: scientists find certain things because it has become possible to find them. The history of fission illustrates the point. Several teams were pursuing the same scientific puzzle, largely without anticipating its use in a weapon.",
+          "A matches Bohr’s examples of science dislodging false beliefs. D matches the warning that the consequences of knowledge may be unwelcome. C is broadly compatible with the claim that knowledge is a basis of civilisation. E generalises from the author’s account of the near-inevitability of fission. That makes E broader than the historical example proves, but the passage does not directly contradict it. B is the choice for which the text supplies an express rebuttal."
+        ]
+      },
+      {
+        "number": 21,
+        "body": [
+          "Based on the passage, which of the following statements can be BEST concluded?"
+        ],
+        "options": [
+          [
+            "Scientists are driven by the urge to explore, not by who the exploration affects."
+          ],
+          [
+            "Scientists do not care about the consequences of scientific discoveries."
+          ],
+          [
+            "Relying on science to answer moral questions is futile."
+          ],
+          [
+            "The future of mankind cannot be determined by scientific discoveries."
+          ],
+          [
+            "Scientists are not responsible for the impact of their scientific discoveries."
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "Consider what the researchers were actually trying to do. Several groups faced a puzzling experimental result and wanted to understand it. They had a scientific reason to investigate even though most had no intention of developing a weapon. Oppenheimer’s observation at the end of the paragraph broadens this example: the possibility of discovering something can itself be enough to draw scientists towards it. A best describes that motivation.",
+          "The distinction between A and B matters. A scientist can be moved by curiosity and still care profoundly about the people a discovery might affect. Indeed, the passage singles out Szilard for taking one possible consequence seriously. E moves from motivation to an ethical verdict about responsibility. C makes a general claim about answering moral questions, and D makes one about humanity’s future. Neither issue is settled by the account of why scientists pursue a discovery."
+        ]
+      }
+    ],
+    "category": "Reading Comprehension",
+    "id": "2026-valr-19",
+    "year": 2026,
+    "section": "VALR",
+    "title": "Passage 4"
+  },
+  {
+    "passage": [
+      "Instructions [22 - 24 ]",
+      "Read the following passage and answer the THREE questions that follow.",
+      "A crucial moderating factor in how people experience comparison is self-esteem. Individuals with high self-esteem are more likely to interpret upward comparison as informative rather than threatening. They are more resilient in the face of others’ success and more likely to believe they can improve. In contrast, people with low self-esteem are more prone to interpret comparison as judgment, reinforcing negative self-views and triggering feelings of inadequacy.",
+      "This dynamic creates a self-reinforcing loop. People who already doubt their worth are more vulnerable to upward comparison, which intensifies those doubts. Those with a secure sense of self are more likely to use comparison as a learning tool. The same external stimulus—a colleague’s achievement, a peer’s attractiveness, a friend’s popularity—can have radically different effects depending on internal stability.",
+      "Self-esteem also influences how people choose their comparison targets. Research has found that individuals often engage in “selective comparison,” seeking out those who confirm their existing beliefs about themselves. This can become a subtle form of self-sabotage. Someone who feels unworthy may unconsciously seek out targets that reinforce that sense, perpetuating a narrative of inferiority. One of the most promising antidotes to social comparison is temporal comparison—evaluating oneself not against others, but against one’s own past. This strategy has been shown to increase motivation and satisfaction, especially when individuals can see concrete progress.",
+      "Temporal comparison activates the same reward circuits as social comparison but avoids the threat systems associated with social ranking. It also reinforces agency: individuals focus on what they can control and improve rather than what others possess. In therapeutic and coaching settings, temporal comparison is often used to help clients build self-efficacy and track growth over time.",
+      "Moreover, people who focus on self-improvement rather than social dominance are less likely to fall into cycles of envy or self-pity. They can still use others as inspiration, but they do so without attaching their self-worth to the outcome. This is not to say they never compare—but that they compare with awareness and perspective.",
+      "The most skilful approach to comparison may lie not in eliminating it, but in reframing it as feedback. When we interpret comparison as information rather than a verdict, we open the door to learning. Instead of asking, “Am I better or worse?” we can ask, “What can I learn from this?” This shift turns others into teachers rather than rivals.",
+      "Psychologists emphasize that the key variable here is mindset. A fixed mindset interprets comparison as a threat. If someone else is better, it means we are worse. A growth mindset sees comparison as a map. If someone else has reached a certain level, it means the path exists. This reframing is not just a cognitive trick. It changes the emotional tone of comparison, making it more likely to inspire than to wound.",
+      "Reframing also requires emotional regulation—the ability to notice an initial pang of envy or shame without reacting impulsively. With practice, individuals can learn to pause, reflect, and reinterpret their emotional responses. Over time, this builds resilience and self-trust, allowing comparison to become a catalyst rather than a cage."
+    ],
+    "questions": [
+      {
+        "number": 22,
+        "body": [
+          "Based on the passage, which of the following options will the author BEST agree with regarding the differences between temporal and social comparison?"
+        ],
+        "options": [
+          [
+            "Temporal comparison relies on threat responses, whereas social comparison eliminates threat circuitry."
+          ],
+          [
+            "Temporal comparison eliminates threat responses, whereas social comparison can activate threat circuitry."
+          ],
+          [
+            "Temporal comparison relies on both reward and threat circuits, whereas social comparison relies only on the threat circuitry."
+          ],
+          [
+            "Temporal comparison measures performance by embedding it in a hierarchy, whereas social comparison does not."
+          ],
+          [
+            "Temporal comparison evokes objectivity by excluding emotional interpretation, whereas social comparison is externally anchored."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "Temporal comparison asks, for example, “How much have I improved since last month?” Social comparison changes the reference point to another person: “How well am I doing compared with her?” The author says that both can activate reward circuits. The difference is that ranking oneself against another person can also create a sense of threat, whereas comparison with one’s own past avoids the threat associated with social ranking. That is the distinction captured by B.",
+          "Read “eliminates threat responses” within that specific comparison. The author does not claim that reviewing one’s past removes every possible source of distress. A reverses the direction of the contrast. C wrongly removes reward from social comparison and assigns threat to temporal comparison. D assigns the hierarchy to the wrong type. E correctly describes the external reference point in social comparison but has no basis for claiming that judging one’s own progress excludes emotion."
+        ]
+      },
+      {
+        "number": 23,
+        "body": [
+          "Based on the passage, which of the following will the author MOST agree with?"
+        ],
+        "options": [
+          [
+            "High self-esteem ensures that the anchor of comparison is seen as opportunity for growth."
+          ],
+          [
+            "High self-esteem ensures that upward comparison must yield positive results."
+          ],
+          [
+            "High self-esteem affects upward comparison negatively, but resilience helps cope with the negativity."
+          ],
+          [
+            "High self-esteem creates a reinforcing loop of adequacy making us look forward to upward social comparison."
+          ],
+          [
+            "The need for upward comparison reduces when we have high self-esteem."
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "The opening paragraph follows two people who could see precisely the same achievement in different ways. Someone secure in their own worth is more likely to ask what the achievement can teach them. Someone who already doubts their worth may see it as proof that they are inadequate. High self-esteem therefore changes the meaning a person gives to the comparison. A captures the favourable interpretation of the reference point as an opportunity to grow.",
+          "A’s “ensures” is stronger than the author’s “more likely.” It is still the closest option because it identifies what changes: interpretation. B goes further by guaranteeing a positive result from the comparison itself. C reverses the described tendency. D infers that secure people actively look forward to upward comparisons, and E infers that they need them less often. The passage gives evidence about how they respond when a comparison occurs, rather than how often they seek one."
+        ]
+      },
+      {
+        "number": 24,
+        "body": [
+          "Based on the passage, which of the following is NOT true about comparison?"
+        ],
+        "options": [
+          [
+            "The effect of negative comparisons can be altered when individuals approach it with a growth-oriented mindset."
+          ],
+          [
+            "The impact of social comparison depends on how individual interpret comparisons with others."
+          ],
+          [
+            "Individuals with low self-esteem prefer those comparisons that reinforce negative self-evaluation."
+          ],
+          [
+            "People with high self-esteem do not require to rely on temporal comparison for learning."
+          ],
+          [
+            "Variation in self-esteem influences how individuals perceive comparisons with others."
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "D claims that people with high self-esteem have no need to use temporal comparison for learning. The passage does say that secure people can learn from someone else’s success. That ability does not settle whether measuring their own progress also helps them learn. The author recommends comparison with one’s earlier self because it makes improvement visible and reinforces a sense of control. No group is excluded from those benefits. D is the unsupported claim the negative stem asks us to identify.",
+          "A follows from the description of a growth mindset: another person’s achievement can become evidence of what is possible. B and E express the opening point that interpretation, which is influenced by self-esteem, affects the outcome. C reflects the account of selective comparison. Here “prefer” is best understood as a tendency that may be unconscious: people who doubt their worth may seek out cases that seem to confirm their existing judgment."
+        ]
+      }
+    ],
+    "category": "Reading Comprehension",
+    "id": "2026-valr-22",
+    "year": 2026,
+    "section": "VALR",
+    "title": "Passage 5"
+  },
+  {
+    "passage": [
+      "Instructions [25 - 26 ]",
+      "Read the following poem and answer the TWO questions that follow.",
+      "Beware of the old newspapers\nstacked\non that little three legged stool over there.",
+      "Don’t disturb them.\nI know it for a fact\nthat snakes have spawned in between these\nsheets.",
+      "Don’t even look in that direction.\nIt’s not because of breeze\nthat their corners are fluttering.",
+      "It’s alive, that nest of newspapers.\nNew born snakes, coiling and uncoiling,\nare turning their heads to look at you.",
+      "That white corner has spread its hood.\nA forked tongue\nshoots out of its mouth.",
+      "Keep your eyes closed.\nGet rid of the whole goddamn pile if you\nwant to\nin the morning."
+    ],
+    "questions": [
+      {
+        "number": 25,
+        "body": [
+          "What does the poet BEST convey about old newspapers when he says “that snakes have spawned in between these sheets?”"
+        ],
+        "options": [
+          [
+            "Old newspapers stand for suppressed truths whose venom surfaces when disturbed."
+          ],
+          [
+            "Old newspapers are society’s voices that turn hostile over time."
+          ],
+          [
+            "Old newspapers embody the decay of knowledge turning into toxic remnants."
+          ],
+          [
+            "Old newspapers’ unattended knowledge turns into future threats."
+          ],
+          [
+            "Old newspapers symbolize the repressed stories that may confront the present."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "Begin with the change in the image. Old newspapers ordinarily preserve accounts of events that have already happened. These papers have been put aside, yet the pile begins to move. The snakes turn their heads towards the observer, and an apparently harmless white corner becomes a raised hood. What had seemed safely consigned to the past now appears capable of looking back and confronting someone in the present. E captures both halves of that movement.",
+          "A is the closest alternative because it also imagines buried material resurfacing. Its details go further than the poem: it identifies the contents as suppressed truths, specifies venom and makes disturbance the trigger. The speaker sees movement even while warning the listener to leave the pile alone. B assigns the hostility to society’s voices. C says knowledge itself decays, and D turns the image into a warning about neglected knowledge causing future threats. None fits the immediate encounter as closely as E."
+        ]
+      },
+      {
+        "number": 26,
+        "body": [
+          "Which of the following BEST captures what the poet communicates when he says, “Keep your eyes closed./",
+          "Get rid of the whole goddamn pile if you/ want to/ in the morning?”"
+        ],
+        "options": [
+          [
+            "Acting on an unsettling past can help in overcoming the fear it instils."
+          ],
+          [
+            "Staying away from the past helps in escaping what is unsettling."
+          ],
+          [
+            "Being delusional about the disturbing past is the solution to handle it."
+          ],
+          [
+            "Confrontation is not the best way in dealing with the disturbing past."
+          ],
+          [
+            "Better to avoid the disturbing past rather than confronting it."
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "There are two instructions in the ending, and their timing matters. “Keep your eyes closed” expresses the immediate impulse to avoid something frightening. “Get rid of the whole goddamn pile if you / want to / in the morning” then leaves a decision with the listener. The speaker imagines a moment when the listener might act on the source of the fear. A captures that possibility without promising that the fear will disappear. Getting rid of the pile can itself be a form of action.",
+          "B and E are tempting if one stops after “Keep your eyes closed.” They treat distance from the past as the whole recommendation and give little weight to the decision envisaged for the morning. D turns a temporary postponement into a general judgment against confrontation. C is weaker still: the vividly imagined snakes communicate fear, but the poem never recommends delusion as a way to resolve it. The qualified wording “can help” makes A a better fit for the tentative ending."
+        ]
+      }
+    ],
+    "category": "Poetry",
+    "id": "2026-valr-25",
+    "year": 2026,
+    "section": "VALR",
+    "title": "Poem 6"
+  }
+]

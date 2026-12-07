@@ -84,3 +84,6 @@
   .xam-dm-sets .xam-xat-set { align-items: start; flex-direction: column; }
   .xam-xat-set-actions { margin-left: 0; }
 }
+.xam-dm-content[data-reflow=true] p { white-space: normal; }
+.xam-valr-figure { margin: 12px 0; }
+.xam-valr-figure img { display: block; width: auto; max-width: min(100%, 650px); height: auto; }
