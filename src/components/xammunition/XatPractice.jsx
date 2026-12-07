@@ -246,12 +246,19 @@ export function XatReview({ session, onBack }) {
 export default function XatPractice({ onComplete }) {
   const [section, setSection] = useState('VALR')
   const [paperYear, setPaperYear] = useState({})
+  const [extraYears, setExtraYears] = useState({})
   const [category, setCategory] = useState('')
   const years = Object.keys(papers[section]).map(Number).sort((a, b) => b - a)
   const year = paperYear[section] ?? years[0]
   const paper = papers[section][year]
-  const categories = [...new Set(paper.map((set) => set.category).filter(Boolean))].sort()
-  const filtered = category ? paper.filter((set) => set.category === category) : paper
+  const comparedYears = extraYears[section] ?? []
+  const visibleYears = years.filter((value) => value === year || comparedYears.includes(value))
+  const categories = [...new Set(visibleYears.flatMap((value) => papers[section][value].map((set) => set.category)).filter(Boolean))].sort()
+  const activeCategory = categories.includes(category) ? category : ''
+  const columns = visibleYears.map((value) => ({
+    year: value,
+    items: papers[section][value].filter((set) => !activeCategory || set.category === activeCategory),
+  }))
   const [selected, setSelected] = useState([])
   const [minutes, setMinutes] = useState(0)
   const [saved, setSaved] = useLocalStorage('roar-xammunition-dm-draft-v1', null)
@@ -349,6 +356,16 @@ export default function XatPractice({ onComplete }) {
     setSelected((ids) => ids.includes(id) ? ids.filter((value) => value !== id) : [...ids, id])
   }
 
+  function toggleYear(value) {
+    setExtraYears((previous) => {
+      const values = previous[section] ?? []
+      const next = values.includes(value) ? values.filter((item) => item !== value) : [...values, value]
+      return { ...previous, [section]: next }
+    })
+  }
+
+  const selectedQuestions = selected.reduce((total, id) => total + sets[id].questions.length, 0)
+
   return (
     <section className="xam-panel" aria-labelledby="xam-dm-title">
       <div className="xam-heading">
@@ -373,35 +390,52 @@ export default function XatPractice({ onComplete }) {
           <option value="0">Count up</option>
           {[5, 10, 20, 30, 45, 60].map((value) => <option key={value} value={value}>{value} minutes</option>)}
         </select></label>
-        {section === 'VALR' && <label>Question type <select value={category} onChange={(event) => setCategory(event.target.value)}>
+        {section === 'VALR' && <label>Question type <select value={activeCategory} onChange={(event) => setCategory(event.target.value)}>
           <option value="">All types</option>
           {categories.map((type) => <option key={type}>{type}</option>)}
         </select></label>}
         <button type="button" disabled={Boolean(saved)} onClick={() => start(paper.map(({ id }) => id))}>Start {year} paper</button>
       </div>
-      <ul className="xam-dm-sets">
-        {filtered.map((set) => {
-          const first = set.questions[0].number
-          const last = set.questions.at(-1).number
-          return (
-            <li key={set.id} className="xam-xat-set">
-              <label><input type="checkbox" checked={selected.includes(set.id)} onChange={() => toggle(set.id)} />
-                <span><strong>{set.title}</strong><span className="xam-dm-line">{set.category ? set.category + ' · ' : ''}{first === last ? 'Q' + first : 'Q' + first + '–' + last + ' · ' + set.questions.length + ' questions'}</span></span>
-              </label>
-              <div className="xam-xat-set-actions">
-                {section === 'VALR' && first !== last && <details>
-                  <summary>Choose a question</summary>
-                  {set.questions.map(({ number }) => <button key={number} type="button" disabled={Boolean(saved)} onClick={() => start([set.id + '#' + number])}>Practise Q{number}</button>)}
-                </details>}
-                <button type="button" disabled={Boolean(saved)} onClick={() => start([set.id])}>Practise</button>
-              </div>
-            </li>
-          )
-        })}
-      </ul>
-      <div className="xam-pagination">
-        <span>{selected.length} selected · {questionList(selected).length} questions</span>
-        <button type="button" disabled={Boolean(saved) || !selected.length} onClick={() => start(selected)}>Start selected items</button>
+      <div className="xam-xat-years" role="group" aria-label="Compare years">
+        <span>Compare years</span>
+        {years.map((value) => (
+          <button key={value} type="button" aria-pressed={visibleYears.includes(value)}
+            disabled={value === year} onClick={() => toggleYear(value)}>{value}</button>
+        ))}
+      </div>
+      <div className="xam-xat-selection">
+        <span role="status">{selected.length} selected · {selectedQuestions} {selectedQuestions === 1 ? 'question' : 'questions'}</span>
+        {selected.length > 0 && <button type="button" className="xam-xat-clear" onClick={() => setSelected([])}>Clear selection</button>}
+        <button type="button" className="xam-xat-start" disabled={Boolean(saved) || !selected.length} onClick={() => start(selected)}>Start selected test</button>
+      </div>
+      <div className="xam-xat-columns" data-multiple={columns.length > 1} role="region" aria-label="Practice questions by year" tabIndex={columns.length > 1 ? 0 : undefined}>
+        {columns.map(({ year: columnYear, items }) => (
+          <section className="xam-xat-year" key={columnYear} aria-labelledby={'xam-xat-year-' + columnYear}>
+            <h3 id={'xam-xat-year-' + columnYear}>{columnYear}</h3>
+            {items.length ? (
+              <ul className="xam-dm-sets">
+                {items.map((set) => {
+                  const first = set.questions[0].number
+                  const last = set.questions.at(-1).number
+                  return (
+                    <li key={set.id} className="xam-xat-set">
+                      <label><input type="checkbox" checked={selected.includes(set.id)} onChange={() => toggle(set.id)} />
+                        <span><strong>{columnYear} · {set.title}</strong><span className="xam-dm-line">{set.category ? set.category + ' · ' : ''}{first === last ? 'Q' + first : 'Q' + first + '–' + last + ' · ' + set.questions.length + ' questions'}</span></span>
+                      </label>
+                      <div className="xam-xat-set-actions">
+                        {section === 'VALR' && first !== last && <details>
+                          <summary>Choose a question</summary>
+                          {set.questions.map(({ number }) => <button key={number} type="button" disabled={Boolean(saved)} onClick={() => start([set.id + '#' + number])}>Practise Q{number}</button>)}
+                        </details>}
+                        <button type="button" disabled={Boolean(saved)} onClick={() => start([set.id])}>Practise</button>
+                      </div>
+                    </li>
+                  )
+                })}
+              </ul>
+            ) : <p>No questions of this type.</p>}
+          </section>
+        ))}
       </div>
     </section>
   )

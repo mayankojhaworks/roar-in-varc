@@ -9,7 +9,47 @@
   background: var(--xam-white); border: 1px solid var(--xam-line); border-radius: 8px;
   color: inherit; padding: 7px; margin-left: 5px; font: inherit;
 }
-.xam-dm-sets { margin: 14px 0 0; padding: 0; list-style: none; }
+.xam-xat-years {
+  display: flex; align-items: center; flex-wrap: wrap;
+  gap: 6px; margin: 0 0 12px; font-size: .86rem;
+}
+.xam-xat-years > span { margin-right: 4px; }
+.xam-xat-years button { min-height: 33px; padding: 4px 9px; }
+.xam-xat-years button[aria-pressed=true] { background: #e6eee5; color: var(--xam-green); border-color: #7a9785; }
+.xam-xat-years button[aria-pressed=true]:disabled { opacity: 1; }
+.xam-xat-selection {
+  position: sticky; top: 0; z-index: 1;
+  display: flex; align-items: center; flex-wrap: wrap;
+  gap: 6px 10px; margin-bottom: 10px; padding: 6px 0;
+  border-bottom: 1px solid var(--xam-line); background: var(--xam-white);
+  color: var(--xam-muted); font-size: .85rem;
+}
+.xam-xat-selection > span { margin-right: auto; }
+.xam-xat-selection .xam-xat-clear { border: 0; padding-inline: 4px; color: var(--xam-muted); }
+.xam-xat-selection .xam-xat-clear:hover { text-decoration: underline; }
+.xam-xat-selection .xam-xat-start {
+  color: var(--xam-white); background: var(--xam-green);
+  border-color: var(--xam-green);
+}
+.xam-xat-selection .xam-xat-start:hover:not(:disabled) { background: #295344; }
+.xam-xat-columns[data-multiple=true] {
+  display: grid; grid-auto-flow: column; grid-auto-columns: minmax(min(15rem, 86%), 1fr);
+  gap: 10px; overflow-x: auto; padding: 2px 0 8px;
+}
+.xam-xat-year { min-width: 0; }
+.xam-xat-year h3 {
+  margin: 0; padding: 6px 9px; background: #edf2e7;
+  border-radius: 7px; color: var(--xam-green); font-size: .95rem;
+}
+.xam-xat-year > p { padding: 8px 9px; }
+.xam-xat-columns[data-multiple=true] .xam-xat-year {
+  border: 1px solid var(--xam-line); border-radius: 9px; padding: 7px 9px;
+}
+.xam-xat-columns[data-multiple=true] .xam-xat-set { align-items: start; flex-direction: column; }
+.xam-xat-set :is(button, summary, input) { scroll-margin-top: 95px; }
+.xam-xat-set label strong { overflow-wrap: anywhere; }
+.xam-xat-set input { flex: none; }
+.xam-dm-sets { margin: 6px 0 0; padding: 0; list-style: none; }
 .xam-dm-sets li { display: flex; align-items: center; justify-content: space-between; gap: 9px; padding: 10px 0; border-top: 1px solid var(--xam-line); }
 .xam-dm-sets label { display: flex; align-items: center; gap: 10px; cursor: pointer; }
 .xam-dm-sets input { min-height: 0; width: 17px; height: 17px; accent-color: var(--xam-green); }
