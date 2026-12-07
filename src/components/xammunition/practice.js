@@ -2,6 +2,7 @@ const DAY = 86_400_000
 const INDIA_OFFSET = 330 * 60_000
 const ROTATION_START = Date.UTC(2026, 11, 7) / DAY
 export const DAILY_CR_COUNT = 10
+export const DAILY_RC_COUNT = 8
 export const EXAM_DAY = '2027-01-03'
 export const OUTCOMES = ['Correct', 'Wrong', 'Skipped']
 
@@ -40,9 +41,9 @@ export function parseCrLinks(source) {
   return [...topics.values()]
 }
 
-export function dailyQuestions(pool, day) {
-  const offset = (Date.parse(day) / DAY - ROTATION_START) * DAILY_CR_COUNT
-  return Array.from({ length: Math.min(DAILY_CR_COUNT, pool.length) }, (_, index) => {
+export function dailyQuestions(pool, day, count = DAILY_CR_COUNT) {
+  const offset = (Date.parse(day) / DAY - ROTATION_START) * count
+  return Array.from({ length: Math.min(count, pool.length) }, (_, index) => {
     const position = ((offset + index) % pool.length + pool.length) % pool.length
     return pool[position]
   })

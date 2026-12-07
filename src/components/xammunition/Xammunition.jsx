@@ -3,14 +3,13 @@ import { useLocalStorage } from '../../hooks/useLocalStorage'
 import crSource from '../../../content/raw/cr.txt?raw'
 import campusPhoto from './xlri-campus.webp'
 import rcPassages from './gmat-rc.json'
-import { dailyQuestions, examCountdown, formatDay, indiaDate, OUTCOMES, parseCrLinks, scoreDay } from './practice'
+import { DAILY_RC_COUNT, dailyQuestions, examCountdown, formatDay, indiaDate, OUTCOMES, parseCrLinks, scoreDay } from './practice'
 import './xammunition.css'
 import './dm-practice.css'
 
 const XatPractice = lazy(() => import('./XatPractice'))
 const XatReview = lazy(() => import('./XatPractice').then((module) => ({ default: module.XatReview })))
 const crPool = parseCrLinks(crSource)
-const RC_PAGE_SIZE = 20
 const tabs = [
   ['xat', 'XAT practice'],
   ['rc', 'GMAT Club RC'],
@@ -18,50 +17,28 @@ const tabs = [
   ['history', 'Session history'],
 ]
 
-function RcDirectory() {
-  const [search, setSearch] = useState('')
-  const [page, setPage] = useState(0)
-  const query = search.trim().toLowerCase()
-  const matches = rcPassages.filter(({ number, title }) => String(number) === query || title.toLowerCase().includes(query))
-  const pages = Math.max(1, Math.ceil(matches.length / RC_PAGE_SIZE))
-  const visible = matches.slice(page * RC_PAGE_SIZE, (page + 1) * RC_PAGE_SIZE)
+function RcPractice({ today }) {
+  const passages = dailyQuestions(rcPassages, today, DAILY_RC_COUNT)
 
   return (
-    <section className="xam-panel" aria-labelledby="xam-rc-title">
+    <section className="xam-panel xam-rc-panel" aria-labelledby="xam-rc-title">
       <div className="xam-heading">
         <div>
           <h2 id="xam-rc-title">GMAT Club RC</h2>
-          <p>Browse and open a passage on GMAT Club.</p>
+          <p>{passages.length} passages for <time dateTime={today}>{formatDay(today)}</time>. A new set starts at midnight IST.</p>
         </div>
-        <label className="xam-search">
-          Search passages
-          <input type="search" value={search} placeholder="Title or number" onChange={(event) => {
-            setSearch(event.target.value)
-            setPage(0)
-          }} />
-        </label>
       </div>
-      <p className="xam-meta" aria-live="polite">{matches.length} {matches.length === 1 ? 'passage' : 'passages'}</p>
-      {visible.length > 0 ? (
-        <ul className="xam-rc-grid">
-          {visible.map(({ number, title, url }) => (
-            <li key={number}>
-              <a href={url} target="_blank" rel="noopener noreferrer">
-                <span className="xam-item-number">{number}</span>
-                <span>{title}</span>
-                <span aria-hidden="true" className="xam-external">↗</span>
-              </a>
-            </li>
-          ))}
-        </ul>
-      ) : <p className="xam-empty">No passages match your search.</p>}
-      {pages > 1 && (
-        <div className="xam-pagination">
-          <button type="button" disabled={page === 0} onClick={() => setPage(page - 1)}>Previous</button>
-          <span aria-live="polite">Page {page + 1} of {pages}</span>
-          <button type="button" disabled={page === pages - 1} onClick={() => setPage(page + 1)}>Next</button>
-        </div>
-      )}
+      <ul className="xam-rc-grid">
+        {passages.map(({ id, title, url }) => (
+          <li key={id}>
+            <a href={url} target="_blank" rel="noopener noreferrer">
+              <span>{title}</span>
+              <span aria-hidden="true" className="xam-external">↗︎</span>
+              <span className="xam-rc-sr"> (opens in a new tab)</span>
+            </a>
+          </li>
+        ))}
+      </ul>
     </section>
   )
 }
@@ -191,7 +168,7 @@ export default function Xammunition() {
           <img src={campusPhoto} alt="" width="1600" height="542" />
           <div className="xam-kicker">XAT practice</div>
           <h1>Xammunition</h1>
-          <p>Practise reading comprehension and critical reasoning with the GMAT Club question bank.</p>
+          <p>Practise XAT past papers, or work through the daily reading comprehension and critical reasoning sets from GMAT Club.</p>
           <div className="xam-countdown">
             <strong>{examCountdown(today)}</strong>
             <span>XAT 2027 · <time dateTime="2027-01-03T14:00:00+05:30">3 January 2027, 2 pm IST</time></span>
@@ -206,7 +183,7 @@ export default function Xammunition() {
         </nav>
         <Suspense fallback={<p className="xam-panel" role="status">Loading practice…</p>}>
         {tab === 'xat' && <XatPractice onComplete={(session) => setExams((previous) => [session, ...previous])} />}
-        {tab === 'rc' && <RcDirectory />}
+        {tab === 'rc' && <RcPractice today={today} />}
         {tab === 'cr' && <CrPractice day={day} today={today} responses={records[day] ?? {}} onMark={mark} onToday={() => setSelectedDay(null)} />}
         {tab === 'history' && (examReview
           ? <XatReview session={examReview} onBack={() => setExamReview(null)} />

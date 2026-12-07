@@ -90,13 +90,12 @@
 .xam-panel p, .xam-meta { color: var(--xam-muted); font-size: .9rem; }
 .xam-panel h2 + p { margin-top: 6px; }
 .xam-panel .xam-meta { margin: 13px 0 0; }
-.xam-search { display: grid; gap: 4px; font-size: .83rem; font-weight: 650; }
-.xam-search input { width: min(245px, 100%); font-size: .9rem; }
-.xam-rc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 235px), 1fr)); gap: 8px; list-style: none; padding: 0; margin: 13px 0 0; }
+.xam-rc-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 9px; list-style: none; padding: 0; margin: 16px 0 0; }
 .xam-rc-grid a, .xam-cr-list a { display: flex; align-items: center; gap: 9px; text-decoration: none; min-width: 0; }
 .xam-rc-grid a {
   height: 100%;
-  padding: 9px;
+  min-height: 56px;
+  padding: 10px 13px;
   border: 1px solid var(--xam-line);
   border-radius: 10px;
   color: var(--xam-green);
@@ -104,7 +103,9 @@
   font-size: .9rem;
   overflow-wrap: anywhere;
 }
+.xam-rc-grid a:hover { border-color: #7a9785; background: #edf2e7; }
 .xam-rc-grid a:hover, .xam-cr-list a:hover { text-decoration: underline; }
+.xam-rc-sr { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
 .xam-item-number {
   min-width: 33px;
   padding: 4px 5px;
@@ -134,10 +135,15 @@
 .xam-panel .xam-empty { padding: 12px; margin-top: 13px; background: var(--xam-paper); border-radius: 8px; }
 .xam-page .xam-credit { color: var(--xam-muted); font-size: .75rem; text-align: right; margin-top: 10px; }
 
+@media (max-width: 940px) {
+  .xam-rc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 @media (max-width: 640px) {
   .xam-wrap { width: calc(100% - 20px); margin-top: 10px; }
   .xam-hero::after { background: linear-gradient(90deg, #15392ff5, #15392fa8); }
   .xam-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 10px; }
   .xam-nav button { text-align: left; }
+  .xam-rc-grid { grid-template-columns: minmax(0, 1fr); }
   .xam-cr-list li { flex-direction: column; align-items: start; }
 }
