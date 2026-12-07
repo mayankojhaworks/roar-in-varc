@@ -12,6 +12,7 @@ import ReadingAmigo from './components/reading-amigo/ReadingAmigo'
 import AntiBrainrot from './components/anti-brainrot/AntiBrainrot'
 import WarRoom from './components/WarRoom'
 import QuantsSmurfs from './components/QuantsSmurfs'
+import Xammunition from './components/xammunition/Xammunition'
 
 import missionPlanRaw from './data/generated/missionPlan.json'
 
@@ -236,6 +237,7 @@ export default function App() {
         </div>
       )}
 
+      {activeTab === 'xammunition' && <Xammunition />}
     </AppShell>
   )
 }

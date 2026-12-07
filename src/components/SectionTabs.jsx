@@ -5,6 +5,7 @@ const tabs = [
   { key: 'reading-amigo', label: 'Reading Amigo' },
   { key: 'anti-brainrot', label: 'Anti Brainrot' },
   { key: 'quants-smurfs', label: 'Quants Smurfs' },
+  { key: 'xammunition', label: 'Xammunition' },
 ]
 
 export default function SectionTabs({ activeTab, onChange }) {
