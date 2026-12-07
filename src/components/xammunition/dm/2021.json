@@ -1,0 +1,940 @@
+[
+  {
+    "id": "2021-dm-1",
+    "year": 2021,
+    "title": "Caselet 1",
+    "passage": [
+      "Read the following scenario and answer the three questions that follow.",
+      "Ashraf has been working at a cybersecurity company called NuTech Pvt. Ltd. for seven years. Having missed a promotion in the previous appraisal cycle, Ashraf is anxious about it in the upcoming cycle. Ashraf is aware that the HR head is meeting the top management to discuss promotions sometime soon. (At NuTech, the HR head recommends names for promotions to the top management based on inputs from the functional teams.)",
+      "On a Friday afternoon, Ashraf receives an email from Sridevi, the HR head. It reads, “Hi, I need an urgent favour from you; please respond if you are free.” It was the first time that Sridevi ever contacted him. Surprised, Ashraf immediately replies back saying, “Sure! How can I help you, Sridevi? Regards, Ashraf.” In a couple of minutes, he receives a reply: “Ashraf, I am in the middle of an important meeting, but have to urgently send gift vouchers worth ₹50,000 to one of our important clients. If you could, please purchase and send the gift vouchers to the email address given below, at the earliest.” Ashraf , without any delay, sends gift vouchers worth ₹50,000 to the given email address.",
+      "Ashraf feels happy after this brief email interaction with Sridevi."
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "body": [
+          "Which of the following statements, if true, will BEST make Ashraf strongly hopeful about his imminent promotion?"
+        ],
+        "options": [
+          [
+            "Ashraf has heard from his industry friends that HR heads accept favours for recommending employees’ promotions."
+          ],
+          [
+            "Ashraf’s immediate junior, Shamsher, who worked closely with Sridevi, was promoted last year."
+          ],
+          [
+            "Sridevi is known for her elite social circle and extravagant life style."
+          ],
+          [
+            "It is for the first time ever that Sridevi directly approached Ashraf to contact a client."
+          ],
+          [
+            "Sridevi chose Ashraf over others for help, while in the midst of a meeting with the top management."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Ashraf works at NuTech. Sridevi, the HR head, recommends candidates for promotion using input from the functional teams. Top management decides whom to promote.",
+          "EXPLANATION OF PARENT CASELET",
+          "Ashraf missed out on a promotion last time. As the next appraisal approaches, he receives emails that appear to come from Sridevi. Believing she needs urgent help with a client, he buys and sends ₹50,000 in gift vouchers.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Ashraf believes that the exchange was with Sridevi. The question asks what would most strengthen his hope of promotion at that point.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. A general claim about other HR heads gives Ashraf little evidence about how Sridevi makes her recommendations.",
+          "Option B. Shamsher worked closely with Sridevi. His promotion says little about what one brief exchange means for Ashraf.",
+          "Option C. Sridevi’s social life tells Ashraf nothing about how she rates his work.",
+          "Option D. A first request involving a client suggests some trust. It does not show that Sridevi chose him over others or that the request came during a meeting with top management.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option E gives Ashraf a specific reason for hope. As he understands it, the HR head who recommends promotions chose him over other employees for urgent help while meeting top management. That combination of preference and timing supports his expectation."
+        ]
+      },
+      {
+        "number": 2,
+        "body": [
+          "Ashraf does not hear anything from Sridevi in the next few days. Anxious, he meets up with Sridevi and enquires if the gift vouchers were appreciated by the client. This surprises Sridevi who closely scrutinises Ashraf’s emails and discovers that they originated from sridevi@nutich.com, instead of sridevi@nutech.com, her official email ID.",
+          "Taken aback, Ashraf requests Sridevi’s help in getting compensated by the company for his ₹50,000 loss. Sridevi asks Ashraf to justify his compensation demand. Ashraf gives the following reasons:",
+          "1. I erred; however, my financial rectitude is on record.",
+          "2. I acted in the greater interest of the company.",
+          "3. The spam mail reached my inbox due to the failure of the company’s email filter.",
+          "4. A NuTech employee, who was robbed of ₹20,000 of company’s cash, was not punished.",
+          "5. In the past, some of my acquaintances had been similarly duped.",
+          "Which of the abovementioned reasons, in a combination, will BEST help Sridevi take up the issue with the top management?"
+        ],
+        "options": [
+          [
+            "2, 3, 4"
+          ],
+          [
+            "1, 2, 4"
+          ],
+          [
+            "1, 2, 3"
+          ],
+          [
+            "2, 3, 5"
+          ],
+          [
+            "3, 4, 5"
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Ashraf works at NuTech. Sridevi, the HR head, recommends candidates for promotion using input from the functional teams. Top management decides whom to promote.",
+          "EXPLANATION OF PARENT CASELET",
+          "Ashraf missed out on a promotion last time. As the next appraisal approaches, he receives emails that appear to come from Sridevi. Believing she needs urgent help with a client, he buys and sends ₹50,000 in gift vouchers.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Sridevi discovers that the emails came from a fake address. She needs the strongest combination of reasons to ask top management to consider compensating Ashraf.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Reasons 2 and 3 connect his action to work and to the failed filter. Reason 4 concerns an employee who escaped punishment after losing company money, a different decision from reimbursement.",
+          "Option B. Reasons 1 and 2 show that he accepts his mistake and meant to help NuTech. Replacing reason 3 with 4 leaves out the company’s role in the loss.",
+          "Option D. Reasons 2 and 3 are useful. The experiences of Ashraf’s acquaintances do little to strengthen a claim against NuTech.",
+          "Option E. Reason 3 identifies a company failure. Reasons 4 and 5 leave out Ashraf’s good faith and his reason for acting.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option C includes 1, 2 and 3. Ashraf accepts responsibility and cites his record of financial integrity. He acted to help the company, and its filter failed to stop the email. Together, these points give Sridevi a basis to ask management to consider sharing the loss."
+        ]
+      },
+      {
+        "number": 3,
+        "body": [
+          "Sridevi begins to doubt Ashraf’s competencies, given the way he handled the phishing emails. Thus, she convenes a meeting with the senior leadership to discuss Ashraf’s role in the company. In the meeting, she shares the following observations:",
+          "1. Ashraf is poor at verbal communication, which is critical at subsequent levels.",
+          "2. Ashraf should have been perceptive, even though the company’s email filter failed him.",
+          "3. Ashraf joined the email filter team one month prior to his receiving the phishing emails.",
+          "4. Ashraf rushed to act on Sridevi’s request despite his busy schedule.",
+          "5. Ashraf appears to be highly anxious to get promoted.",
+          "Which of the above observations, in a combination, if true, shall BEST go against Ashraf’s chances of getting promoted?"
+        ],
+        "options": [
+          [
+            "2, 3, 4"
+          ],
+          [
+            "2, 3, 5"
+          ],
+          [
+            "1, 3, 5"
+          ],
+          [
+            "1, 2, 3"
+          ],
+          [
+            "1, 2, 5"
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Ashraf works at NuTech. Sridevi, the HR head, recommends candidates for promotion using input from the functional teams. Top management decides whom to promote.",
+          "EXPLANATION OF PARENT CASELET",
+          "Ashraf missed out on a promotion last time. As the next appraisal approaches, he receives emails that appear to come from Sridevi. Believing she needs urgent help with a client, he buys and sends ₹50,000 in gift vouchers.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Sridevi wants to assess Ashraf’s suitability for a more senior role after the email incident. Look for observations about essential skills and judgement relevant to his work.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. It includes the missed warning signs and the relevance of his team assignment. It leaves out the communication skill needed at higher levels.",
+          "Option B. It includes judgement and team membership. Anxiety about promotion gives weaker evidence than a specific gap in a required skill.",
+          "Option C. It includes communication and team membership. The omission of observation 2 leaves out the clearest concern about Ashraf’s judgement.",
+          "Option E. It identifies weak communication and a lapse in judgement. It leaves out the fact that recognising email risks was particularly relevant to the team he had joined.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option D includes 1, 2 and 3. Verbal communication is critical at higher levels, and Ashraf’s handling of the message raises a question about judgement. Joining the email-filter team makes the lapse relevant to his work without establishing that he caused the filter failure."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2021-dm-2",
+    "year": 2021,
+    "title": "Caselet 2",
+    "passage": [
+      "Read the following scenario and answer the three questions that follow.",
+      "Saradeep was the proprietor of Saradeep & Sons Pvt. Ltd., an auto parts manufacturing company. He had three children--Taapsi, Kesar and Sandeep. His wife passed away when Sandeep, the youngest kid of the family, was only eight years old. Taapsi, being the eldest sibling, was more of a mother to Kesar and Sandeep.",
+      "Taapsi and Kesar joined Saradeep’s business right after college because Saradeep trusted them immensely. He once told Kesar, “I want key positions to be held by the people I trust.\"",
+      "Saradeep wanted Sandeep also to join his business like Kesar and Taapsi. Saradeep felt that Sandeep had a strong business sense, probably the best among his three children. Hence, Saradeep wanted Sandeep to take his higher education in business studies. However, Sandeep had other aspirations; he wanted to become a lawyer. Of late, he was offered admission to the prestigious National Law School, Bengaluru. As soon as he received the admission offer, he rushed to share this news with his family members.",
+      "Sandeep shared the news of the admission offer first with Kesar, who exhibited mixed feelings. He was happy for Sandeep’s admission to the National Law School; nevertheless, he was concerned about their father’s reaction. Moreover, Saradeep had an anxiety attack a few months back and was working from their family mansion in Shimla. Kesar advised Sandeep to delay sharing his selection news with their father."
+    ],
+    "questions": [
+      {
+        "number": 4,
+        "body": [
+          "Which of the following, if true, will BEST enable Sandeep share the news with Saradeep without delay?"
+        ],
+        "options": [
+          [
+            "Saradeep regarded Law as a respectable profession."
+          ],
+          [
+            "Saradeep did not talk to Sandeep for weeks, because he did not get the news of Sandeep’s bike accident immediately from him."
+          ],
+          [
+            "Kesar had always been paranoid about his family ever since the untimely demise of his mother."
+          ],
+          [
+            "Even after the anxiety attack, Saradeep walked four kilometres daily."
+          ],
+          [
+            "Since childhood, Sandeep, before going to bed, usually shared all happenings of the day with Saradeep."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Saradeep owns the auto parts company. His elder children, Taapsi and Kesar, work in the family business. Sandeep is the youngest.",
+          "EXPLANATION OF PARENT CASELET",
+          "Saradeep wants people he trusts in key roles and hopes Sandeep will join the company. Sandeep wants to become a lawyer and has received an offer from the National Law School in Bengaluru.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Kesar wants Sandeep to delay sharing the admission news because he is worried about their father’s reaction. The question asks for the strongest reason to tell Saradeep promptly.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Saradeep may respect law and still be disappointed that Sandeep wants to pursue it. This gives little reason to tell him immediately.",
+          "Option C. Kesar’s tendency to worry may qualify his advice. It gives little evidence about how Saradeep would respond to a delay.",
+          "Option D. The daily walk shows that Saradeep is active. It does not indicate how he reacts to important family news.",
+          "Option E. Sharing ordinary events each day shows closeness. It does not show what happens when Sandeep withholds important news.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option B shows how Saradeep has actually reacted to a delay. When he learnt of the accident late, he stopped speaking to Sandeep for weeks. Telling him promptly avoids repeating the behaviour that previously strained their relationship."
+        ]
+      },
+      {
+        "number": 5,
+        "body": [
+          "Saradeep requested Kesar to decide on the head of a new manufacturing plant. The plant and its culture had to be moulded in the same way as their other plants. Kesar wanted to identify a candidate, acceptable to Saradeep.",
+          "Which of the following candidates is the BEST choice for the position?"
+        ],
+        "options": [
+          [
+            "Suhasini, an MBA graduate and Kesar’s wife, who had been a homemaker for fifteen years."
+          ],
+          [
+            "Surendra, the deputy head of their largest plant, who had been with them for thirty years, and would retire in seven years."
+          ],
+          [
+            "Sandeep who had about ten months left to join the National Law School."
+          ],
+          [
+            "Taapsi, who headed another plant which was two hours away from the new plant, could be requested to take the additional charge."
+          ],
+          [
+            "Dhanush, the most technically qualified employee, who joined the organisation three years back, straight from college."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Saradeep owns the auto parts company. His elder children, Taapsi and Kesar, work in the family business. Sandeep is the youngest.",
+          "EXPLANATION OF PARENT CASELET",
+          "Saradeep wants people he trusts in key roles and hopes Sandeep will join the company. Sandeep wants to become a lawyer and has received an offer from the National Law School in Bengaluru.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Kesar needs a head for a new plant. The person must understand how the company runs its other plants and be acceptable to Saradeep.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. The MBA and family relationship are relevant, but the case gives no evidence that Suhasini has run a plant.",
+          "Option C. Sandeep has only about ten months before law school. The plant needs continuity as it develops.",
+          "Option D. Taapsi has relevant experience, but taking on the new plant would divide her time between facilities that are two hours apart.",
+          "Option E. Dhanush has excellent technical qualifications. These alone do not establish the experience needed to run a plant or establish its culture.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option B offers experience and continuity. Surendra has worked for the company for thirty years and is already deputy head of its largest plant. He knows how the company operates and has seven years before retirement, giving him time to establish the new plant."
+        ]
+      },
+      {
+        "number": 6,
+        "body": [
+          "Kesar was also concerned about Taapsi’s reaction to Sandeep joining the National Law School. She wanted to be a fashion designer; however, Saradeep dissuaded her from doing anything other than production engineering. She was very upset with her father’s decision back then; nevertheless, over time, she became a staunch supporter of her father’s values and beliefs. Currently, she headed one of the plants, which also happened to be the best run company plant. Kesar felt that she would not take Sandeep’s decision well; she might try to prevent Sandeep from pursuing higher studies in Law.",
+          "Which of the following, if true, will BEST assuage Kesar’s fear regarding Taapsi?"
+        ],
+        "options": [
+          [
+            "Taapsi, in a marked departure from family tradition, was fully supported by her family when she decided to marry her batchmate, soon after college."
+          ],
+          [
+            "When Sandeep was eight, he supported Taapsi’s desire to pursue fashion designing."
+          ],
+          [
+            "Taapsi, in a fashion school convocation speech, said that she still harboured a dream of quitting the family business for becoming a fashion designer."
+          ],
+          [
+            "Taapsi gifted Sandeep a sports bike on his 19th birthday even when Saradeep was completely against it."
+          ],
+          [
+            "Taapsi mentored an online start-up, dedicated to women’s fashion, in her free time."
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Saradeep owns the auto parts company. His elder children, Taapsi and Kesar, work in the family business. Sandeep is the youngest.",
+          "EXPLANATION OF PARENT CASELET",
+          "Saradeep wants people he trusts in key roles and hopes Sandeep will join the company. Sandeep wants to become a lawyer and has received an offer from the National Law School in Bengaluru.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Kesar fears Taapsi will side with Saradeep and try to stop Sandeep from studying law. The question asks for the strongest evidence that she would support Sandeep despite their father’s opposition.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Taapsi received family support for her marriage. This does not show how she responds when Sandeep makes a choice Saradeep opposes.",
+          "Option B. Sandeep once supported her interest in fashion. Her response to his present choice is still unknown.",
+          "Option C. Taapsi’s continued ambition helps explain why she may understand Sandeep. It gives no example of her acting in his support against Saradeep’s wishes.",
+          "Option E. Mentoring a fashion business shows an interest in fashion. It tells us little about whether she would back Sandeep.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option D supplies the closest example of the behaviour Kesar is worried about. Taapsi supported Sandeep by giving him the bike even though Saradeep strongly opposed it. Her past action gives Kesar a reason to expect that she may support Sandeep again."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2021-dm-3",
+    "year": 2021,
+    "title": "Caselet 3",
+    "passage": [
+      "Read the following scenario and answer the three questions that follow.",
+      "Rohini is one of the most popular faculty members in the finance department, known for her in-class engagement with students. Every year, she offers an elective Financial Risk and Derivatives Management in the fourth term which gets subscribed by about hundred students. This year, owing to Covid-19, she is forced to teach the course online, that too, in the fifth term. The fifth term is notorious for its non-negotiable teaching slots. To enable her teaching, Rohini uses her favourite laptop, Maplebook Lite, sold by Maple.",
+      "Rohini converts her family bedroom into a “working room” because of the strong wifi signals. The room is mostly used by Rohini for taking her classes; however, Rinku, her husband, also uses it for running his meetings. Rohini has two children, aged 5 and 8, who use the living room as their playground. During meetings and classes, the working room is shut to save it from unwanted disturbance and noises from the living room.",
+      "It is 3:10 p.m. and Rohini’s penultimate session of the course is going to end in twenty minutes. As usual, Rinku enters the room with a cup of Darjeeling tea. Just before entering, he asks his kids to stop playing for some time. He quietly places the teacup on Rohini’s study table and exits the room, leaving the door ajar. As soon as he leaves, a tennis ball comes thundering inside, crashing into her Maplebook monitor. The monitor breaks and Rohini’s class ends abruptly, much before the scheduled time."
+    ],
+    "questions": [
+      {
+        "number": 7,
+        "body": [
+          "What should be BEST held responsible for the accident?"
+        ],
+        "options": [
+          [
+            "Covid-19 imprisoning Rohini and her children in a closeted space"
+          ],
+          [
+            "Rinku Singh leaving the door ajar"
+          ],
+          [
+            "Rinku Singh not waiting for the class to get over before serving tea"
+          ],
+          [
+            "The kids not checking the door before resuming play"
+          ],
+          [
+            "Rohini not locking the door from inside during class hours"
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Rohini teaches finance. Her students depend on her to complete their course. Her husband Rinku shares the working room, and their children play outside it.",
+          "EXPLANATION OF PARENT CASELET",
+          "Rohini teaches online from a room the family usually keeps shut during classes. Rinku brings her tea and leaves the door open. A tennis ball enters the room, breaks her laptop monitor and cuts the class short.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The question asks what most directly allowed the accident to happen. Focus on why the ball could enter the working room while Rohini was teaching.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. The pandemic explains why the family was at home. It does not explain why the ball reached the laptop.",
+          "Option C. Bringing tea during class could have been harmless if Rinku had closed the door when he left.",
+          "Option D. The children resumed playing, but the room was usually kept shut to prevent their play from interfering with the class.",
+          "Option E. A locked door would have added protection. The family’s usual arrangement required the door to be shut.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option B identifies the immediate break in that arrangement. Rinku left the door open, giving the ball a path from the living room into the working room."
+        ]
+      },
+      {
+        "number": 8,
+        "body": [
+          "Rohini has her concluding session scheduled the very next day.",
+          "Which of the following is the BEST course of action for Rohini regarding the final session?"
+        ],
+        "options": [
+          [
+            "She should request Swarna, her colleague, to take her session the next day."
+          ],
+          [
+            "She should take her last session on her mobile phone and request students to tolerate the inferior experience."
+          ],
+          [
+            "She should defer the session until she finds a suitable slot."
+          ],
+          [
+            "She should inform the students that the course is deemed concluded with 19 sessions."
+          ],
+          [
+            "She should cancel the session and ask students to mail video presentations on the topic she intended to teach."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Rohini teaches finance. Her students depend on her to complete their course. Her husband Rinku shares the working room, and their children play outside it.",
+          "EXPLANATION OF PARENT CASELET",
+          "Rohini teaches online from a room the family usually keeps shut during classes. Rinku brings her tea and leaves the door open. A tennis ball enters the room, breaks her laptop monitor and cuts the class short.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Rohini has a final class the next day and the teaching slots are fixed. The best response should allow her to teach the planned session on time.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Swarna may be able to help, but she would need to be available and prepared at short notice.",
+          "Option C. Postponing the class depends on finding another slot, which the case says is difficult in this term.",
+          "Option D. Ending the course after nineteen sessions removes the final class.",
+          "Option E. Video presentations ask students to cover material Rohini was supposed to teach.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option B lets Rohini teach the session herself at the scheduled time. A phone may offer a less comfortable experience, but she can tell students what to expect and still cover the planned material."
+        ]
+      },
+      {
+        "number": 9,
+        "body": [
+          "With the sixth term round the corner, Rohini goes to the Maple service centre only to find that the replacement for her crashed monitor may take several weeks. However, Dhanraj, the service centre head, offers to replace the damaged monitor with a monitor from a used laptop. He assures Rohini that the used monitor is as good as a new one.",
+          "Which of the following options, if true, will give Rohini the BEST reason to accept the offer?"
+        ],
+        "options": [
+          [
+            "Rohini is a long-time customer of the Maple store which runs the service centre."
+          ],
+          [
+            "Dhanraj is a friend of Rohini’s colleague Swarna."
+          ],
+          [
+            "Dhanraj offers a three-month personal assurance on the used monitor."
+          ],
+          [
+            "Rohini has to start her sixth term course in a month."
+          ],
+          [
+            "Her husband’s meetings will be few and far between in the next few weeks."
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Rohini teaches finance. Her students depend on her to complete their course. Her husband Rinku shares the working room, and their children play outside it.",
+          "EXPLANATION OF PARENT CASELET",
+          "Rohini teaches online from a room the family usually keeps shut during classes. Rinku brings her tea and leaves the door open. A tennis ball enters the room, breaks her laptop monitor and cuts the class short.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "A new monitor may take several weeks to arrive. Dhanraj offers a used one. The question asks which fact gives Rohini the strongest reason to trust this offer.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option B. Knowing Dhanraj through Swarna is a personal connection. It gives limited grounds for judging the service centre’s offer.",
+          "Option C. The three-month assurance is relevant. It is personal to Dhanraj, and the option does not specify what Rohini would receive if the monitor failed.",
+          "Option D. The upcoming term explains why Rohini needs a working laptop. It says nothing about the reliability of the used monitor.",
+          "Option E. Fewer meetings for her husband may ease the use of the room. That has no bearing on the replacement.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option A gives Rohini a reason to rely on the business offering the repair. The store runs the service centre and has a long-standing customer relationship with her that it has reason to protect."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2021-dm-4",
+    "year": 2021,
+    "title": "Caselet 4",
+    "passage": [
+      "Read the following scenario and answer the three questions that follow.",
+      "Churna is a peaceful village, surrounded by thickly forested high hills that isolate it from the rest of the world. Agriculture is the main occupation of the Churna villagers. Moreover, the forests provide seasonal fruits, tubers, medicinal herbs, and other forest produce in abundance. For all material needs not produced locally, the Churna villagers depend on Tendua, a faraway town.",
+      "Once a month, the Churna women would arduously trek with the surplus produce to Tendua. In the Tendua market, they convey the virtues of their produce through a beautiful song and dance routine. Reputed for their hard-bargaining skills, they always manage to extract a premium barter from the traders, more than fulfilling all their other material needs.",
+      "Damdu, an ambitious trader of Tendua, wants to have exclusive access to all the surplus produce from Churna."
+    ],
+    "questions": [
+      {
+        "number": 10,
+        "body": [
+          "Which of the following offers to the Churna village will BEST help Damdu achieve her objective?"
+        ],
+        "options": [
+          [
+            "Damdu should offer to transport the villagers’ monthly material purchases from Tendua to Churna for free."
+          ],
+          [
+            "Damdu should offer novel products, unseen by the Churna villagers."
+          ],
+          [
+            "Damdu should offer to educate the Churna villagers about cash transactions."
+          ],
+          [
+            "Damdu should offer to provide colourful sarees that the women of Churna fancy."
+          ],
+          [
+            "Damdu should offer to set up a shop in Churna, which will barter all the material requirements of the village."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The women of Churna take the village’s surplus produce to Tendua. The traders there exchange goods with them. Churna relies on Tendua for items the village does not produce.",
+          "EXPLANATION OF PARENT CASELET",
+          "The women make a difficult trip to Tendua once a month. They use song and dance to present their goods and bargain for a premium that helps meet the village’s material needs.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Damdu wants exclusive access to all of Churna’s surplus. She needs an offer that gives the villagers a reason to trade the whole surplus with her.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Free transport would help the villagers bring their purchases home. They could still exchange their produce with several traders.",
+          "Option B. Novel products may attract some interest. The offer does not meet the full range of the village’s needs.",
+          "Option C. Teaching people about cash would change how they transact. It would not give them a reason to choose one trader for all their produce.",
+          "Option D. Sarees may be popular, but they meet only one of the village’s needs.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option E offers an outlet in Churna that can meet all the village’s barter needs. The villagers could exchange their whole surplus with Damdu and avoid the difficult trip to Tendua. That gives them the strongest reason to grant her exclusive access."
+        ]
+      },
+      {
+        "number": 11,
+        "body": [
+          "The head woman of Churna grants exclusive access to the surplus produce to Damdu. However, Damdu’s euphoria dies down when she finds fewer takers for Churna’s produce in Tendua. This trend continues for the next few months.",
+          "Which of the following could be the MOST possible reason for Damdu finding fewer takers for Churna’s produce at Tendua?"
+        ],
+        "options": [
+          [
+            "The traders in the Tendua market miss the aesthetics of the beautiful song and dance by Churna women."
+          ],
+          [
+            "Hard bargaining experience offered by Churna’s women is missed by the traders of Tendua."
+          ],
+          [
+            "Churna’s produce is one of the many items in Damdu’s inventory."
+          ],
+          [
+            "Damdu cannot sing and dance simultaneously."
+          ],
+          [
+            "The Churna women offered the authenticity that Damdu could not match."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The women of Churna take the village’s surplus produce to Tendua. The traders there exchange goods with them. Churna relies on Tendua for items the village does not produce.",
+          "EXPLANATION OF PARENT CASELET",
+          "The women make a difficult trip to Tendua once a month. They use song and dance to present their goods and bargain for a premium that helps meet the village’s material needs.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Damdu has exclusive access to the surplus, yet interest in the produce falls once she takes over. The question asks what changed for buyers even though the goods still come from Churna.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. The performance was part of the appeal, but missing the spectacle alone gives a narrower explanation.",
+          "Option B. The buyers may miss bargaining with the women. That is only one part of their experience of buying Churna’s produce.",
+          "Option C. The rest of Damdu’s inventory might make the goods less visible. The case does not say that it did.",
+          "Option D. Damdu’s performance skills explain little about how buyers view the goods and their origin.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option E explains what the women brought to the sale as people directly associated with the produce. Their presentation and knowledge helped buyers recognise the goods as coming from Churna. Damdu has the same goods but cannot offer that same connection."
+        ]
+      },
+      {
+        "number": 12,
+        "body": [
+          "A few months after granting exclusive access to Damdu, the village council of Churna meets to discuss the progress. After much debate and heated discussions, the village council decides to terminate the contract with Damdu. The village council feels that if the contract continues, then:",
+          "1. Over time, Churna’s produce will lose its association with Churna.",
+          "2. Churna's people will be ignorant of new developments in the market.",
+          "3. Churna’s dance and song will lose their identity.",
+          "4. Churna’s people will lose social interaction with the outer world.",
+          "5. Churna’s people will lose their hard bargaining skills.",
+          "Which of the above concerns, when arranged in descending order of significance, will BEST support the decision to terminate the contract with Damdu?"
+        ],
+        "options": [
+          [
+            "1, 2, 4, 5, 3"
+          ],
+          [
+            "5, 3, 4, 2, 1"
+          ],
+          [
+            "1, 3, 2, 5, 4"
+          ],
+          [
+            "2, 3, 4, 5, 1"
+          ],
+          [
+            "1, 2, 5, 3, 4"
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The women of Churna take the village’s surplus produce to Tendua. The traders there exchange goods with them. Churna relies on Tendua for items the village does not produce.",
+          "EXPLANATION OF PARENT CASELET",
+          "The women make a difficult trip to Tendua once a month. They use song and dance to present their goods and bargain for a premium that helps meet the village’s material needs.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The council wants to know which long-term concerns most strongly justify ending the trade contract. The strongest concerns are those that directly affect Churna’s ability to sell its produce on good terms.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. The first two concerns are well placed. It puts general outside contact ahead of the bargaining skills that helped secure the premium.",
+          "Option B. It recognises the importance of bargaining. It puts the produce losing its connection with Churna last, even though that connection helps customers recognise its value.",
+          "Option C. It starts with the link between Churna and its produce. It ranks the loss of the song and dance ahead of losing first-hand knowledge of the market.",
+          "Option D. It gives market knowledge a prominent place. Putting the identity of Churna’s produce last gives too little weight to a direct threat to its value.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option E gives 1, 2, 5, 3 and 4. The produce’s association with Churna supports its value in Tendua. Market knowledge and bargaining skills then help the villagers respond to demand and secure a premium. The song, dance and outside contact also matter, but their loss is less directly tied to independent trade."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2021-dm-5",
+    "year": 2021,
+    "title": "Caselet 5",
+    "passage": [
+      "Read the following scenario and answer the three questions that follow.",
+      "Amish is the marketing head of an e-commerce firm named FillInCart (FICT). Recently, FICT signed a contract with a top celebrity to endorse their firm. A few months later, the celebrity was signed as the ambassador to promote tourism in a small country, Wadiya, ruled by a dictator. The dictator, in his zeal to bring peace to the region, brutally supressed an armed uprising in Wadiya. He is currently facing sanctions, imposed by a few countries. When the news of the celebrity’s association with Wadiya becomes public, calls for boycott of FICT start trending on social media.",
+      "Amish is concerned with the trending boycott calls and its probable impact on FICT’s brand image."
+    ],
+    "questions": [
+      {
+        "number": 13,
+        "body": [
+          "Given the social media backlash, which of the following courses of action will help Amish BEST defend FICT’s continued association with the celebrity?"
+        ],
+        "options": [
+          [
+            "Ignore social media backlash, assuming that in a few days a new issue will start trending."
+          ],
+          [
+            "Publicise on social media that the celebrity’s endorsement of Wadiya Tourism will help improve the livelihoods of Wadiya's poor."
+          ],
+          [
+            "Withdraw all advertisements, involving the celebrity, from all the media platforms till the social media moves to another issue."
+          ],
+          [
+            "Publicise on social media that FICT has nothing to do with the celebrity’s association with other brands."
+          ],
+          [
+            "Declare on social media that FICT chose the celebrity for his philanthropic works."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Amish heads marketing at FillInCart, or FICT. The celebrity endorses FICT and also promotes tourism in Wadiya. Customers and social media users can influence FICT’s reputation.",
+          "EXPLANATION OF PARENT CASELET",
+          "FICT signs the celebrity before he takes the tourism role. Wadiya’s ruler has violently suppressed an uprising and faces sanctions. When the tourism partnership becomes public, people call for a boycott of FICT.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Amish needs to defend FICT’s decision to continue working with the celebrity. The defence should address the reason people are objecting to the tourism role.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Waiting for the issue to pass gives the public no reason to accept the continued relationship.",
+          "Option C. Pulling the advertisements reduces the celebrity’s visibility. It does not explain why FICT still works with him.",
+          "Option D. Separating FICT from the celebrity’s other contracts clarifies its role. It leaves the public without a positive reason to accept the continued partnership.",
+          "Option E. The celebrity’s charitable work gives context about him. It does not address the concern about his work for Wadiya Tourism.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option B directly addresses the tourism campaign. It gives FICT a reason to argue that the campaign can help poor residents through tourism income. That connects the defence to the activity people are criticising."
+        ]
+      },
+      {
+        "number": 14,
+        "body": [
+          "FICT’s closest competitor, ShopAtUs (SAU), wants to grab this opportunity. They have come up with a slogan, “Never at the cost of human rights!” which has started trending in the social media. Amish is unsure if he should respond to the social media campaign of the competitor.",
+          "Which of the following options, if true, will BEST assure Amish that SAU’s slogan is not affecting FICT’s business negatively?"
+        ],
+        "options": [
+          [
+            "Number of visitors to FICT’s home page has increased by 15% since the SAU slogan launch."
+          ],
+          [
+            "FICT’s average monthly sales volume has increased by 5% since the SAU slogan launch, driven by the sales to repeat customers."
+          ],
+          [
+            "FICT’s average monthly sales revenue has increased by 1% overall since last month."
+          ],
+          [
+            "FICT’s average monthly sales revenue has decreased by 3% overall when compared with the same month previous year."
+          ],
+          [
+            "More people are looking for Cash on Delivery for the high-end products since the SAU slogan launch, which is against company’s policies."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Amish heads marketing at FillInCart, or FICT. The celebrity endorses FICT and also promotes tourism in Wadiya. Customers and social media users can influence FICT’s reputation.",
+          "EXPLANATION OF PARENT CASELET",
+          "FICT signs the celebrity before he takes the tourism role. Wadiya’s ruler has violently suppressed an uprising and faces sanctions. When the tourism partnership becomes public, people call for a boycott of FICT.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "ShopAtUs has launched a slogan that could draw customers away from FICT. Amish needs evidence from after the launch that customers are still buying from FICT.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. More visits can reflect curiosity. They do not show that visitors bought anything.",
+          "Option C. A small revenue rise since the previous month has a less precise connection to the launch and says nothing about whether customers returned.",
+          "Option D. A year-on-year decline points in an unfavourable direction and uses a different comparison period.",
+          "Option E. Interest in cash on delivery shows a preference for a payment method FICT does not offer on those products. It does not show that buyers completed purchases.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option B reports a 5% rise in sales volume after the launch, driven by customers who returned to buy again. Actual purchases by existing customers give Amish more direct reassurance than greater traffic or interest alone."
+        ]
+      },
+      {
+        "number": 15,
+        "body": [
+          "TRACT, a major travel and hospitality conglomerate, operates globally with a significant presence in Wadiya. Ever since the celebrity has signed the contract with Wadiya Tourism, the number of international tourists in Wadiya has increased manyfold. Companies like TRACT have a great hope towards the future of tourism in Wadiya. Consequently, TRACT is looking forward to increase its investments in Wadiya. However, TRACT is concerned about the social media backlash against the celebrity. TRACT fears that the celebrity may terminate his contract with Wadiya Tourism.",
+          "Which of the following data, available in the public domain, will BEST assure TRACT that the celebrity will continue his association with the tourism sector of Wadiya?"
+        ],
+        "options": [
+          [
+            "Last week, the celebrity announced that any backlash against him is a support for terrorism."
+          ],
+          [
+            "Recently, the celebrity pledged 5% of his annual income towards global poverty alleviation."
+          ],
+          [
+            "A week back, the celebrity released videos of the interiors of Wadiya where the poor need help."
+          ],
+          [
+            "A week back, the celebrity signed on as the goodwill ambassador of the kingdom of Dubiya, where, recently, the king ferociously crushed insurgency."
+          ],
+          [
+            "Last fortnight, the celebrity declared in the social media that upliftment of the poor is his biggest goal in the coming decade."
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Amish heads marketing at FillInCart, or FICT. The celebrity endorses FICT and also promotes tourism in Wadiya. Customers and social media users can influence FICT’s reputation.",
+          "EXPLANATION OF PARENT CASELET",
+          "FICT signs the celebrity before he takes the tourism role. Wadiya’s ruler has violently suppressed an uprising and faces sanctions. When the tourism partnership becomes public, people call for a boycott of FICT.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "TRACT is considering investing further in Wadiya. It wants evidence that the celebrity is likely to keep his tourism contract despite the backlash.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. His statement challenges his critics. It does not show what commitments he is prepared to keep.",
+          "Option B. His pledge shows a general commitment to reducing poverty, without linking it to Wadiya or the tourism contract.",
+          "Option C. The videos show continued attention to Wadiya. Publishing them requires less commitment than accepting another similar role.",
+          "Option E. His stated goal explains an interest in helping poor people. It gives little evidence about how he responds to pressure to end a contract.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option D shows that he recently accepted a comparable role in another country after its ruler used force against an insurgency. This is evidence from his conduct that controversy of this kind does not, by itself, make him avoid such a commitment."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2021-dm-6",
+    "year": 2021,
+    "title": "Caselet 6",
+    "passage": [
+      "Read the following scenario and answer the three questions that follow.",
+      "The occasion was a hyper publicised switch-on ceremony of solar power facilities on an island, with many villages, in the Bay of Bengal. PK was the brand ambassador of a Multinational Company (MNC) that was banking heavily on this CSR initiative to strengthen its presence in India. For the millions of fans, enamoured by the aging super star’s Robinhood like onscreen exploits, the pre-event speech of PK was their first glimpse into his off-screen persona. After an emotional speech that extolled the virtues of electricity as a driver of wellbeing & need for inclusive growth, PK with a flourish of his hand hit the button to remotely switch on the solar power facilities. Tens of media cameras stationed in all the island villages, started beaming live feed across the world. Quickly, the event turned from one of joy to something of shock and horror, as all the thatched households on the island caught fire. A few villagers were seriously injured in the fire. Watching the coverage, PK slapped the MNC representative standing next to him, on live camera, and collapsed on a couch with his head in his hands.",
+      "Soon after, the MNC filed a case against PK for criminal assault and tarnishing its brand image."
+    ],
+    "questions": [
+      {
+        "number": 16,
+        "body": [
+          "Which of the following is the MOST appropriate reason for the MNC to file a case against PK?"
+        ],
+        "options": [
+          [
+            "It is a message to the MNC’s stakeholders that it will not tolerate such inappropriate behaviour."
+          ],
+          [
+            "The MNC intends to arrest its dropping sales, post the incident, through affirmative action."
+          ],
+          [
+            "The MNC’s mission statement includes “employee first, customer second.”"
+          ],
+          [
+            "The highly brand conscious MNC is using PK to divert public attention."
+          ],
+          [
+            "The MNC is forced to respond, given the public slapping of its representative."
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "PK is the company’s brand ambassador. The company representative is present beside him. Island residents are the intended beneficiaries of the solar project, and the media broadcast the launch.",
+          "EXPLANATION OF PARENT CASELET",
+          "During the solar power launch, thatched homes catch fire and some residents are seriously injured. After seeing the coverage, PK slaps the company representative on live camera.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The company has filed a case after PK struck its representative on live camera. The question asks which reason best explains why it took this particular step.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option B. The case does not establish a fall in sales or show that filing a case would reverse one.",
+          "Option C. The employee-first statement might explain the company’s concern. On its own, it says little about what the public response is meant to signal.",
+          "Option D. Using the case as a distraction assumes a motive for which the scenario provides no evidence.",
+          "Option E. A public assault calls for a response. This option does not explain what filing a case, specifically, communicates.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option A identifies the message the company’s action sends. It shows employees and other stakeholders that the company takes the public assault of its representative seriously and will respond to such conduct."
+        ]
+      },
+      {
+        "number": 17,
+        "body": [
+          "Post the slapping incident, there was a strong social media backlash against PK. His PR team suggested the following social media releases that he could use not only to defend himself but also to garner positive reactions.",
+          "Which of the following social media releases will BEST help PK achieve the purpose?"
+        ],
+        "options": [
+          [
+            "The plight of the islanders deserved an immediate delivery of justice."
+          ],
+          [
+            "He reacted as the sight of the villages ablaze was unbearable."
+          ],
+          [
+            "He strongly believes in an eye for an eye."
+          ],
+          [
+            "His onscreen Robinhood image influences his off-screen behaviour."
+          ],
+          [
+            "The MNC deserved more than just a slap for its irresponsible actions."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "PK is the company’s brand ambassador. The company representative is present beside him. Island residents are the intended beneficiaries of the solar project, and the media broadcast the launch.",
+          "EXPLANATION OF PARENT CASELET",
+          "During the solar power launch, thatched homes catch fire and some residents are seriously injured. After seeing the coverage, PK slaps the company representative on live camera.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "PK’s team wants a statement that helps people understand his reaction and is likely to draw sympathy. The best statement explains what he had just seen without treating the slap as a form of justice.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Calling for immediate justice presents the slap as a justified punishment, which does little to answer criticism of PK’s conduct.",
+          "Option C. An eye-for-an-eye argument endorses retaliation and could deepen the criticism.",
+          "Option D. Referring to a film character shifts attention away from PK’s responsibility for a real action.",
+          "Option E. Saying the company deserved worse goes beyond explaining his reaction and endorses greater violence.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option B connects PK’s reaction to the shock of seeing the villages burn. This gives the audience a reason to understand his distress while leaving room to recognise that hitting the representative was wrong."
+        ]
+      },
+      {
+        "number": 18,
+        "body": [
+          "A few months passed and the slapping incident still garnered a good number of views on social media. PK’s publicist was aware that PK harboured a desire to join politics. She wanted PK to make the most of the publicity around the incident before it fadeed away from public memory in the next few months.",
+          "Which of the following options will BEST help PK take just advantage of the situation?"
+        ],
+        "options": [
+          [
+            "He should meet the MNC representative he slapped and apologise to him in a public meeting."
+          ],
+          [
+            "He should visit the island and publicly promise to rebuild the island villages, and publicise it in the social media."
+          ],
+          [
+            "In his upcoming movie, in the opening scene, he should slap and shame a treacherous corporate official who swindles poor villagers."
+          ],
+          [
+            "He should announce that he is entering politics with a slogan “One Tight Slap.”"
+          ],
+          [
+            "He should launch the “Slap the Greedy” campaign, and urge his fans to slap greedy officials."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "PK is the company’s brand ambassador. The company representative is present beside him. Island residents are the intended beneficiaries of the solar project, and the media broadcast the launch.",
+          "EXPLANATION OF PARENT CASELET",
+          "During the solar power launch, thatched homes catch fire and some residents are seriously injured. After seeing the coverage, PK slaps the company representative on live camera.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The incident is still getting attention, and PK’s publicist wants him to use that attention before it fades. The word “just” asks what would turn the publicity towards a worthwhile outcome.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. A public apology would address the harm PK caused to the representative. By itself, it would do little for the villagers affected by the fire.",
+          "Option C. Repeating the scene in a film would keep the spectacle alive without helping the people who were affected.",
+          "Option D. A political slogan built around the slap would give PK publicity while leaving the islanders’ needs unaddressed.",
+          "Option E. Asking fans to slap officials would encourage further harm.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option B directs attention to the islanders. Visiting them and making a public commitment to rebuild gives PK a constructive way to use the publicity and a specific promise for which he can be held accountable."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2021-dm-7",
+    "year": 2021,
+    "title": "Caselet 7",
+    "passage": [
+      "Read the following scenario and answer the three questions that follow.",
+      "Himaja was among the top ten students of her Business Management batch. She got placed in a reputed strategy consulting firm during campus placements. She was delighted to work under Nirmal, her superior, who was known for grooming many stars in the organisation. Nevertheless, he was also regarded as a hard taskmaster. Though she was a fresh recruit, she longed to be in a client-facing role.",
+      "During an informal office gathering, Himaja mustered up courage to ask Nirmal for a client-facing role."
+    ],
+    "questions": [
+      {
+        "number": 19,
+        "body": [
+          "Which of the following reasons, if true, will BEST justify Nirmal saying “no” to Himaja?"
+        ],
+        "options": [
+          [
+            "Himaja’s teammates are not happy with her communication skills."
+          ],
+          [
+            "Himaja needs to improve her presentation skills."
+          ],
+          [
+            "Himaja leaves early and client meetings go late into the night."
+          ],
+          [
+            "Clients do not appreciate strategic discussions with fresh recruits."
+          ],
+          [
+            "Clients do not take young women seriously during discussions."
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Himaja is a new recruit at a strategy consulting firm. Nirmal is her superior. The firm’s clients are affected by who represents it in meetings.",
+          "EXPLANATION OF PARENT CASELET",
+          "Himaja did well in business school and wants to work directly with clients. Nirmal is known for developing employees and for setting demanding standards.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Himaja wants to work directly with clients soon after joining. The question asks what best justifies Nirmal refusing the request at this stage.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Teammates’ dissatisfaction gives some reason for concern. It does not specify what Himaja does poorly or how it would affect a client meeting.",
+          "Option B. Presentation skills matter, but she could develop them while taking part in a limited capacity.",
+          "Option C. Leaving early may conflict with some meetings. Scheduling is a narrower issue and may be manageable.",
+          "Option E. The clients’ prejudice against young women gives Nirmal no fair basis for withholding the opportunity.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option D identifies a constraint directly relevant to the work. These clients do not welcome strategic discussions with new recruits. Nirmal has a reason to defer the role while Himaja builds the experience clients expect."
+        ]
+      },
+      {
+        "number": 20,
+        "body": [
+          "Due to her constant pleading, Nirmal assigned Himaja a client-facing role in his project. Nirmal instructed her that he would do all the talking during meetings, and she would diligently listen and take notes. However, in the first meeting, Himaja made a comment which contradicted Nirmal. In the next, she interrupted the client while he was making a point. This offended the client, resulting in Nirmal apologising to the client to save the project.",
+          "Which of the following is the MOST appropriate action that Nirmal should take against Himaja’s behaviour?"
+        ],
+        "options": [
+          [
+            "Recommend Himaja for a five-day listening-skills workshop."
+          ],
+          [
+            "Caution Himaja that she would lose client-facing roles if she does not appreciate the rationale behind his instructions."
+          ],
+          [
+            "Have a chat with Himaja later in the evening, explain the delicate situation she had put him in during the meetings, and request her not to repeat it."
+          ],
+          [
+            "Ask Himaja's project teammates to have a chat with her on how to behave in client meetings."
+          ],
+          [
+            "Await the half-yearly performance review, due in two months, and submit a strong report against Himaja."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Himaja is a new recruit at a strategy consulting firm. Nirmal is her superior. The firm’s clients are affected by who represents it in meetings.",
+          "EXPLANATION OF PARENT CASELET",
+          "Himaja did well in business school and wants to work directly with clients. Nirmal is known for developing employees and for setting demanding standards.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Nirmal asked Himaja to listen and take notes. She has already spoken against him in one meeting and interrupted a client in another. He needs a response before this happens again.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. A workshop may build listening skills later. It does not immediately explain the instruction or the consequence of ignoring it.",
+          "Option C. A private discussion would help Himaja understand the impact of her behaviour. It leaves the consequence of repeating it less clear.",
+          "Option D. Teammates could offer advice, but Nirmal set the rules for the meetings and witnessed both incidents.",
+          "Option E. Waiting for the review leaves the behaviour unaddressed for another two months.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option B gives Himaja a prompt and proportionate warning. She must understand why the instruction matters and know what will happen if she keeps disregarding it. This gives her a chance to correct the behaviour before she loses future opportunities."
+        ]
+      },
+      {
+        "number": 21,
+        "body": [
+          "Another month passed, and Himaja was working under Shreya in a different team. Shreya was impressed by Himaja’s enthusiasm and sincerity. She asked Himaja to accompany her to a meeting with a new client. During the meeting, Himaja made a statement that offended the client. Shreya tried to diffuse the situation by asking Himaja to apologise. Though Himaja apologised, she defended her statement. This infuriated the client further, who categorically told that the statement of Himaja was against his organisation’s core values. He specifically told Shreya that unless concrete steps were taken against Himaja, he would not get into any business with the firm.",
+          "Which of the following is the MOST appropriate action that Shreya should take in the interest of all parties?"
+        ],
+        "options": [
+          [
+            "Should defend Himaja, knowing fully that most probably Shreya will lose the client."
+          ],
+          [
+            "Should assure the client that Himaja will be transferred, but send Himaja for a two-week vacation to rejuvenate instead."
+          ],
+          [
+            "Should castigate Himaja using strong words in front of the client, and later in the evening, share how much Shreya loved Himaja’s comment."
+          ],
+          [
+            "Should advise Himaja to look for a role outside the consulting industry since her competencies are not appreciated by clients."
+          ],
+          [
+            "Should move Himaja to a non-client facing role in the current project, and explore client facing roles in other projects."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Himaja is a new recruit at a strategy consulting firm. Nirmal is her superior. The firm’s clients are affected by who represents it in meetings.",
+          "EXPLANATION OF PARENT CASELET",
+          "Himaja did well in business school and wants to work directly with clients. Nirmal is known for developing employees and for setting demanding standards.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "A new client says he will withhold business unless Shreya takes concrete action after Himaja’s comment. Shreya needs to respond honestly to the client while considering Himaja’s future with the firm.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Defending Himaja risks losing the client and leaves the working relationship unresolved.",
+          "Option B. Promising a transfer and arranging a vacation instead would mislead the client.",
+          "Option C. Criticising Himaja publicly and praising her later would humiliate her and give her contradictory feedback.",
+          "Option D. Advising her to leave consulting goes further than the incident warrants. There may be roles or clients that suit her better.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option E makes a real change on the current project by moving Himaja away from direct contact with this client. Shreya can still consider whether a client-facing role on another project suits Himaja, allowing the firm to respond to the present conflict without ending her wider prospects."
+        ]
+      }
+    ]
+  }
+]

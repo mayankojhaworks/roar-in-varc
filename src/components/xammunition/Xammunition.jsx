@@ -1,11 +1,14 @@
-import { useEffect, useState } from 'react'
+import { lazy, Suspense, useEffect, useState } from 'react'
 import { useLocalStorage } from '../../hooks/useLocalStorage'
 import crSource from '../../../content/raw/cr.txt?raw'
 import campusPhoto from './xlri-campus.webp'
 import rcPassages from './gmat-rc.json'
 import { dailyQuestions, examCountdown, formatDay, indiaDate, OUTCOMES, parseCrLinks, scoreDay } from './practice'
 import './xammunition.css'
+import './dm-practice.css'
 
+const DmPractice = lazy(() => import('./DmPractice'))
+const DmReview = lazy(() => import('./DmPractice').then((module) => ({ default: module.DmReview })))
 const crPool = parseCrLinks(crSource)
 const RC_PAGE_SIZE = 20
 const tabs = [
@@ -113,16 +116,26 @@ function CrPractice({ day, today, responses, onMark, onToday }) {
   )
 }
 
-function SessionHistory({ records, onSelect }) {
+function SessionHistory({ records, onSelect, exams, onReview }) {
   const days = Object.keys(records).sort().reverse()
   return (
     <section className="xam-panel" aria-labelledby="xam-history-title">
       <div className="xam-heading">
         <div>
           <h2 id="xam-history-title">Session history</h2>
-          <p>Review your daily GMAT Club CR records.</p>
+          <p>Review your XAT Decision Making sessions and daily GMAT Club CR records.</p>
         </div>
       </div>
+      {exams.length > 0 && <ul className="xam-days">
+        {exams.map((session, i) => (
+          <li key={i}>
+            <div><strong>Decision Making · {formatDay(indiaDate(Date.parse(session.completedAt)))}</strong>
+              <p>{session.score} / {session.correct + session.wrong + session.skipped} · {session.correct} correct · {session.wrong} wrong</p>
+            </div>
+            <button type="button" onClick={() => onReview(session)}>Review session</button>
+          </li>
+        ))}
+      </ul>}
       {days.length ? (
         <ul className="xam-days">
           {days.map((day) => {
@@ -135,7 +148,7 @@ function SessionHistory({ records, onSelect }) {
             )
           })}
         </ul>
-      ) : <p className="xam-empty">Mark a CR question to start your session history.</p>}
+      ) : !exams.length && <p className="xam-empty">Complete a Decision Making session or mark a CR question to start your history.</p>}
     </section>
   )
 }
@@ -145,6 +158,8 @@ export default function Xammunition() {
   const [today, setToday] = useState(indiaDate)
   const [selectedDay, setSelectedDay] = useState(null)
   const [records, setRecords] = useLocalStorage('roar-xammunition-gmat-cr-v1', {})
+  const [exams, setExams] = useLocalStorage('roar-xammunition-dm-history-v1', [])
+  const [examReview, setExamReview] = useState(null)
   const day = selectedDay ?? today
 
   useEffect(() => {
@@ -185,13 +200,19 @@ export default function Xammunition() {
         <nav className="xam-nav" aria-label="Xammunition sections">
           {tabs.map(([id, label]) => <button type="button" key={id} aria-pressed={tab === id} onClick={() => {
             setTab(id)
+            setExamReview(null)
             if (id === 'cr') setSelectedDay(null)
           }}>{label}</button>)}
         </nav>
-        {tab === 'xat' && <section className="xam-panel"><h2>XAT practice</h2><p>Past-year questions and solutions will be added here once the files are ready.</p></section>}
+        <Suspense fallback={<p className="xam-panel" role="status">Loading practice…</p>}>
+        {tab === 'xat' && <DmPractice onComplete={(session) => setExams((previous) => [session, ...previous])} />}
         {tab === 'rc' && <RcDirectory />}
         {tab === 'cr' && <CrPractice day={day} today={today} responses={records[day] ?? {}} onMark={mark} onToday={() => setSelectedDay(null)} />}
-        {tab === 'history' && <SessionHistory records={records} onSelect={(date) => { setSelectedDay(date); setTab('cr') }} />}
+        {tab === 'history' && (examReview
+          ? <DmReview session={examReview} onBack={() => setExamReview(null)} />
+          : <SessionHistory records={records} exams={exams} onReview={setExamReview}
+              onSelect={(date) => { setSelectedDay(date); setTab('cr') }} />)}
+        </Suspense>
         <p className="xam-credit">
           <a href="https://commons.wikimedia.org/wiki/File:Xlri_Campus,_Jamshedpur.jpg" target="_blank" rel="noopener noreferrer">XLRI Jamshedpur campus photo by Shahbaz26</a>
           {' · '}<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> · Cropped in display

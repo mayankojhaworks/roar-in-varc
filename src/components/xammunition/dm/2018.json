@@ -1,0 +1,959 @@
+[
+  {
+    "id": "2018-dm-1",
+    "year": 2018,
+    "title": "Caselet 1",
+    "passage": [
+      "Answer questions 27-29 on the basis of information given in the following situation.",
+      "Satyender heads a branch of a Micro-Finance company. The company provides small-size loans catering to rural households. As the head of the branch, he supervises three collection officers - Palani, Sayed, and Godwin. Palani was recently transferred by the company from another branch."
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "body": [
+          "Sayed feared Palani's transfer may pull down the performance of the branch, as he felt Palani was transferred due to his poor performance in the previous branch.",
+          "Which of the following information will most likely assuage Sayed's fear?"
+        ],
+        "options": [
+          [
+            "In the past 12 years as the head of branch, Satyender has exceeded targets every time."
+          ],
+          [
+            "Palani has been a top performer in the organization; his performance has deteriorated only in the last three years."
+          ],
+          [
+            "The branch's performance has been good for the past 10 years; Sayed has joined the organization 3 years back."
+          ],
+          [
+            "When Sayed joined as a fresher in this branch, others in the branch had feared that he might bring down the performance of the branch."
+          ],
+          [
+            "While calculating the branch's performance, the branch head has the choice to exclude new joinee's performance."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Satyender heads the branch. Palani, Sayed and Godwin are its collection officers. The microfinance company lends to rural households.",
+          "EXPLANATION OF PARENT CASELET",
+          "Palani has recently moved from another branch. Satyender supervises all three officers and makes decisions that affect both their work and the branch’s performance.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Sayed suspects that Palani was transferred because he performed poorly. He fears that Palani will bring down the branch’s results. The question asks which fact would most directly ease that fear.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Satyender’s record is reassuring, but it gives no specific protection against a drop in performance after the transfer.",
+          "Option B. Palani’s earlier record shows what he once achieved. His performance has still declined over the last three years.",
+          "Option C. The branch’s past results give a baseline. They cannot show how the transfer will affect future results.",
+          "Option D. The parallel with Sayed’s arrival shows that people can worry about a newcomer. It supplies no evidence about Palani.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option E directly addresses how branch performance is measured. Satyender has the choice to leave Palani’s performance out of the calculation for new joiners. If he uses that choice, Palani’s results will not lower the reported figure. Actual collections could still be affected."
+        ]
+      },
+      {
+        "number": 2,
+        "body": [
+          "Three months later, Palani submitted local travel bills to Satyender for reimbursement. Satyender realized that the bill amount was 30% higher than expected.",
+          "Which of the following options, if true, will enable Satyender take a decision that shall set a precedent, which is least likely to be misused in the future?"
+        ],
+        "options": [
+          [
+            "Palani being new to the area uses autorickshaws which are more expensive than personal motorcycles used by other collection officers."
+          ],
+          [
+            "Unlike his colleagues, Palani's house has very poor public transport connectivity."
+          ],
+          [
+            "Unlike his colleagues, Palani's sales territory has a powerful competitor."
+          ],
+          [
+            "Unlike his colleagues, Palani's customers can meet him only during weekends."
+          ],
+          [
+            "Unlike his colleagues, Palani has to visit customers repeatedly as they require additional persuasion."
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Satyender heads the branch. Palani, Sayed and Godwin are its collection officers. The microfinance company lends to rural households.",
+          "EXPLANATION OF PARENT CASELET",
+          "Palani has recently moved from another branch. Satyender supervises all three officers and makes decisions that affect both their work and the branch’s performance.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Palani’s travel claim is 30% above the amount Satyender expected. Satyender needs a reason for his decision that he can apply to future claims and check consistently.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option B. Poor transport near Palani’s home may make his commute harder. It does not by itself justify higher spending on collection visits.",
+          "Option C. A strong competitor may make collections harder. The option does not explain the higher travel expenses.",
+          "Option D. Weekend availability changes when Palani visits customers. It does not show why those visits cost more.",
+          "Option E. Repeat visits could raise costs. The claim that customers need extra persuasion leaves more room for disagreement over which visits were necessary.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option A links the higher amount to a specific expense. Palani uses autorickshaws, which cost more than the motorcycles his colleagues use. Satyender can check the fares and assess whether the reason linked to Palani’s unfamiliarity with the area still applies. That gives him a clearer basis for future decisions."
+        ]
+      },
+      {
+        "number": 3,
+        "body": [
+          "Satyender is allocating territories to his subordinates for the coming financial year. So far, Palani's performance has been poor and this allocation will decide his future in the organization.",
+          "Which of the following information will be the least useful to Satyender in taking a fair allocation decision?"
+        ],
+        "options": [
+          [
+            "Sayed's territory has shown consistently good performance in the past three years."
+          ],
+          [
+            "Sayed's territory faces stiff competition from a well-known brand."
+          ],
+          [
+            "A new territory that faces competition from two relatively unknown brands."
+          ],
+          [
+            "Godwin's territory has shown consistent results in the past three years."
+          ],
+          [
+            "Godwin's territory performance has been flat for the past two years."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Satyender heads the branch. Palani, Sayed and Godwin are its collection officers. The microfinance company lends to rural households.",
+          "EXPLANATION OF PARENT CASELET",
+          "Palani has recently moved from another branch. Satyender supervises all three officers and makes decisions that affect both their work and the branch’s performance.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Satyender is assigning territories for the coming year after Palani’s poor performance. He needs information that helps him compare the assignments fairly. The question asks for the least useful fact.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Sayed’s territory has a record of strong results. This provides a benchmark for assessing the assignment.",
+          "Option B. Strong competition in Sayed’s territory helps Satyender judge how demanding that assignment is.",
+          "Option D. Godwin’s consistent results provide a baseline for the territory he currently handles.",
+          "Option E. Flat results show a lack of growth in Godwin’s territory. This gives Satyender another point of comparison.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option C says only that two relatively unknown brands compete in a new territory. Their number and familiarity give little indication of how difficult the territory would be to manage. The other facts describe observed results or the strength of competition in existing assignments."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2018-dm-2",
+    "year": 2018,
+    "title": "Caselet 2",
+    "passage": [
+      "Answer questions 30-32 on the basis of information given in the following situation.",
+      "Lal & Sons, a family business, comprises three different companies in three different industries. Sudarshan Lal was heading this entire business from the inception. Two years ago, he hired three managers, one for each company and Chhaganlal Jha as Chief Executive Officer (CEO) to look after the entire business. These three managers are reporting to the CEO. However, Sudarshan Lal and his family still own the entire business, though they are not involved in day to day operations."
+    ],
+    "questions": [
+      {
+        "number": 4,
+        "body": [
+          "Two years after the handing over, Sudarshan was concerned that none of the companies, except one, is profitable.",
+          "Which of the following information, if true, will most likely reduce Sudarshan's concerns?"
+        ],
+        "options": [
+          [
+            "A leading financial institution recently advised its investors to purchase the shares of the two loss making companies with a long term outlook."
+          ],
+          [
+            "The Corporation's performance was stagnant for three years, before Sudarshan handed it over to professionals."
+          ],
+          [
+            "The best performing division belongs to an industry, which is growing in double digits."
+          ],
+          [
+            "People holding senior positions have been replaced two years ago by fresh and young talent."
+          ],
+          [
+            "The rate at which employees are leaving the best performing division is higher than the industry average."
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Sudarshan Lal and his family own Lal & Sons. Chhaganlal Jha is the CEO. The three company managers report to him, and the employees work under the new management.",
+          "EXPLANATION OF PARENT CASELET",
+          "Lal & Sons operates three companies in different industries. Sudarshan handed over daily management to professionals two years ago, while his family retained ownership.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Two of the three companies are making losses. Sudarshan wants information that would make him less concerned about those two businesses after the change in management.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option B. The group’s earlier stagnation gives context for the handover. It offers no sign that the two companies will recover.",
+          "Option C. Growth in the profitable division’s industry may explain why that division is doing well. It tells Sudarshan little about the two loss-making companies.",
+          "Option D. The hires show a change in staffing. The option gives no evidence about what the new employees have achieved.",
+          "Option E. Higher staff turnover in the best-performing division adds a concern about that division.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option A is the only option that gives a favourable assessment of both loss-making companies. A financial institution has recommended their shares to long-term investors despite the current losses. Its recommendation gives Sudarshan a reason to consider the companies’ longer-term prospects."
+        ]
+      },
+      {
+        "number": 5,
+        "body": [
+          "Some of the senior employees who left Lal & Sons in recent past have complained to Sudarshan that the long cherished values of the organization such as respect for elders, job security etc. are being compromised.",
+          "Which of the following options, if true, will indicate to Sudarshan that the employees are misleading him?"
+        ],
+        "options": [
+          [
+            "The replaced employees have been average performers for many years."
+          ],
+          [
+            "When senior employees were assigned to lead challenging but critical positions in the organization, they resigned."
+          ],
+          [
+            "The senior employees were replaced by people below them and not from outside the organization."
+          ],
+          [
+            "The replaced senior employees had only 4 more years of service and were not compensated for the pre-mature termination."
+          ],
+          [
+            "The number of senior employees voluntarily leaving this organization is lower than the industry average."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Sudarshan Lal and his family own Lal & Sons. Chhaganlal Jha is the CEO. The three company managers report to him, and the employees work under the new management.",
+          "EXPLANATION OF PARENT CASELET",
+          "Lal & Sons operates three companies in different industries. Sudarshan handed over daily management to professionals two years ago, while his family retained ownership.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Some senior employees who left say that the organisation no longer gives people like them the respect and job security they once had. Sudarshan needs evidence that calls their account of the departures into question.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Average performance could explain dissatisfaction with the employees’ work. It says little about the respect or security they received.",
+          "Option C. Internal replacements show that the firm promoted its own people. That does not explain how the employees who left were treated.",
+          "Option D. Ending employment early without compensation supports the complaint about job security.",
+          "Option E. A lower rate of voluntary departures provides useful context. It does not explain why these particular employees left.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option B shows that the firm trusted the senior employees with important positions and that they chose to resign after receiving those assignments. This gives Sudarshan a more direct explanation for their departures and weakens the claim that the organisation had stopped valuing them."
+        ]
+      },
+      {
+        "number": 6,
+        "body": [
+          "Chhaganlal Jha, the CEO, was certain that someone in his leadership team was leaking information to Sudarshan Lal, well before Chhaganlal communicated.",
+          "Given the following options, how best should Chagganlal Jha respond to this situation?"
+        ],
+        "options": [
+          [
+            "Chhaganlal should request Sudarshan to kindly wait for him to communicate as informal sources may lead to misinformation."
+          ],
+          [
+            "Chhaganlal should complain about this to Sudarshan and threaten to resign."
+          ],
+          [
+            "Chhaganlal should request his team to continue passing information, since it brings down the communication barrier."
+          ],
+          [
+            "Chhaganlal should understand that this is bound to happen and should not bother."
+          ],
+          [
+            "Chhaganlal should threaten his team that one of them will be fired by the weekend if this practice of passing information doesn't stop immediately."
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Sudarshan Lal and his family own Lal & Sons. Chhaganlal Jha is the CEO. The three company managers report to him, and the employees work under the new management.",
+          "EXPLANATION OF PARENT CASELET",
+          "Lal & Sons operates three companies in different industries. Sudarshan handed over daily management to professionals two years ago, while his family retained ownership.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Chhaganlal believes someone on his team is giving Sudarshan information before his own updates reach him. He needs a way to keep the owner informed through a reliable channel.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option B. Threatening to resign puts pressure on Sudarshan without correcting the way he receives information.",
+          "Option C. Encouraging the team to keep passing information leaves Sudarshan receiving reports outside the CEO’s briefings.",
+          "Option D. Ignoring the situation leaves the risk of incomplete or inaccurate information in place.",
+          "Option E. Threatening to fire a member of the team could punish someone whose involvement has not been established.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option A asks Sudarshan to wait for Chhaganlal’s briefing. Sudarshan still receives the information he needs, and Chhaganlal can make sure the report has context. The CEO can address the problem without having to identify or accuse the person who passed on the information."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2018-dm-3",
+    "year": 2018,
+    "title": "Caselet 3",
+    "passage": [
+      "Answer questions 33-35 on the basis of information given in the following situation.",
+      "Rose is the Queen of Kingdom A and Emily is the Queen of Kingdom B; both share a common border. They also share a border with Kingdom C, a much larger kingdom, ruled by King Jonathan who has expansive ambitions. Though individually their armies were no match to his might, together their armies were more powerful than King Jonathan’s army.",
+      "Jonathan’s kingdom also bordered Kingdom K on the opposite side, making Kingdom C a buffer state between Kingdoms A, B and K. Kingdom K is ruled by King Summer Sault, who united a group of warring and belligerent tribes under his aegis. Kingdom K and Kingdom C had continuous skirmishes with each other.",
+      "Jonathan realized that he has limited arms and ammunition to fight on all the three fronts simultaneously. Therefore, he planned to double the arms and ammunition which will take a few years. When this news reached Emily and Rose they held a secret meeting to discuss the situation."
+    ],
+    "questions": [
+      {
+        "number": 7,
+        "body": [
+          "Which of the following actions, by Emily and Rose, will be the best suited to delay Jonathan's plan?"
+        ],
+        "options": [
+          [
+            "Emily and Rose should send arms and ammunition to Summer Sault for the next few years."
+          ],
+          [
+            "The two queens should meet Jonathan and attempt to sign a peace pact."
+          ],
+          [
+            "Emily and Rose should also double their armies."
+          ],
+          [
+            "Emily and Rose should attack Jonathan immediately."
+          ],
+          [
+            "The two queens should ignore the news."
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Rose and Emily rule Kingdoms A and B. Jonathan rules Kingdom C. Summer Sault rules Kingdom K and has brought its formerly warring tribes together.",
+          "EXPLANATION OF PARENT CASELET",
+          "Kingdoms A and B border each other and Kingdom C. Jonathan’s army is stronger than either queen’s army alone, but weaker than their armies combined. Kingdom C also borders Kingdom K, and the two kingdoms often clash.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Jonathan expects his preparations to take a few years. Rose and Emily must choose the option that would interrupt his plan most directly under the conditions given in the case.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Supporting Summer Sault may increase pressure on Jonathan. Its effect depends on what Summer Sault does with that support.",
+          "Option B. A peace pact may reduce tensions. The proposed pact contains no stated condition that would delay Jonathan’s preparations.",
+          "Option C. Expanding their armies would strengthen the queens later. Jonathan could continue preparing in the meantime.",
+          "Option E. Ignoring the news allows Jonathan’s schedule to proceed without a response from the queens.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option D is the keyed choice in the fictional scenario. The case gives the queens a combined advantage at present and says Jonathan needs years to complete his preparations. The option would interrupt that timetable directly. The other choices either have an indirect effect or leave him time to continue."
+        ]
+      },
+      {
+        "number": 8,
+        "body": [
+          "Jonathan aims to invade and annex Kingdom K once and for all.",
+          "Which of the following options will best enable him to accomplish the ambition?"
+        ],
+        "options": [
+          [
+            "He should request the cooperation of Queen Rose and Queen Emily."
+          ],
+          [
+            "He should sign a peace pact with Queen Rose and Queen Emily."
+          ],
+          [
+            "He should try and create a rift between the two Queens."
+          ],
+          [
+            "He should secretly invest in doubling his army, by reducing all other expenditure."
+          ],
+          [
+            "He should attack all three kingdoms simultaneously, giving them no time to cooperate."
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Rose and Emily rule Kingdoms A and B. Jonathan rules Kingdom C. Summer Sault rules Kingdom K and has brought its formerly warring tribes together.",
+          "EXPLANATION OF PARENT CASELET",
+          "Kingdoms A and B border each other and Kingdom C. Jonathan’s army is stronger than either queen’s army alone, but weaker than their armies combined. Kingdom C also borders Kingdom K, and the two kingdoms often clash.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Jonathan wants to annex Kingdom K. The question asks which option best addresses the limited capacity identified in the case.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Asking the queens for cooperation depends on their consent, which the case does not establish.",
+          "Option B. A peace pact might ease tension on their borders, but it depends on an agreement and leaves his stated shortage in place.",
+          "Option C. Creating a rift depends on changing the queens’ relationship and gives no assurance that either will stay out of the dispute.",
+          "Option E. Taking on all three kingdoms at once brings back the exact constraint described in the case.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option D is the keyed choice because it directly increases the resources Jonathan says he lacks. The other options rely on how the queens respond or assume he can act despite his current limits."
+        ]
+      },
+      {
+        "number": 9,
+        "body": [
+          "King Summer Sault was growing tired of the warring tribes, who slowed down the overall economic development of Kingdom K.",
+          "Which of the following is the best option for King Summer Sault to focus on economic development?"
+        ],
+        "options": [
+          [
+            "Align with Jonathan to eliminate one or two of the tribes and instil fear in others."
+          ],
+          [
+            "Align with the two Queens to eliminate a few tribes and unify the rest."
+          ],
+          [
+            "Design annual economic plans, with each plan named after a different tribe."
+          ],
+          [
+            "Create a rift among the tribes and instigate a civil war."
+          ],
+          [
+            "Request Jonathan to send teachers, doctors and artists to improve economic development of Kingdom K."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Rose and Emily rule Kingdoms A and B. Jonathan rules Kingdom C. Summer Sault rules Kingdom K and has brought its formerly warring tribes together.",
+          "EXPLANATION OF PARENT CASELET",
+          "Kingdoms A and B border each other and Kingdom C. Jonathan’s army is stronger than either queen’s army alone, but weaker than their armies combined. Kingdom C also borders Kingdom K, and the two kingdoms often clash.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Summer Sault wants to concentrate on economic development. Rivalry among the tribes has slowed progress, so his choice must also help preserve the unity he has achieved.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Eliminating tribes with Jonathan’s help may spread fear and weaken the unity of the kingdom.",
+          "Option B. Getting the queens to help eliminate tribes also risks deepening hostility among the survivors.",
+          "Option D. Starting a civil war would make it harder for the kingdom to devote attention and resources to development.",
+          "Option E. Teachers, doctors and artists could contribute. Relying on Jonathan would leave Summer Sault with less control and would do little about rivalry among the tribes.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option C gives Summer Sault a direct way to focus on development. The annual plans set an economic agenda, and naming successive plans after different tribes gives the groups visible recognition. This supports development while keeping the tribes involved."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2018-dm-4",
+    "year": 2018,
+    "title": "Caselet 4",
+    "passage": [
+      "Answer questions 36-38 on the basis of information given in the following situation.",
+      "Ava is the CEO of Ratan Brothers, a bicycle manufacturing company. The organization is doing well financially, with a steadily increasing share price. Recently, Ava promoted Bhushan, her nephew, to the position of head of procurement after he completed five years in the organization. After the promotion, he was automatically inducted into the quality council headed by Ava.",
+      "Dev and Sons is a supplier to Ratan Brothers. It supplies “ball bearings”, an important part of any bicycle. After Bhushan took over, he switched to a new supplier citing quality deficiencies in Dev and Sons’ product. Dev and Sons responded by publicly declaring that quality was not compromised. Further, it alleged that its competitor bribed Bhushan to get the contract.",
+      "Post this public allegation, the share price of Ratan Brothers started falling."
+    ],
+    "questions": [
+      {
+        "number": 10,
+        "body": [
+          "Which of the following is the best option for Ava to immediately stem the falling stock prices?"
+        ],
+        "options": [
+          [
+            "Fire Bhushan, blacklist Dev and Sons and inform the press."
+          ],
+          [
+            "Issue a press statement that a committee has been formed to look into the matter."
+          ],
+          [
+            "Issue a press statement that the company's quality standards have increased and that anyone is welcome to scrutinize the relevant documents."
+          ],
+          [
+            "Cancel the remaining order and call for a fresh tender."
+          ],
+          [
+            "Do nothing, as Bhushan, as the head of procurement, has the right to decide on the supplier."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Ava is the CEO of Ratan Brothers. Bhushan, her nephew, heads procurement and sits on the quality council. Dev and Sons is the former ball-bearing supplier. The new supplier, employees, investors and directors also have a stake in how the company handles the dispute.",
+          "EXPLANATION OF PARENT CASELET",
+          "Bhushan switched suppliers, citing quality problems. Dev and Sons challenged that claim publicly and accused its competitor of bribing him. The allegation brings the supplier decision and the company’s oversight under scrutiny.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The allegations have already caused the share price to fall. Ava needs an immediate response that gives investors a credible basis for judging the supplier decision.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Firing Bhushan and blacklisting Dev and Sons would impose penalties before the facts have been established.",
+          "Option B. Announcing a committee shows that the company is taking the allegations seriously. Investors would still have to wait for evidence about the supplier decision.",
+          "Option D. Calling for new bids changes the procurement process. It leaves the reasons for the original switch unexplained.",
+          "Option E. Bhushan’s authority to choose a supplier does not answer the allegation that the choice was improper.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option C puts the company’s stated quality standards and relevant records open to scrutiny. Investors can examine the basis for the decision instead of relying on competing claims. This gives them something concrete to assess immediately."
+        ]
+      },
+      {
+        "number": 11,
+        "body": [
+          "Under pressure from media and suppliers, Ava constituted a cross-functional committee of senior",
+          "executives to investigate Dev and Sons' allegation against Bhushan. The committee exonerated Bhushan. However, rumors within the organization began to spread that the decision was influenced by nepotism.",
+          "Which of the following should be the best response from Ava?"
+        ],
+        "options": [
+          [
+            "Do nothing, as the committee has exonerated Bhushan."
+          ],
+          [
+            "Force Bhushan to resign temporarily. Make an independent enquiry, if found innocent, reinstate Bhushan."
+          ],
+          [
+            "Communicate to all shareholders that these kinds of practices are very common in organizations."
+          ],
+          [
+            "Sack all those employees who questioned the authority of Ava."
+          ],
+          [
+            "Explain in a town hall meeting, open to all the employees, how the decision to exonerate Bhushan was taken."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Ava is the CEO of Ratan Brothers. Bhushan, her nephew, heads procurement and sits on the quality council. Dev and Sons is the former ball-bearing supplier. The new supplier, employees, investors and directors also have a stake in how the company handles the dispute.",
+          "EXPLANATION OF PARENT CASELET",
+          "Bhushan switched suppliers, citing quality problems. Dev and Sons challenged that claim publicly and accused its competitor of bribing him. The allegation brings the supplier decision and the company’s oversight under scrutiny.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The committee cleared Bhushan. Employees now suspect that his family relationship with Ava influenced the result. The question asks how Ava should address distrust of the inquiry itself.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Doing nothing leaves employees with the conclusion but no explanation of how the committee reached it.",
+          "Option B. A separate inquiry might help if new evidence emerged. Forcing Bhushan to resign at this stage goes beyond what the rumours alone justify.",
+          "Option C. Telling shareholders that such practices are common gives no account of the inquiry and could make the rumours appear more credible.",
+          "Option D. Firing employees who question Ava would discourage scrutiny and give them even less reason to trust the process.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option E gives employees a chance to hear how the committee arrived at its decision. Ava can explain the process and the evidence in a meeting open to everyone. That directly addresses the concern that the outcome was influenced by the family relationship."
+        ]
+      },
+      {
+        "number": 12,
+        "body": [
+          "A few months after the issue of Dev and Sons, a vigilance committee discovered some financial irregularities attributable to Bhushan in his earlier stint as a senior manager in marketing. The board of directors was concerned about this and demanded a response from the CEO.",
+          "Ava contemplated following responses:",
+          "1. Offer to resign from the post of CEO, since as the CEO she is ultimately responsible for everything in the organization.",
+          "2. Sack Bhushan immediately and make the reason public.",
+          "3. Have a town hall meeting with all the employees and deny any financial irregularities in the organization.",
+          "4. Communicate to the board that as the CEO, the organization's financial health is her top priority, on which she has delivered stellar performance in the last five years.",
+          "5. Inform the board that Bhushan was promoted because his initiatives helped the company immensely.",
+          "Which of the following sequence of actions is the most appropriate for Ava?"
+        ],
+        "options": [
+          [
+            "5,2,1"
+          ],
+          [
+            "5,4,3"
+          ],
+          [
+            "1,2,3"
+          ],
+          [
+            "2,1,4"
+          ],
+          [
+            "3,4,1"
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Ava is the CEO of Ratan Brothers. Bhushan, her nephew, heads procurement and sits on the quality council. Dev and Sons is the former ball-bearing supplier. The new supplier, employees, investors and directors also have a stake in how the company handles the dispute.",
+          "EXPLANATION OF PARENT CASELET",
+          "Bhushan switched suppliers, citing quality problems. Dev and Sons challenged that claim publicly and accused its competitor of bribing him. The allegation brings the supplier decision and the company’s oversight under scrutiny.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The vigilance committee found financial irregularities from Bhushan’s earlier role in marketing. This is a separate issue from the supplier allegation. The board wants Ava to account for his promotion and respond to the new finding.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option B. It begins by explaining the promotion. It then shifts to Ava’s performance and ends by denying irregularities the vigilance committee has already found.",
+          "Option C. It includes personal accountability and action against Bhushan. It ends by denying the finding, which undermines both steps.",
+          "Option D. It includes disciplinary action and Ava’s offer to resign. It ends with unrelated financial performance and leaves the basis for Bhushan’s promotion unexplained.",
+          "Option E. It includes an offer to resign. Opening with denial and moving to Ava’s record avoids dealing directly with Bhushan’s conduct.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option A gives the sequence 5,2,1. Ava first tells the board why she originally promoted Bhushan. She then addresses the misconduct the committee found. Finally, her offer to resign lets the board decide what responsibility she should bear as CEO."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2018-dm-5",
+    "year": 2018,
+    "title": "Caselet 5",
+    "passage": [
+      "Answer questions 39-41 on the basis of information given in the following situation.",
+      "A courier service has offices at three locations: Jamshedpur, Kharagpur and Howrah. Its employees travel by trains from one location to another for pick-up and delivery. It takes 40 minutes for an employee to travel from any railway station to the nearest office (and another 40 minutes for coming back); the paperwork to deliver the parcel at the respective office takes an additional 10 minutes. Assume employees do not waste any time.",
+      "Employees have the option to choose from any of the trains, whose timetable is given in the table below. Assume all trains travel on time and there is no time gap between arrival and departure of a train. Further, assume that the employee boards the train as soon as it arrives at the station.",
+      "Train Numbers → | T101 | T102 | T103 | T104 | T105",
+      "Jamshedpur Station | 06:00 | 07:30 | 10:15 | 15:00 | 17:00",
+      "Kharagpur Station | 07:30 | 09:05 | 12:05 | 16:50 | 18:25",
+      "Howrah Station | 09:05 | 11:10 | 14:30 | 19:00 | 20:30",
+      "Train Numbers → | T201 | T202 | T203 | T204 | T205",
+      "Howrah Station | 06:30 | 08:30 | 10:30 | 14:30 | 16:00",
+      "Kharagpur Station | 08:15 | 10:40 | 12:15 | 16:15 | 17:55",
+      "Jamshedpur Station | 10:20 | 12:35 | 14:00 | 17:45 | 20:00"
+    ],
+    "questions": [
+      {
+        "number": 13,
+        "body": [
+          "What will be the minimum time required to deliver a parcel at Kharagpur office from Jamshedpur station and come back to Jamshedpur station?"
+        ],
+        "options": [
+          [
+            "4 hours 25 minutes"
+          ],
+          [
+            "5 hours 5 minutes"
+          ],
+          [
+            "6 hours 35 minutes"
+          ],
+          [
+            "7 hours 30 minutes"
+          ],
+          [
+            "None of the above"
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The courier service operates offices in Jamshedpur, Kharagpur and Howrah. Its employees travel by train and deliver parcels to those offices.",
+          "EXPLANATION OF PARENT CASELET",
+          "A single delivery takes 50 minutes from station arrival to completed paperwork. Returning to the station adds another 40 minutes. An intermediate delivery therefore needs 90 minutes before the next train. The timetable assumes trains run on time and can be boarded on arrival.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The employee starts and ends at Jamshedpur station. The clock keeps running during the delivery and the wait for the return train. The 90-minute office visit determines which train the employee can catch back.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. The 4 hours 25 minutes leaves too little time for a return connection after the delivery. No round trip in the timetable takes that little time.",
+          "Option C. The 6 hours 35 minutes applies to T101. It leaves at 06:00, and the first feasible return train reaches Jamshedpur at 12:35.",
+          "Option D. The 7 hours 30 minutes applies to T103. It leaves at 10:15, and the first feasible return reaches Jamshedpur at 17:45.",
+          "Option E. The listed choices include the minimum. T104 and T105 get the employee to Kharagpur too late to complete delivery and catch the last train back.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option B gives 5 hours 5 minutes. T102 leaves Jamshedpur at 07:30 and reaches Kharagpur at 09:05. After the 90-minute office visit, the employee is back at the station at 10:35. T202 leaves at 10:40 and reaches Jamshedpur at 12:35."
+        ]
+      },
+      {
+        "number": 14,
+        "body": [
+          "An employee, starting from Howrah station, has to deliver one parcel at Kharagpur office and another parcel at Jamshedpur office. His task starts the moment he boards the train at Howrah station, and gets completed immediately after delivering the second parcel.",
+          "Which of the following trains should he board at Howrah station to minimize the time required to complete his task?"
+        ],
+        "options": [
+          [
+            "T201"
+          ],
+          [
+            "T202"
+          ],
+          [
+            "T204"
+          ],
+          [
+            "Both Option A and Option B"
+          ],
+          [
+            "Both Option B and Option C"
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The courier service operates offices in Jamshedpur, Kharagpur and Howrah. Its employees travel by train and deliver parcels to those offices.",
+          "EXPLANATION OF PARENT CASELET",
+          "A single delivery takes 50 minutes from station arrival to completed paperwork. Returning to the station adds another 40 minutes. An intermediate delivery therefore needs 90 minutes before the next train. The timetable assumes trains run on time and can be boarded on arrival.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The trip starts on boarding at Howrah and ends when the second parcel has been delivered. Allow 90 minutes at the first delivery stop and 50 minutes after reaching the final station.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. T201 starts at 06:30. After the Kharagpur delivery the employee takes T202, reaching Jamshedpur at 12:35 and finishing at 13:25. The elapsed time is 6 hours 55 minutes.",
+          "Option B. T202 gives a minimum of 6 hours 20 minutes, but this option leaves out T204, which takes the same time.",
+          "Option C. T204 also gives 6 hours 20 minutes, but this option leaves out T202.",
+          "Option D. T202 belongs in the answer. T201 takes 35 minutes longer.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option E includes both trains that give the minimum time. With T202, the employee starts at 08:30 and returns from the Kharagpur office at 12:10. T203 at 12:15 reaches Jamshedpur at 14:00, giving a finish at 14:50. With T204, the employee starts at 14:30 and returns from the Kharagpur office at 17:45. T205 at 17:55 reaches Jamshedpur at 20:00, giving a finish at 20:50. Both routes take 6 hours 20 minutes."
+        ]
+      },
+      {
+        "number": 15,
+        "body": [
+          "An employee, starting from Kharagpur station, has to deliver one parcel at Howrah office and another parcel at Jamshedpur office. His task starts the moment he boards the train at Kharagpur station, and gets completed immediately after delivering the second parcel.",
+          "Which of the following trains should he board at Kharagpur station to minimize the time required to complete the task?"
+        ],
+        "options": [
+          [
+            "T102"
+          ],
+          [
+            "T103"
+          ],
+          [
+            "T202"
+          ],
+          [
+            "T203"
+          ],
+          [
+            "Both Option B and Option D"
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The courier service operates offices in Jamshedpur, Kharagpur and Howrah. Its employees travel by train and deliver parcels to those offices.",
+          "EXPLANATION OF PARENT CASELET",
+          "A single delivery takes 50 minutes from station arrival to completed paperwork. Returning to the station adds another 40 minutes. An intermediate delivery therefore needs 90 minutes before the next train. The timetable assumes trains run on time and can be boarded on arrival.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The employee starts at Kharagpur and must deliver at Howrah and Jamshedpur. The first stop requires 90 minutes to deliver the parcel and get back to the station. The task ends 50 minutes after arrival at the second stop.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. T102 leaves Kharagpur at 09:05 and reaches Howrah at 11:10. The next feasible train after delivery is T204. The employee finishes at 18:35, after 9 hours 30 minutes.",
+          "Option C. T202 leaves at 10:40 for Jamshedpur. The employee can then take T104 to Howrah and finish at 19:50, after 9 hours 10 minutes.",
+          "Option D. T203 leaves at 12:15 for Jamshedpur. T105 takes the employee onward to Howrah after the first delivery. The employee finishes at 21:20, after 9 hours 5 minutes.",
+          "Option E. This includes T103, but T203 takes 20 minutes longer.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option B gives 8 hours 45 minutes. T103 leaves at 12:05 and reaches Howrah at 14:30. The employee returns to the station at 16:00 and can board T205 at that time. It reaches Jamshedpur at 20:00, and the final delivery ends at 20:50."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2018-dm-6",
+    "year": 2018,
+    "title": "Caselet 6",
+    "passage": [
+      "Answer questions 42-43 on the basis of information given in the following situation.",
+      "Three persons, A, B and C, lived on an island hill. A lived on the top of the island hill, B occupied the middle portion of the hill and C occupied the bottom of the hill. The top of the hill received good rainfall, the main source of water in the hill, though this portion of the hill had few trees. The middle of the hill however was lush with trees offering timber. The bottom of the hill had a good amount of stones and sand. A, B and C assessed their wealth in terms of ownership of timber, water, stones and sand available in the island hill only. During heavy rains, stones and sand from the top and middle portion of the hill rolled over to the bottom. When the rains stopped, both A and B claimed that some stones rolled down from their lands to the land occupied by C. They wanted the stones back. But C argued that rolling down of stones is a natural process.",
+      "All three approached a wise man for the settlement of the ownership dispute."
+    ],
+    "questions": [
+      {
+        "number": 16,
+        "body": [
+          "Which of the following is the best option available for the wise man?"
+        ],
+        "options": [
+          [
+            "Award ownership of stones to A."
+          ],
+          [
+            "Permit A to build a dam so that B and C are deprived of water."
+          ],
+          [
+            "Award ownership of stones to C, as stones rolled down naturally."
+          ],
+          [
+            "Award equal rights to all three over all the resources."
+          ],
+          [
+            "Award A, ownership of water and C, ownership of stones."
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "A, B and C occupy the top, middle and bottom of the island hill respectively. The wise man advises them on their dispute.",
+          "EXPLANATION OF PARENT CASELET",
+          "The upper land receives most of the rainfall, the middle has timber and the bottom has stones and sand. Heavy rain carries stones downhill. A and B claim that some of the stones now on C’s land came from their plots. C says their movement was natural.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The wise man must settle the dispute over stones that moved between plots. He has no reliable evidence showing which stones came from which plot.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Giving the stones to A assumes they all came from the top, even though B claims that some came from the middle.",
+          "Option B. Letting A deprive the others of water does nothing to settle ownership of the stones and creates a new dispute.",
+          "Option C. The stones are now on C’s land. Their movement downhill alone does not establish that C should have exclusive rights over them.",
+          "Option E. Giving A the water and C the stones leaves B’s claim unresolved and limits access to a resource all three need.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option D gives all three equal rights to the island’s resources. Each can use the resources that are concentrated elsewhere, without requiring the wise man to decide a claim he cannot verify about individual stones."
+        ]
+      },
+      {
+        "number": 17,
+        "body": [
+          "Six months later, the three realized that the solution offered by the wise man in the previous question wasn't working to the satisfaction of all, because it did not help them find the appropriate value of resources. Therefore, they reverted to status quo ante. After one year, all three of them wanted to construct a house each, on their respective property. Three types of resources-1.Timber, 2.water and 3.stone & sand- were required to build a house. While each had one resource in abundance none of them had all the three in sufficient quantity. They still could not come to an agreement on how to fairly value and use each other's resources to construct the house. They again approached the wise man for advice.",
+          "The wise man studied the situation carefully and proposed the following actions:",
+          "1. The governing body of the United Federation of Islands, of which the island hill is a part, should take ownership of all the three properties and construct houses for the three.",
+          "2. Each person should own one third of each of the resources.",
+          "3. The three persons should arrive at the value of resources by trading the resources among them.",
+          "Which of the following is the most appropriate in the best interests of A, B and C?"
+        ],
+        "options": [
+          [
+            "1 only"
+          ],
+          [
+            "2 only"
+          ],
+          [
+            "3 only"
+          ],
+          [
+            "1 and 2 only"
+          ],
+          [
+            "All of 1, 2 and 3"
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "A, B and C occupy the top, middle and bottom of the island hill respectively. The wise man advises them on their dispute.",
+          "EXPLANATION OF PARENT CASELET",
+          "The upper land receives most of the rainfall, the middle has timber and the bottom has stones and sand. Heavy rain carries stones downhill. A and B claim that some of the stones now on C’s land came from their plots. C says their movement was natural.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The equal-rights arrangement did not help the three people value their resources. They have gone back to the previous arrangement and now need timber, water, and stone and sand to build houses. Each has a surplus of one resource and needs supplies from the others.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. The governing body could build the houses, but taking over all the land would bypass the question of how the three should value what they exchange.",
+          "Option B. Equal shares would redistribute the resources. They would still need a way to work out their relative value.",
+          "Option D. Both measures change who owns the resources. Neither supplies a basis for setting exchange terms.",
+          "Option E. This includes trading, which addresses valuation. It also includes two changes in ownership that the owners do not need in order to trade.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option C selects statement 3 alone. Each person can offer something they have in abundance in exchange for something they need. The terms they agree to show how they value the resources and let them obtain what is missing."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2018-dm-7",
+    "year": 2018,
+    "title": "Caselet 7",
+    "passage": [
+      "Answer questions 44-45 on the basis of information given in the following situation.",
+      "Ramesh, the owner of an auto-component manufacturing company in Sanand, had just returned after attending the funeral of his employee, Pankaj Kumar, who had died of cancer at the age of 35. Pankaj was a hardworking and sincere employee with impeccable performance record. Pankaj was the sole bread earner for his family with negligible savings and was survived by his wife and two school going children. His wife will get around 8 lakh rupees accrued to Pankaj as social security benefit.",
+      "A large number of employees wanted the organization to employ Pankaj’s wife on compassionate grounds so that she could support her family. Though Ramesh was sympathetic to the demand, he realized that this could set a precedence, where the organization will have to provide jobs for everyone with similar conditions in the future. In fact, only recently, Ramesh had refused a request for a job to the daughter of an employee, who had died a few months before he was to retire."
+    ],
+    "questions": [
+      {
+        "number": 18,
+        "body": [
+          "Ramesh formed a committee to look into this matter and the committee came up with the following suggestions:",
+          "1. Create a fund to take care of immediate family expenses.",
+          "2. Finance the school and college education of his children.",
+          "3. Sponsor the vocational education of his wife and subsequently help her find a job.",
+          "4. Purchase insurance for all the family members.",
+          "5. Request all employees of the organization to contribute towards the welfare of the family.",
+          "Which of the following options, from the above suggestions, will be the most sustainable for Pankaj's family?"
+        ],
+        "options": [
+          [
+            "1 and 2"
+          ],
+          [
+            "2 and 3"
+          ],
+          [
+            "3 and 4"
+          ],
+          [
+            "4 and 5"
+          ],
+          [
+            "3 and 5"
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Ramesh owns the company. Pankaj Kumar’s wife and children are the family affected by his death. Employees have asked Ramesh to offer his wife a job, and other employees’ families could be affected by any policy he adopts.",
+          "EXPLANATION OF PARENT CASELET",
+          "Pankaj was his family’s sole earner. His wife will receive about eight lakh rupees in social security. Ramesh wants to help, but he recently turned down a similar request and is concerned about the precedent an automatic job offer could set.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Ramesh’s committee has proposed five ways to help Pankaj’s family. The question asks which pair will support the family most sustainably over time.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. An emergency fund and education support deal with expenses, but the pair gives Pankaj’s wife no help in developing a source of income.",
+          "Option C. Vocational training helps her prepare for work. Insurance protects the family against certain future costs, but this pair leaves the children’s education expenses unaddressed.",
+          "Option D. Insurance and staff donations provide a measure of protection. They give the family little help with an ongoing livelihood.",
+          "Option E. Vocational training can improve her job prospects. Staff contributions are less dependable over time than direct help with the children’s education.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option B combines suggestions 2 and 3. Paying for the children’s education supports them through school and college. Vocational training and job assistance help their mother build her own earning capacity. The two measures address continuing expenses and future income together."
+        ]
+      },
+      {
+        "number": 19,
+        "body": [
+          "Ramesh, along with senior managers, was in the process of designing a policy to deal with such issues in the future.",
+          "Which of the following policy statements will be the least amenable to misuse in the future?"
+        ],
+        "options": [
+          [
+            "The firm should provide one job to any of direct dependents of the deceased employee."
+          ],
+          [
+            "The firm should provide one job to any dependent, if employee dies during the service."
+          ],
+          [
+            "The firm should provide one job to any dependent, if the family does not have any other support and employee dies during service."
+          ],
+          [
+            "The firm should provide help to the dependent family members in pursuing good education and employment."
+          ],
+          [
+            "The firm shall constitute a committee, with fair representation from all stakeholders, to decide on the course of action based on specifics of the case."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Ramesh owns the company. Pankaj Kumar’s wife and children are the family affected by his death. Employees have asked Ramesh to offer his wife a job, and other employees’ families could be affected by any policy he adopts.",
+          "EXPLANATION OF PARENT CASELET",
+          "Pankaj was his family’s sole earner. His wife will receive about eight lakh rupees in social security. Ramesh wants to help, but he recently turned down a similar request and is concerned about the precedent an automatic job offer could set.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Ramesh and his managers want a policy for future cases. The question asks which policy gives the firm the strongest safeguards against misuse when deciding how to help a family.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. The promise of a job depends on being a direct dependent. The firm has little room to assess the family’s situation or the person’s suitability.",
+          "Option B. The promise applies to any dependent when an employee dies during service. It still gives little room to consider the circumstances.",
+          "Option C. Requiring a lack of other support makes eligibility narrower. The policy still leaves open who checks that condition and how suitability for a job is assessed.",
+          "Option D. Education and employment support offer more flexibility, but the policy gives no process for deciding who qualifies or what help they receive.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option E puts the decision in the hands of a committee with fair representation. It can assess each family’s circumstances and choose support that fits. Having several stakeholders review a case also gives the firm a check on individual discretion."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2018-dm-8",
+    "year": 2018,
+    "title": "Caselet 8",
+    "passage": [
+      "Answer questions 46-47 on the basis of information given in the following situation.",
+      "Madhuri Apte, a busy professional, rents out her studio apartment located in South Mumbai. Since she stays three hours away from the studio apartment, she uses a networked digital lock to monitor the property remotely. Each customer gets a temporary and unique access code for the digital lock that enables them to enter the studio apartment for the duration of stay. The apartment’s entrance door can also be opened with physical keys and Madhuri Apte has two such keys in her possession.",
+      "Madhuri Apte has employed a cleaner who has a permanent access code to enter the apartment for cleaning every day. She is available only between 15:00 hrs and 17:00 hrs.",
+      "Madhuri Apte’s apartment caters largely to international customers. A customer typically stays for 3 days, paying an average rent of $125 per day.",
+      "While Madhuri Apte's studio apartment gets good feedback on other aspects, many seem unhappy as they found the operation of the digital lock complicated."
+    ],
+    "questions": [
+      {
+        "number": 20,
+        "body": [
+          "Which of the following options is the best for Madhuri Apte in this context?"
+        ],
+        "options": [
+          [
+            "Madhuri should switch to a physical lock."
+          ],
+          [
+            "Madhuri, on request, should send one of the physical keys five days ahead of customer's arrival at an extra charge of $75."
+          ],
+          [
+            "Madhuri should request the cleaner to explain the working of the digital access code to customers for an extra charge."
+          ],
+          [
+            "Madhuri should do nothing as digital locks shall be the norm in the future."
+          ],
+          [
+            "Madhuri should create a video manual on \"how to use the digital access code\" and e-mail it to the customers before their arrival."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Madhuri rents out her apartment. Guests need reliable access. Her cleaner has a permanent code and is available only from 15:00 to 17:00.",
+          "EXPLANATION OF PARENT CASELET",
+          "Madhuri lives three hours away and uses a digital lock to manage access remotely. Guests receive temporary codes. The same door can also be opened with either of Madhuri’s two physical keys.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Guests generally like the apartment but some struggle to operate the digital lock. Madhuri needs a way to make the lock easier to use while continuing to manage access remotely.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. A physical lock would remove the need to learn the code system. It would also give up the convenience of remote access.",
+          "Option B. Sending a key in advance requires enough notice and adds a $75 charge. It leaves the difficulty with the digital lock unresolved.",
+          "Option C. The cleaner can explain the lock only during her limited hours. Asking guests to pay also adds a cost for a routine part of their stay.",
+          "Option D. A prediction about digital locks becoming common does nothing for the guests who struggle now.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option E gives every guest a demonstration they can watch before arriving and revisit at the door. Madhuri can send the same video to each guest. The cleaner does not need to be present, and guests can still use their temporary codes."
+        ]
+      },
+      {
+        "number": 21,
+        "body": [
+          "Madhuri's apartment received good feedback from the guests, except with respect to the operation of the digital lock. She decided to leave a spare physical key in the house for her guests. Recently some of the guests had forgotten to leave the key behind during checkout. Making a spare key will cost $500 and will take about 10 days to arrive. She was confused if she should continue leaving the spare key and was looking for a way out.",
+          "Which of the following would be the best way out for her?"
+        ],
+        "options": [
+          [
+            "Keep Digital lock as the only option and communicate to customers."
+          ],
+          [
+            "Be present during checkout to ensure the key is returned."
+          ],
+          [
+            "Request the cleaner to be present during checkout."
+          ],
+          [
+            "Send polite reminders to guests before checkout date and on the day of checkout to leave the key behind."
+          ],
+          [
+            "Charge security deposit of $100 which will be forfeited if the keys are not left behind."
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Madhuri rents out her apartment. Guests need reliable access. Her cleaner has a permanent code and is available only from 15:00 to 17:00.",
+          "EXPLANATION OF PARENT CASELET",
+          "Madhuri lives three hours away and uses a digital lock to manage access remotely. Guests receive temporary codes. The same door can also be opened with either of Madhuri’s two physical keys.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Madhuri left a spare key for guests who have trouble with the lock. Some forget to return it. A replacement costs $500 and takes about ten days. She needs a way to keep the backup available without repeatedly losing the key.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Using only the digital lock eliminates the risk of losing a physical key, but leaves guests without the backup that Madhuri introduced for them.",
+          "Option B. Checking each key herself would require Madhuri to travel three hours and match each guest’s checkout time.",
+          "Option C. The cleaner could check for the key only if checkout falls within her limited hours.",
+          "Option E. A deposit may encourage guests to remember, but the $100 would cover only part of the replacement cost if the key went missing.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option D addresses the cause given in the question. Guests have been forgetting to leave the key. A reminder in advance lets them plan to return it, and another on the day reaches them when they are about to leave. Madhuri can keep the backup without arranging an in-person handover."
+        ]
+      }
+    ]
+  }
+]

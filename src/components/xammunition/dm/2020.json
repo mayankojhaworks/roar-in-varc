@@ -1,0 +1,967 @@
+[
+  {
+    "id": "2020-dm-1",
+    "year": 2020,
+    "title": "Caselet 1",
+    "passage": [
+      "Comprehension:",
+      "Read the situation below and answer the 3 associated questions:",
+      "When Deepti opened the package, she was aghast. She received cotton pillow covers instead of satin pillow covers, she had ordered. Deepti ordered them for her father from a popular e-commerce website that hosted products of many sellers.",
+      "Confused, Deepti contacted the seller’s office using the details given on the package. The seller’s representative profusely regretted and promised to send the satin pillow covers at no extra cost. He added that Deepti need not return the cotton covers she received. Deepti happily accepted the deal.",
+      "A few days later, Deepti received another package from the seller. Unfortunately, this package also contained cotton pillow covers. Completely disillusioned with the seller’s professionalism, Deepti decided to put to use these cotton pillow covers also.",
+      "A few days later, Deepti received an email from the e-commerce website, requesting her to share feedback about the seller. Deeply frustrated with the overall online purchasing experience, she deliberately ignored it. Later that evening, over supper, her father opined that the balcony curtains needed to be changed. He suggested that they be bought from a local shop. “If something went wrong, we could at least yell at the seller,” he added. Deepti stared at her laptop and began writing her feedback."
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "body": [
+          "What would Deepti DEFINITELY achieve by giving feedback?"
+        ],
+        "options": [
+          [
+            "Release her frustration"
+          ],
+          [
+            "Prove a point to her father"
+          ],
+          [
+            "Instigate people against the seller"
+          ],
+          [
+            "An act of social service"
+          ],
+          [
+            "Coerce the e-commerce website to punish the seller"
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Deepti is the buyer, and her father is the intended user. The seller handles the order, and the e-commerce website hosts the seller and collects customer feedback.",
+          "EXPLANATION OF PARENT CASELET",
+          "Deepti ordered satin pillow covers and received cotton covers. The seller promised to send the right product and let her keep the first delivery, but sent cotton covers again.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Deepti starts writing after her father says buying locally would let them complain directly if something went wrong. The question asks what she can achieve through the act of giving feedback itself.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option B. The case gives no indication that she wants to prove her father wrong or that he will be persuaded.",
+          "Option C. Other customers may read the review. How they react is outside her control.",
+          "Option D. The review could help other customers, but that depends on whether they see it and find it useful.",
+          "Option E. The website decides whether to take action against the seller.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option A fits the sequence of events. Deepti has held back her frustration until her father’s remark prompts her to complain. Writing the review gives her a way to express that frustration."
+        ]
+      },
+      {
+        "number": 2,
+        "body": [
+          "In the feedback column, Deepti awarded 1-star out of the maximum 5 stars to the seller and described her negative experience. Later that evening, the sales head called and pleaded with her to retract her feedback and upgrade them to 5-star, as they had already fired the employee concerned. He appealed that they were a young organization and that their sales were getting badly affected.",
+          "Given the circumstances, what should be the IDEAL response?"
+        ],
+        "options": [
+          [
+            "She should retain the feedback but award 3-star as a consolation measure."
+          ],
+          [
+            "She should retract the feedback and award 5-star as the seller has already punished the concerned employee."
+          ],
+          [
+            "She should retract the feedback and award 5-star since sales are getting affected."
+          ],
+          [
+            "She should order again with the same seller and share her renewed experience."
+          ],
+          [
+            "She should stick to her feedback and the stars awarded since she reported only what had taken place."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Deepti is the buyer, and her father is the intended user. The seller handles the order, and the e-commerce website hosts the seller and collects customer feedback.",
+          "EXPLANATION OF PARENT CASELET",
+          "Deepti ordered satin pillow covers and received cotton covers. The seller promised to send the right product and let her keep the first delivery, but sent cotton covers again.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Deepti gave one star and described what happened. The sales head wants her to raise the rating after the employee was fired. He also says the review is hurting sales. The question asks how she should respond to that request.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. The written account would remain accurate, but three stars would no longer reflect the experience she described.",
+          "Option B. Firing an employee does not correct either delivery or give Deepti a reason to award five stars.",
+          "Option C. The seller’s sales figures do not change the quality of the service Deepti received.",
+          "Option D. A second order would give her a new experience. It is unnecessary for deciding what to do about the existing review.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option E keeps the rating and the account consistent with the two incorrect deliveries. The seller’s actions after the review give Deepti no reason to revise her description of the original transaction."
+        ]
+      },
+      {
+        "number": 3,
+        "body": [
+          "After a few months, the sales head enquired, “In case you are using the cotton pillow covers and like them, kindly rate them on the e-commerce website. It will help us serve our customers better.” Later that evening, her father remarked, “You know, I really love these pillow covers though I am not sure why you bought so many of them”.",
+          "Which of the following reasons gives Deepti the BEST rationale to ignore the sales head’s request?"
+        ],
+        "options": [
+          [
+            "Acceding to the request will imply that she was wrong in ordering satin pillow covers in the first place."
+          ],
+          [
+            "If the seller truly cared about customers, they should have shipped the satin pillow covers by now."
+          ],
+          [
+            "Her review will lack credibility since there is no proof that she purchased the product."
+          ],
+          [
+            "Cotton pillow covers were delivered erroneously. Hence the seller does not deserve appreciation."
+          ],
+          [
+            "Acceding to the request benefits just the seller while her sore experience remains."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Deepti is the buyer, and her father is the intended user. The seller handles the order, and the e-commerce website hosts the seller and collects customer feedback.",
+          "EXPLANATION OF PARENT CASELET",
+          "Deepti ordered satin pillow covers and received cotton covers. The seller promised to send the right product and let her keep the first delivery, but sent cotton covers again.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Deepti’s father likes the cotton covers, and the sales head asks her to rate them. The question asks for the strongest reason to ignore that request.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Liking the cotton covers would not make her original choice of satin a mistake.",
+          "Option C. She did receive and use the cotton covers. She could describe that experience honestly and explain how she obtained them.",
+          "Option D. The delivery error is relevant to the seller’s service. The cotton covers can still have qualities worth appreciating.",
+          "Option E. Other shoppers could benefit from an honest review, so the claim that only the seller gains is too broad.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option B points to the promise the seller still has to fulfil. The seller agreed to send satin covers and has had months to do so. A review of the cotton covers would leave the missing delivery unresolved."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2020-dm-2",
+    "year": 2020,
+    "title": "Caselet 2",
+    "passage": [
+      "Comprehension:",
+      "Read the situation below and answer the 3 associated questions:",
+      "The Small Shop, selling computer peripherals, is the only one of its kind in the remote village of Turturunk. Because online purchases take two weeks or more to arrive, The Small Shop is a quick stop for buying items such as pen drives and USB cables. Besides selling computer peripherals, The Small Shop also undertakes repairs of out-of-warranty products.",
+      "The Small Shop which earlier recorded an annual increase of approximately 12% in revenues has been stagnating at 4% for the last three years, during which e-commerce sidelined brick and mortar outlets. The shop is struggling to increase profitability. In general, The Small Shop has been offering a discount on MRP to compete with e-commerce prices."
+    ],
+    "questions": [
+      {
+        "number": 4,
+        "body": [
+          "Which of the following is the BEST reason for The Small Shop NOT to reduce the current discount offered to the customers?"
+        ],
+        "options": [
+          [
+            "Even though e-commerce offers a greater range of choices, villagers prefer buying readily available products from The Small Shop."
+          ],
+          [
+            "Recently customers from a nearby village have started shopping at The Small Shop for low-end peripherals, accounting for around 3% of the shop’s total revenues."
+          ],
+          [
+            "To cover insurance costs, e-commerce has begun charging a delivery fee from last year."
+          ],
+          [
+            "A large fading sign prominently placed behind the shop’s cash counter reads “in business and in life, always be fair”."
+          ],
+          [
+            "A new resident who earlier worked in the computer hardware industry is contemplating starting a business in Turturunk."
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The Small Shop sells and repairs computer peripherals. Its customers include people in Turturunk. Online sellers compete with it on price and range.",
+          "EXPLANATION OF PARENT CASELET",
+          "The Small Shop is the only store of its kind in the village. It offers quicker access to common items because online purchases take at least two weeks to arrive. It also repairs products that are out of warranty.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The shop’s revenue growth has slowed. It wants better margins but uses a discount to compete with online sellers. The question asks what most strongly supports keeping the discount.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option B. The new customers account for only 3% of the shop’s revenue. Their purchases tell us little about the main customer base.",
+          "Option C. The online delivery fee reduces the online sellers’ price advantage. This may give the shop more room to reduce its discount.",
+          "Option D. The sign calls for fairness, but gives no basis for deciding how much of a discount is fair.",
+          "Option E. A possible entrant is worth watching. The case does not say whether the business will open or whether it will sell the same goods.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option A shows that the villagers already prefer the shop for products they can buy immediately. Keeping the discount protects the combination of ready availability and competitive prices. The option gives a reason to protect existing demand, even though it does not measure how customers would react to a price rise."
+        ]
+      },
+      {
+        "number": 5,
+        "body": [
+          "The Small Shop wants to increase the variety of products sold, including expensive ones. However, it is averse to accumulating unsold products, specifically of the expensive kind.",
+          "Which of the following is the BEST option if The Small Shop wants to increase the variety of the products it sells?"
+        ],
+        "options": [
+          [
+            "The Small Shop should get suppliers to courier its requirements to the shop whenever needed. The suppliers require that The Small Shop orders a minimum quantity every month."
+          ],
+          [
+            "The Small Shop should focus exclusively on high-end peripherals which contribute to 10% of its revenues but 25% of its profits."
+          ],
+          [
+            "The Small Shop should make an arrangement with a retailer of the nearest city. The shop can spare one of its employees once a week to procure the weekly requirements."
+          ],
+          [
+            "The Small Shop should focus only on low-end peripherals that currently contribute to 60% of its revenues."
+          ],
+          [
+            "The Small Shop should acquire extra space at lower rentals available at a distance of three kilometres from its current location."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The Small Shop sells and repairs computer peripherals. Its customers include people in Turturunk. Online sellers compete with it on price and range.",
+          "EXPLANATION OF PARENT CASELET",
+          "The Small Shop is the only store of its kind in the village. It offers quicker access to common items because online purchases take at least two weeks to arrive. It also repairs products that are out of warranty.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The Small Shop wants to offer more products, including costly ones. It needs a way to expand the choice without buying expensive stock before it knows what will sell.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Delivery on request sounds useful, but the monthly minimum could leave the shop with goods it has not sold.",
+          "Option B. Selling expensive goods exclusively narrows the range and increases exposure to the stock risk.",
+          "Option D. Selling only low-end products also narrows the range, even though those products generate substantial revenue.",
+          "Option E. Extra storage gives the shop more room for stock without reducing the chance of it going unsold.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option C allows the shop to obtain the products it needs once a week. It can keep common items on hand and source less predictable items as demand becomes clear. That widens the choice without tying up as much money in stock."
+        ]
+      },
+      {
+        "number": 6,
+        "body": [
+          "An emerging brand offers a franchise to The Small Shop for repairing its products, on a condition that other brands are not to be repaired. Repairs currently account for 15% of its revenues.",
+          "Which of the following, if true, will BEST help The Small Shop to decide on the franchise?"
+        ],
+        "options": [
+          [
+            "The Small Shop will have to send two of its employees for a three-month training if it wishes to be a franchisee. The emerging brand will bear the training cost."
+          ],
+          [
+            "For the first three years, the emerging brand has offered to pay a fixed amount equal to the revenues earned from repairs the previous year."
+          ],
+          [
+            "Revenues from repairs are expected to increase by about 3-5 percent annually."
+          ],
+          [
+            "No big and reputed brand has shown any interest in franchising The Small Shop."
+          ],
+          [
+            "The upcoming brand is very new and needs franchisees desperately."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The Small Shop sells and repairs computer peripherals. Its customers include people in Turturunk. Online sellers compete with it on price and range.",
+          "EXPLANATION OF PARENT CASELET",
+          "The Small Shop is the only store of its kind in the village. It offers quicker access to common items because online purchases take at least two weeks to arrive. It also repairs products that are out of warranty.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The franchise would require the shop to stop repairing other brands. Repairs already account for 15% of its revenue. The question asks for information that helps the shop judge what it would give up if it accepted.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Paid training reduces one cost of joining, but says little about the income the shop would give up.",
+          "Option B. The guaranteed payment gives the shop a useful comparison for the first three years. It is based on past earnings and does not show what those earnings could grow to.",
+          "Option D. The lack of other franchise offers does not make the shop’s existing repair business any less viable.",
+          "Option E. The brand’s eagerness to recruit tells the shop little about how many customers will need repairs.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option C gives the shop a forecast of its current repair revenue. Expected annual growth of 3–5% gives it a benchmark for comparing the franchise with the business it would surrender. The forecast helps the shop decide even if the eventual decision is to decline the offer."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2020-dm-3",
+    "year": 2020,
+    "title": "Caselet 3",
+    "passage": [
+      "Comprehension:",
+      "Read the situation below and answer the 3 associated questions:",
+      "A powerful, intelligent king Vanamali once ruled over an ancient kingdom, Vanarajya. The kingdom was known for its high mountains and sprawling plains, and ninety percent of its land was under forest cover. Trade in forest produce was the mainstay of its economy, supported by subsistence agriculture.",
+      "With the increase of population, over time the forest in the plains was cleared for agriculture. The forest in the mountains continued to supply nutrient-enriched water and abundant forest produce to the plains. As a result, agricultural yields were bountiful. The plains prospered as compared to the mountains.",
+      "The increasing prosperity of the plains people tempted those in the mountains to divert forest land for agriculture. Vanamali was afraid that expansion of agriculture would result in deforestation of the mountains."
+    ],
+    "questions": [
+      {
+        "number": 7,
+        "body": [
+          "Which of the following is the BEST course of action for Vanamali to conserve the mountain forest?"
+        ],
+        "options": [
+          [
+            "Institute a mechanism that ensures plains people pay royalty, to be transferred to mountain people for maintaining forest cover"
+          ],
+          [
+            "Constitute a committee to protect the forest with powers to punish those who fell trees"
+          ],
+          [
+            "Declare a “Mountain Day” when plains people meet and thank mountain people for sustaining their agriculture"
+          ],
+          [
+            "Urge the elders of the mountains to come up with agricultural practices that ensure no erosion of forest cover"
+          ],
+          [
+            "Levy a tax on traded agricultural produce from the plains to cross-subsidize supplies to mountain people"
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Vanamali rules Vanarajya. The people in the plains depend on agriculture, while the people in the mountains live near the forest on which that agriculture depends.",
+          "EXPLANATION OF PARENT CASELET",
+          "Over time, the plains cleared land for farming. The mountain forest kept supplying water, nutrients and forest produce to the plains. The plains became wealthier than the mountain communities.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Mountain residents are considering clearing land because farming has made the plains wealthier. Vanamali needs a way to make it worthwhile for them to keep the forest standing.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option B. Punishment can discourage tree felling, but it leaves the economic reason for clearing the land in place.",
+          "Option C. A public expression of thanks recognises the mountain communities’ contribution without sharing the financial benefit they help create.",
+          "Option D. The elders may suggest farming methods that protect the forest, but the proposal does not itself create an incentive to conserve it.",
+          "Option E. Subsidised supplies would help mountain residents. The benefit is less directly tied to maintaining forest cover.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option A links the payment to keeping the forest standing. People in the plains pay because their farmland benefits from the forest, and mountain residents are rewarded for preserving it. This directly addresses the financial reason for clearing the land."
+        ]
+      },
+      {
+        "number": 8,
+        "body": [
+          "Vanamali, afraid of further deforestation, issued a diktat against felling of trees in the mountains. In due course, thanks to the booming agriculture, the king along with plains people began to prosper. However, mountain people became relatively poor, thanks to Vanamali’s diktat.",
+          "Which of the following options should mountain people choose to BEST protect their long-term interests?"
+        ],
+        "options": [
+          [
+            "Sell forest produce exclusively to the neighbouring kingdoms"
+          ],
+          [
+            "Ignore Vanamali’s diktat and divert forest land for agriculture"
+          ],
+          [
+            "Seek employment in the plains"
+          ],
+          [
+            "Stop the flow of rivers to the plains"
+          ],
+          [
+            "Charge a premium on forest produce and issue hunting permits"
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Vanamali rules Vanarajya. The people in the plains depend on agriculture, while the people in the mountains live near the forest on which that agriculture depends.",
+          "EXPLANATION OF PARENT CASELET",
+          "Over time, the plains cleared land for farming. The mountain forest kept supplying water, nutrients and forest produce to the plains. The plains became wealthier than the mountain communities.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The king’s ban on felling trees leaves the mountain communities relatively poor. The question asks for a lasting way to improve their position within that restriction.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Selling exclusively to neighbouring kingdoms would give up the existing market in the plains. The option gives no evidence that buyers elsewhere would pay more.",
+          "Option B. Clearing more land for farming would break the ban and reduce the forest on which the mountain economy depends.",
+          "Option C. Work in the plains might help some individuals. It gives the mountain communities no better return from the resources they already have.",
+          "Option D. Stopping the flow of rivers would threaten the plains and invite conflict with the king.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option E lets mountain residents earn more from existing forest produce and adds income from hunting permits. The approach can work without felling trees, provided harvesting and hunting are controlled so that the forest continues to support their livelihood."
+        ]
+      },
+      {
+        "number": 9,
+        "body": [
+          "The village elders of the mountains had informed Vanamali about the presence of a precious metal in abundance under a large part of the forest. They pleaded with him to repeal his diktat and permit felling of trees for mining.",
+          "Vanamali knew that the precious metal would make his kingdom prosper. However, he was worried that mining would reduce the flow of nutrients, water and forest produce to the plains.",
+          "Vanamali’s advisor Vanapandit presented the following action plans for his consideration:",
+          "1. Repeal the forest diktat and charge hefty royalty for mining in the mountains",
+          "2. Permit mining in the mountains and enforce rainwater harvesting in the plains",
+          "3. Permit mining in the mountains and begin afforestation in the plains",
+          "4. Continue with the forest diktat in the mountains",
+          "5. Permit limited mining in rotation but maintain the forest diktat in the rest of the mountains",
+          "Which of the following sequences of action plans, in the DESCENDING order of their ability to contribute to Vanarajya’s sustainable prosperity, will be the MOST appropriate for Vanamali?"
+        ],
+        "options": [
+          [
+            "5, 2, 4, 3, 1"
+          ],
+          [
+            "4, 2, 5, 1, 3"
+          ],
+          [
+            "4, 5, 2, 3, 1"
+          ],
+          [
+            "5, 3, 2, 4, 1"
+          ],
+          [
+            "3, 5, 2, 1, 4"
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Vanamali rules Vanarajya. The people in the plains depend on agriculture, while the people in the mountains live near the forest on which that agriculture depends.",
+          "EXPLANATION OF PARENT CASELET",
+          "Over time, the plains cleared land for farming. The mountain forest kept supplying water, nutrients and forest produce to the plains. The plains became wealthier than the mountain communities.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Mining could bring wealth, but extensive clearing could damage the flow of water, nutrients and forest produce to the plains. Rank the plans by how well they balance economic gain with protection of those resources.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. It starts with limited mining. Putting rainwater harvesting second and afforestation fourth gives a water-only measure priority over one that addresses tree cover.",
+          "Option B. It recognises that keeping the forest matters. Opening with a full ban rules out the gains available from limited mining, and royalty-only mining is placed above afforestation.",
+          "Option C. It correctly leaves royalty-only mining last. Its biggest error is preferring a complete ban to limited mining with protection for the remaining forest.",
+          "Option E. It places limited mining and afforestation near the top. It reverses their priority by preferring mining with replacement planting to the plan that limits clearing in the first place.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option D ranks the plans 5, 3, 2, 4 and 1. Limited mining protects most of the forest while allowing some gain. Afforestation addresses tree cover, while rainwater harvesting addresses water. A full ban preserves the forest but gives up mining income, and a royalty alone provides no protection."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2020-dm-4",
+    "year": 2020,
+    "title": "Caselet 4",
+    "passage": [
+      "Comprehension:",
+      "Read the situation below and answer the 3 associated questions:",
+      "Vindhya, Shabnam and Amala are interning at a software organization as part of the requirement of their B-school curriculum.",
+      "The organization has allotted each of them a project based on their area of specialization. In the first meeting with the HR head, they are informed of a PPO possibility (pre-placement offer, i.e., an offer to join the company after their MBA), based on their performance. All of them are eager to convert their internship into a job offer.",
+      "Each of them is assigned a mentor who evaluates the intern's performance along with the HR head.",
+      "In the second week of her eight-week internship, Amala realizes that the project requires inputs from subjects she studied in her third trimester. However, during the third trimester, Amala was significantly distracted by an inter-college sports meet, affecting her grasp of the subjects."
+    ],
+    "questions": [
+      {
+        "number": 10,
+        "body": [
+          "Which of the following is the MOST appropriate way forward for Amala?"
+        ],
+        "options": [
+          [
+            "Amala should seek Shabnam’s help who performed well in the third trimester."
+          ],
+          [
+            "Amala should realize that she may not get a PPO and so focus on networking with the experienced talent in the organization."
+          ],
+          [
+            "Amala should disclose to the mentor her limited understanding of the required inputs and seek his suggestions."
+          ],
+          [
+            "Amala should request her mentor to allocate a different project because of her limited familiarity with the inputs required."
+          ],
+          [
+            "Amala, after studying the organization for a week, should design her own project and pitch it to her mentor."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Amala, Vindhya and Shabnam are interns. Each has a mentor. The mentors and the HR head assess the interns’ work.",
+          "EXPLANATION OF PARENT CASELET",
+          "Each intern has a project in her area of specialisation. All three want a pre-placement offer, which depends on their performance during the internship.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Amala realises early in the internship that she needs concepts she did not learn well in the third trimester. The question asks how she can address the gap and still deliver the assigned project.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Shabnam could help Amala revise the subjects. She may be unable to show how the concepts apply to this project.",
+          "Option B. Focusing on networking assumes Amala has already lost her chance of an offer and leaves the project problem unresolved.",
+          "Option D. Switching projects is premature while help may still make the assignment manageable.",
+          "Option E. Designing a project of her own would take time without any assurance that the organisation would approve it.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option C gives the mentor the information needed to guide Amala. The mentor knows what the project requires, so he can point her towards the right material or help. Raising the issue in the second week leaves time for her to act on his advice."
+        ]
+      },
+      {
+        "number": 11,
+        "body": [
+          "Vindhya’s project is about understanding employee perception regarding the organization’s HR policies. Against her own instinct, she is suggested by her mentor to interview only the good performers identified by his office because poor performers, he believes, usually crib against the policies.",
+          "Which of the following courses of action will BEST enable Vindhya to provide the organization with a complete picture?"
+        ],
+        "options": [
+          [
+            "Vindhya should ignore her mentor’s directive, collect data from all, but compile reports separately for the good performers and the poor performers."
+          ],
+          [
+            "Vindhya should request the HR Head to allot her another mentor without divulging the reason."
+          ],
+          [
+            "Vindhya should meet only those identified by her mentor, but also collect information from them as why their other colleagues are disgruntled."
+          ],
+          [
+            "Vindhya should completely comply with her mentor’s suggestion."
+          ],
+          [
+            "Vindhya should report this restraint to the HR head requesting her immediate intervention in the project."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Amala, Vindhya and Shabnam are interns. Each has a mentor. The mentors and the HR head assess the interns’ work.",
+          "EXPLANATION OF PARENT CASELET",
+          "Each intern has a project in her area of specialisation. All three want a pre-placement offer, which depends on their performance during the internship.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Vindhya’s mentor tells her to interview only employees identified as good performers. She needs to bring out a wider range of views about HR policies while working under that instruction.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Speaking to both groups would yield direct accounts, but it would disregard an explicit instruction without first resolving the disagreement.",
+          "Option B. Asking for a different mentor without giving a reason leaves the source of the problem unclear.",
+          "Option D. Interviewing only the people selected and asking only for their own views leaves the missing perspective unexplored.",
+          "Option E. Asking HR to intervene immediately escalates the issue before Vindhya has tried to gather more information within the existing arrangement.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option C lets Vindhya ask approved interviewees what they know about their colleagues’ dissatisfaction. This can reveal issues she would otherwise miss. Those accounts are second-hand, so they can broaden her report while leaving its limits clear."
+        ]
+      },
+      {
+        "number": 12,
+        "body": [
+          "Shabnam, who is working on sales executives’ work-life balance, has collected the following details about their frequent travels:",
+          "1. Frequent meetings help strengthen relationships with key customers.",
+          "2. Travelling has no effect on the personal lives of the sales executives as most of them are single.",
+          "3. Travel enhances the financial health of the sales executives since their fixed salaries are low.",
+          "4. Frequent travel has no significant impact on market budget, given the current high margins from sales.",
+          "5. The sales executives have the autonomy to decide the frequency of their travel.",
+          "Shabnam thinks that the frequency of travel is higher than required.",
+          "Which of the following combinations of the above reasons can enable Shabnam BEST substantiate her thinking?"
+        ],
+        "options": [
+          [
+            "2, 3 and 4"
+          ],
+          [
+            "1, 2 and 4"
+          ],
+          [
+            "1, 3 and 5"
+          ],
+          [
+            "2, 3 and 5"
+          ],
+          [
+            "3, 4 and 5"
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Amala, Vindhya and Shabnam are interns. Each has a mentor. The mentors and the HR head assess the interns’ work.",
+          "EXPLANATION OF PARENT CASELET",
+          "Each intern has a project in her area of specialisation. All three want a pre-placement offer, which depends on their performance during the internship.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Shabnam suspects that the sales executives travel more often than their work requires. Look for a combination that explains why they might take extra trips, how they can do so and why the cost might attract little attention.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. It includes the financial incentive and the limited budget impact, but leaves out the freedom to choose how often to travel. Being single says little about how much travel the job requires.",
+          "Option B. It includes the limited budget impact. Its main weakness is that stronger customer relationships can justify frequent visits.",
+          "Option C. It identifies the personal incentive and discretion over travel. It also includes a business reason for frequent meetings, which weakens the argument that trips are unnecessary.",
+          "Option D. It identifies the personal incentive and discretion. The claim about employees’ personal lives does less to explain why excess travel might continue than the limited effect on the budget.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option E combines 3, 4 and 5. The executives benefit financially from travelling, choose how often they travel and work in conditions where extra trips have little visible effect on the budget. These facts support Shabnam’s suspicion without proving how many trips were unnecessary."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2020-dm-5",
+    "year": 2020,
+    "title": "Caselet 5",
+    "passage": [
+      "Comprehension:",
+      "Read the situation below and answer the 3 associated questions:",
+      "A Multinational Company (MNC) sources pristine natural spring water from Bori, a village in Satpura mountains. The unprocessed natural spring water is directly bottled by the MNC. The company brands it as “Natural Spring Water” and sells at 50% premium vis-a-vis other brands that sell processed water.",
+      "The local panchayat, under the Panchayati Raj Act, 1992 controls the spring water usage. Hence, the company signed a 30-year contract with the panchayat for exclusive access to the spring water for business purposes. This contract contributes 50% to the panchayat’s revenues besides providing 250 jobs in the panchayat. The spring also meets domestic and agricultural needs of the people of Bori and the surrounding villages.",
+      "Chanchala owns a small parcel of farming land in Bori. She grows cannabis in some part of her land and earns a significant amount of money from it. Soon after the bottling plant was commissioned, Chanchala, instigated by a landlord with a vested interest, starts accusing the MNC of robbing her of water and impacting her livelihood. She threatens to take the MNC to court."
+    ],
+    "questions": [
+      {
+        "number": 13,
+        "body": [
+          "Which of the following options will BEST solve the MNC’s problem?"
+        ],
+        "options": [
+          [
+            "Buy Chanchala’s produce at a premium of 30% to the market price"
+          ],
+          [
+            "Get the villagers employed by the MNC to persuade Chanchala not to sue"
+          ],
+          [
+            "Promise to employ Chanchala’s 17-year-old son as he turns 18"
+          ],
+          [
+            "Compensate the monetary loss as perceived by Chanchala"
+          ],
+          [
+            "Request the panchayat to excommunicate Chanchala for cultivating cannabis"
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The multinational company bottles the spring water. The panchayat controls its use. The villagers and farmers depend on the spring, and customers pay a premium for the unprocessed water.",
+          "EXPLANATION OF PARENT CASELET",
+          "The company has exclusive business access to the spring for 30 years. The contract brings the panchayat revenue and creates jobs. The spring also supplies water for homes and agriculture.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Chanchala says the plant is taking water she needs and threatens to sue. The question asks how the company can reduce the immediate risk of a legal dispute. The case gives no measurement of what she has lost.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Buying her produce at a premium would create a continuing commercial commitment without resolving the water complaint.",
+          "Option C. Promising her son a job offers a personal benefit that gives Chanchala no answer about her water supply.",
+          "Option D. Paying the loss as she sees it would accept an amount before the company has established the cause or extent of the loss.",
+          "Option E. Having the panchayat exclude her could make the conflict worse and would do nothing to establish what happened to her water.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option B uses people from the village to open a conversation before the dispute goes to court. Villagers who work at the company understand the plant’s importance to local employment. This works as voluntary persuasion. Pressuring Chanchala to drop a legitimate complaint would leave the underlying problem unresolved."
+        ]
+      },
+      {
+        "number": 14,
+        "body": [
+          "The MNC has spotted traces of chemicals in their fortnightly water quality analysis. The MNC realizes that this is due to the contaminated agricultural runoff, flowing into the spring from the nearby fields where farmers use pesticides and fertilizers. This requires an immediate solution. Which of the following options will BEST resolve the situation for the MNC?"
+        ],
+        "options": [
+          [
+            "Rebrand “Natural Spring Water” as “Purified Spring Water” after removing the contaminants through charcoal filtering"
+          ],
+          [
+            "Continue bottling the natural spring water without processing since the villagers drink it as it is"
+          ],
+          [
+            "Source water from an uncontaminated natural spring 150 kms away at an addition of 50% to the total cost"
+          ],
+          [
+            "Close down the bottling plant until the problem is resolved and inform the media that customer interests override profit concerns"
+          ],
+          [
+            "Since the customers trust the MNC to do what is good for them, remove the contaminants and continue to brand as “Natural Spring Water”"
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The multinational company bottles the spring water. The panchayat controls its use. The villagers and farmers depend on the spring, and customers pay a premium for the unprocessed water.",
+          "EXPLANATION OF PARENT CASELET",
+          "The company has exclusive business access to the spring for 30 years. The contract brings the panchayat revenue and creates jobs. The spring also supplies water for homes and agriculture.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The company finds chemicals in the spring water and needs an immediate response. It must protect customers while preserving, if possible, the unprocessed spring water it sells at a premium.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Treatment and a new label would be transparent, but the product would change from the unprocessed water customers pay a premium for.",
+          "Option B. The fact that villagers drink the water does not resolve the risk identified by the tests.",
+          "Option D. Closing the plant would avoid selling contaminated water, but the company would have no supply while the problem remained unresolved.",
+          "Option E. Treating the water and keeping the same branding would conceal a change central to what customers buy.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option C gives the company an uncontaminated spring-water supply. The new source raises costs, but allows the company to maintain the kind of product it sells while dealing with the contamination at Bori."
+        ]
+      },
+      {
+        "number": 15,
+        "body": [
+          "The MNC is concerned about chemical contamination of the natural spring water due to the agricultural runoff with pesticides and fertilizers. The MNC is looking for a sustainable solution to this contamination.",
+          "Which of the following courses of action will BEST solve the issue?"
+        ],
+        "options": [
+          [
+            "Negotiate with the Panchayat to gain control of the entire spring and provide alternate sources of irrigation for farming"
+          ],
+          [
+            "Change branding from “Natural Spring Water” to “Processed Drinking Water”"
+          ],
+          [
+            "Coax the farmers in the natural spring’s catchment to move to organic farming"
+          ],
+          [
+            "Acquire all agricultural land in the natural spring’s catchment and afforest them"
+          ],
+          [
+            "Move to another state with unexploited natural springs"
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The multinational company bottles the spring water. The panchayat controls its use. The villagers and farmers depend on the spring, and customers pay a premium for the unprocessed water.",
+          "EXPLANATION OF PARENT CASELET",
+          "The company has exclusive business access to the spring for 30 years. The contract brings the panchayat revenue and creates jobs. The spring also supplies water for homes and agriculture.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Pesticides and fertilisers in agricultural runoff are contaminating the spring. The company wants a lasting response to the cause of the problem.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Changing who controls the spring or supplies irrigation water would not stop chemicals washing off nearby fields.",
+          "Option B. Changing the label would leave the spring exposed to the same runoff.",
+          "Option D. Buying and planting trees on all the agricultural land could remove the source of the runoff, but would displace farming and depend on acquiring every plot.",
+          "Option E. Moving the plant would protect the company’s new supply, while the contamination at the original spring would remain.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option C tackles the problem where it starts, on the farms. A shift to less harmful farming practices can reduce the runoff while allowing farmers to keep working. Its success would depend on their participation and on whether subsequent testing shows that contamination has fallen."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2020-dm-6",
+    "year": 2020,
+    "title": "Caselet 6",
+    "passage": [
+      "Comprehension:",
+      "Read the situation below and answer the 3 associated questions:",
+      "Rakesh, who hailed from Dhanbad, worked in Jamshedpur with SPCIL, a government construction company. Although HR policies concerning job security & work-life balance attracted Rakesh to SPCIL, over time he found his work monotonous with no growth opportunities. However, the proximity to Dhanbad enabled him to visit his parents at his convenience.",
+      "Recently Rakesh applied to Grow and Prosper (G&P), a multinational company engaged in construction related operations, making inroads into many Indian states. G&P interviewed Rakesh and offered him three times his current salary at SPCIL."
+    ],
+    "questions": [
+      {
+        "number": 16,
+        "body": [
+          "While considering G&P’s offer, Rakesh pondered over the following facts:",
+          "1. A recent government policy made poor performance punishable by salary reduction or dismissal.",
+          "2. The first assignment at G&P is a bridge construction project in a village near Dhanbad.",
+          "3. With his current savings, Rakesh need not depend on regular income for at least six months.",
+          "4. Though an exemplary performer, Rakesh has hardly been recognized at SPCIL.",
+          "5. Based on the annual performance review at G&P, Rakesh will either earn double the salary or get fired.",
+          "Which of the following combinations of the above facts will BEST help Rakesh decide on joining G&P?"
+        ],
+        "options": [
+          [
+            "4, 3, 5"
+          ],
+          [
+            "5, 4, 2"
+          ],
+          [
+            "2, 4, 3"
+          ],
+          [
+            "1, 3, 4"
+          ],
+          [
+            "1, 4, 5"
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Rakesh works for SPCIL. Grow and Prosper, or G&P, is the company offering him a new job. His parents live in Dhanbad, and their proximity matters to him.",
+          "EXPLANATION OF PARENT CASELET",
+          "SPCIL offers job security and work-life balance, but Rakesh finds the work repetitive and sees little room to grow. G&P has offered him three times his current salary.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Rakesh is weighing a higher salary and a new assignment against the security and location of his present job. The question asks which three facts most help him judge the move.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. It includes his limited recognition and the new performance terms. His savings give him a cushion, but the option leaves out the location of the first assignment.",
+          "Option C. It includes the location and the lack of recognition at SPCIL. It leaves out the performance terms that tell him what could happen after joining.",
+          "Option D. It includes useful facts about his current job and savings, but omits both the location and performance terms of the new role.",
+          "Option E. It includes the consequences of poor performance and the lack of recognition. It leaves out the new project’s proximity to his parents.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option B combines 5, 4 and 2. Fact 5 explains the gain and risk tied to performance at G&P. Fact 4 shows how little recognition Rakesh has received at SPCIL. Fact 2 tells him he can still be near his parents on his first assignment. Together, these facts address the main trade-offs of the move."
+        ]
+      },
+      {
+        "number": 17,
+        "body": [
+          "While mulling over the offer, Rakesh consulted Manikandan, his trusted senior at SPCIL. Manikandan, who had friends in G&P, disclosed that it preferred government employees for its projects in Jharkhand, Bihar and Chhattisgarh. “Once the project is completed, G&P may not need your skills,” observed Manikandan.",
+          "Which of the following, if true, will BEST enable Rakesh to decide on the offer?"
+        ],
+        "options": [
+          [
+            "During the interview, G&P quizzed if Rakesh would sustain his relationship with his former colleagues at SPCIL."
+          ],
+          [
+            "As G&P also planned to enter two Southern states, it has decided to recruit people from those states."
+          ],
+          [
+            "Senior-level employees at G&P, who began their career in similar projects, are now confined to their desk at the head office for almost a decade."
+          ],
+          [
+            "Manikandan stopped both of his sons from taking up private-sector jobs, given his loyalty to the government."
+          ],
+          [
+            "Through social media, Rakesh discovered that Manikandan’s contact, who had left SPCIL to join G&P, is no longer with G&P."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Rakesh works for SPCIL. Grow and Prosper, or G&P, is the company offering him a new job. His parents live in Dhanbad, and their proximity matters to him.",
+          "EXPLANATION OF PARENT CASELET",
+          "SPCIL offers job security and work-life balance, but Rakesh finds the work repetitive and sees little room to grow. G&P has offered him three times his current salary.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Manikandan says G&P may stop needing Rakesh once the first project ends. Rakesh needs evidence about what happens to comparable recruits after their projects.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. G&P may value Rakesh’s former contacts, but that does not tell him how long it keeps people in his position.",
+          "Option B. G&P’s plans to hire locally in other states explain recruitment. They say little about what happens after a project ends.",
+          "Option D. Manikandan’s preference for government jobs may influence his advice. It gives Rakesh no direct evidence about G&P’s practices.",
+          "Option E. One former SPCIL employee has left G&P. The reason for leaving is unknown.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option C gives examples of employees who worked on similar projects and stayed for years in senior roles. It suggests that G&P can retain such hires after their initial work, and it also tells Rakesh that later assignments may be desk-based."
+        ]
+      },
+      {
+        "number": 18,
+        "body": [
+          "Rakesh, in his current job, came across incidences of bribing by private sector officials. He wondered if he might have to bribe government officials while at G&P.",
+          "He reflected on his interview with G&P:",
+          "1. The interviewers were puzzled how Rakesh could manage his EMIs with his current income.",
+          "2. One interviewer was constantly probing how Rakesh managed to meet his project deadlines with little cooperation from his subordinates.",
+          "3. “What would you do if your project has a fortnight’s deadline and it takes a month to obtain a permit?,” asked another interviewer.",
+          "4. A question that intrigued Rakesh was, “Should a pack of dacoits share their loot with one of their gang, who had killed a bystander against their motto ‘Thou shalt not kill’?”",
+          "Which of the following sequences of the above statements is in the MOST appropriate DESCENDING order of bribing undertones?"
+        ],
+        "options": [
+          [
+            "3, 1, 2, 4"
+          ],
+          [
+            "4, 3, 2, 1"
+          ],
+          [
+            "4, 1, 2, 3"
+          ],
+          [
+            "1, 3, 2, 4"
+          ],
+          [
+            "3, 4, 1 ,2"
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Rakesh works for SPCIL. Grow and Prosper, or G&P, is the company offering him a new job. His parents live in Dhanbad, and their proximity matters to him.",
+          "EXPLANATION OF PARENT CASELET",
+          "SPCIL offers job security and work-life balance, but Rakesh finds the work repetitive and sees little room to grow. G&P has offered him three times his current salary.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Rakesh wonders whether G&P might expect him to bribe officials. The question asks him to rank the interview prompts by how directly they suggest bribery.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option B. It places the permit question near the top. The dacoits question, which it ranks first, is about sharing loot after someone breaks a rule.",
+          "Option C. It puts the personal finances question ahead of the general deadline question. Its biggest error is placing the permit question last.",
+          "Option D. It correctly keeps the dacoits question last. The question about income gives a more indirect hint than the one about the timing of an official permit.",
+          "Option E. It correctly begins with the permit question. It gives too much weight to an example about how a group treats a member who breaks its rule.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option A gives 3, 1, 2 and 4. The permit question concerns an official approval under time pressure. The EMI question could be probing unexplained income. The deadline question may simply test management ability, and the dacoits question is about a group’s response to a breach of its rule."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2020-dm-7",
+    "year": 2020,
+    "title": "Caselet 7",
+    "passage": [
+      "Comprehension:",
+      "Read the situation below and answer the 3 associated questions:",
+      "Two industrial towns, Jayanagar and Ramnagar, about 15 kms. apart, are similar in land area, population, ethnic diversity and per capita incomes.",
+      "Jagdeep Singh owns a bakery named Le Baguette in Jayanagar. He specializes in croissants, masala bread and whole wheat bread; eggless cakes are also a favorite.",
+      "Among the four bakeries in Jayanagar, Jagdeep’s bakery with a market share of 30% is second only to the oldest Le Croissant bakery whose market share is 40%. Le Croissant commands a loyal customer base and does not offer eggless varieties."
+    ],
+    "questions": [
+      {
+        "number": 19,
+        "body": [
+          "Jagdeep has decided to open a branch in Ramnagar. Which of the following facts about Ramnagar will BEST support his decision?"
+        ],
+        "options": [
+          [
+            "Ramnagar is served by 4 bakeries, with the two largest bakeries having market shares of 55% and 25% respectively."
+          ],
+          [
+            "Le Croissant’s Ramnagar branch struggles with a market share of 10%."
+          ],
+          [
+            "3% of Le Baguette’s current revenue comes from Ramnagar."
+          ],
+          [
+            "Before starting his own bakery, Jagdeep was supplying bread to most bakeries in Ramnagar."
+          ],
+          [
+            "Jagdeep has managed to acquire a big space in Ramnagar at a nominal rent."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Jagdeep Singh owns Le Baguette. His customers and the bakeries in the two towns are affected by his business decisions. Le Croissant is his main competitor in Jayanagar.",
+          "EXPLANATION OF PARENT CASELET",
+          "Le Baguette sells bread, croissants and eggless cakes. It has a 30% share in Jayanagar, behind Le Croissant at 40%. Ramnagar is similar to Jayanagar in land area, population, diversity and incomes.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Jagdeep wants to open a branch in Ramnagar. The question asks which fact gives him the strongest reason to expect customers there to buy from Le Baguette.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. High market shares for existing competitors tell Jagdeep about competition. They give him no evidence of demand for his products.",
+          "Option B. Le Croissant’s weak position does not tell him whether Ramnagar customers will choose Le Baguette.",
+          "Option D. His former relationship with local bakeries shows knowledge of the trade. Supplying shops is different from attracting their retail customers.",
+          "Option E. Low rent improves the cost side of the decision. It does not show that the branch will have customers.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option C shows that Ramnagar customers already buy from Le Baguette and account for 3% of its revenue. These are actual purchases made before the town has its own branch. That is the clearest evidence of local demand for Jagdeep’s products."
+        ]
+      },
+      {
+        "number": 20,
+        "body": [
+          "Jagdeep wishes to open a 100% eggless branch in Ramnagar. To explore feasibility, he collected the following facts:",
+          "1. Eggless products account for 30% of Le Baguette’s sales.",
+          "2. At least 20% of all bakery sales in Ramnagar is from eggless products.",
+          "3. The eggless varieties of Le Baguette contain minute traces of egg.",
+          "4. Le Baguette currently makes 3% of its revenue from Ramnagar customers and all of it comes from eggless products.",
+          "5. Le Croissant’s Ramnagar branch struggles with a market share of 10%.",
+          "From the combinations below, in the DESCENDING order of effectiveness, choose the one that BEST supports Jagdeep’s decision."
+        ],
+        "options": [
+          [
+            "2, 4, 1"
+          ],
+          [
+            "2, 1, 3"
+          ],
+          [
+            "5, 4, 1"
+          ],
+          [
+            "5, 2, 1"
+          ],
+          [
+            "4, 3, 2"
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Jagdeep Singh owns Le Baguette. His customers and the bakeries in the two towns are affected by his business decisions. Le Croissant is his main competitor in Jayanagar.",
+          "EXPLANATION OF PARENT CASELET",
+          "Le Baguette sells bread, croissants and eggless cakes. It has a 30% share in Jayanagar, behind Le Croissant at 40%. Ramnagar is similar to Jayanagar in land area, population, diversity and incomes.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Jagdeep wants the Ramnagar branch to sell only eggless products. Rank the three facts by how directly they support demand in Ramnagar and Le Baguette’s ability to serve that demand.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option B. It starts with Ramnagar’s eggless sales. The fact about traces of egg creates a problem for a fully eggless branch.",
+          "Option C. It includes sales to Ramnagar customers and Le Baguette’s eggless sales mix. Its opening fact about the rival’s market share says little about demand for eggless goods.",
+          "Option D. It includes the local market figure and Le Baguette’s wider eggless sales. It puts the competitor first and leaves out what Ramnagar customers already buy from Jagdeep.",
+          "Option E. It opens with Jagdeep’s sales to Ramnagar customers. The trace-of-egg fact weakens the case for the promise he wants to make.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option A gives 2, 4 and 1. Eggless products already account for a meaningful share of Ramnagar’s bakery sales. Ramnagar customers already buy eggless goods from Le Baguette. Its overall eggless sales show experience with the category, although they are less specific to the new location."
+        ]
+      },
+      {
+        "number": 21,
+        "body": [
+          "From a newspaper, Jagdeep has learnt that Americans use their own ovens to bake ready-to-bake products, sold by some bakeries. This idea is apparently catching up in Indian metros as well.",
+          "Jagdeep wants to try this out in his bakery. He has gathered the following facts:",
+          "1. US bakeries that also sell ready-to-bake products earned higher revenues compared to those that do not.",
+          "2. Around 7% of Jagdeep’s regular customers own baking ovens in their homes.",
+          "3. The sale of baking ovens in India is forecast to increase by 12% every year, for the next three years.",
+          "4. 50% of Jagdeep’s regular customers are fulltime working couples.",
+          "5. In Indian metros, ready-to-bake products give higher profit margins compared to finished products.",
+          "Select the BEST of the following sequences of the above facts, in DESCENDING order of effectiveness, to support Jagdeep."
+        ],
+        "options": [
+          [
+            "2, 3, 5, 1, 4"
+          ],
+          [
+            "3, 2, 1, 4, 5"
+          ],
+          [
+            "1, 5, 3, 2, 4"
+          ],
+          [
+            "2, 5, 1, 3, 4"
+          ],
+          [
+            "3, 4, 5, 1, 2"
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Jagdeep Singh owns Le Baguette. His customers and the bakeries in the two towns are affected by his business decisions. Le Croissant is his main competitor in Jayanagar.",
+          "EXPLANATION OF PARENT CASELET",
+          "Le Baguette sells bread, croissants and eggless cakes. It has a 30% share in Jayanagar, behind Le Croissant at 40%. Ramnagar is similar to Jayanagar in land area, population, diversity and incomes.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Jagdeep wants to try products that customers finish baking at home. Rank the facts by how directly they support a trial at his bakery, starting with whether his customers can use the products.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option B. It recognises the importance of ovens by putting both oven facts near the top. It ranks a national forecast above evidence about Jagdeep’s own customers.",
+          "Option C. It identifies commercial results from elsewhere. It puts US revenues first, which tells Jagdeep less about local feasibility than the oven ownership of his customers.",
+          "Option D. It starts with direct evidence about customers and puts Indian results ahead of US results. It places two examples from other markets above the expected growth in access to ovens in India.",
+          "Option E. It recognises the importance of the oven-sales forecast. It puts working couples second, although their employment tells Jagdeep little about whether they can or want to bake at home.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option A gives 2, 3, 5, 1 and 4. Some existing customers can already bake at home, and oven sales are expected to grow. Indian metro profit margins provide a closer comparison than US sales. The number of working couples says the least about likely demand."
+        ]
+      }
+    ]
+  }
+]
