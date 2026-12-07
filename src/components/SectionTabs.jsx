@@ -1,7 +1,7 @@
 const tabs = [
   { key: 'crucible', label: 'Daily Plan' },
-  { key: 'war-room', label: 'Mock Analytics' },
-  { key: 'focus-beats', label: 'Study Audio' },
+  { key: 'war-room', label: 'Mock Analytics', hidden: true },
+  { key: 'focus-beats', label: 'Study Audio', hidden: true },
   { key: 'reading-amigo', label: 'Reading Amigo' },
   { key: 'anti-brainrot', label: 'Anti Brainrot' },
   { key: 'quants-smurfs', label: 'Quants Smurfs' },
@@ -50,7 +50,7 @@ export default function SectionTabs({ activeTab, onChange }) {
         }
       `}</style>
       
-      {tabs.map((tab) => {
+      {tabs.filter((tab) => !tab.hidden).map((tab) => {
         const isActive = activeTab === tab.key
 
         return (
