@@ -153,16 +153,12 @@
   line-height: 1.25;
   overflow-wrap: anywhere;
 }
-.xam-rc-grid .xam-rc-result {
-  align-self: start;
-  min-height: 28px;
-  padding: 2px 7px;
-  margin: 0 7px 5px;
-  border-radius: 6px;
-  background: #edf2e7;
-  color: var(--xam-green);
-  font-size: .76rem;
-}
+.xam-rc-slider { margin: 0 7px 5px; padding: 3px 7px 0; background: #edf2e7; border-radius: 6px; }
+.xam-rc-slider > div { display: flex; align-items: center; justify-content: space-between; gap: 6px; font-size: .76rem; }
+.xam-rc-slider label { color: var(--xam-muted); }
+.xam-rc-slider output { font-weight: 700; color: var(--xam-green); font-variant-numeric: tabular-nums; }
+.xam-rc-slider input[type=range] { display: block; width: 100%; height: 24px; margin: 0; padding: 0; border: 0; background: transparent; accent-color: var(--xam-green); cursor: pointer; }
+.xam-rc-slider[data-logged=false] input[type=range] { accent-color: var(--xam-muted); }
 .xam-rc-panel .xam-rc-summary { color: var(--xam-green); font-weight: 650; }
 .xam-rc-grid a:hover { background: #edf2e7; }
 .xam-rc-grid a:hover, .xam-cr-list a:hover { text-decoration: underline; }
@@ -210,7 +206,11 @@
 
 .xam-dialog {
   box-sizing: border-box;
-  width: min(460px, calc(100% - 26px));
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(530px, calc(100% - 26px));
+  height: fit-content;
   max-height: calc(100% - 24px);
   padding: clamp(15px, 3vw, 23px);
   border: 1px solid var(--xam-line);
@@ -232,17 +232,17 @@
   color: var(--xam-green);
   font: 650 .85rem/1.3 system-ui, sans-serif;
 }
-.xam-dialog .xam-dialog-primary { color: white; border-color: var(--xam-green); background: var(--xam-green); }
-.xam-dialog .xam-dialog-primary:hover:not(:disabled) { background: #295344; }
-.xam-dialog button:disabled { opacity: .48; }
-.xam-dialog-actions { display: flex; gap: 7px; justify-content: end; margin-top: 15px; }
-.xam-rc-total { display: flex; align-items: center; justify-content: space-between; gap: 6px; flex-wrap: wrap; margin: 15px 0; font-weight: 650; font-size: .88rem; }
-.xam-rc-total select { border: 1px solid var(--xam-line); border-radius: 7px; color: var(--xam-ink); background: white; padding: 6px; font: inherit; }
-.xam-rc-slider { padding: 9px 11px; background: #edf2e7; border-radius: 8px; }
-.xam-rc-slider > div { display: flex; justify-content: space-between; align-items: center; gap: 6px; flex-wrap: wrap; font-size: .88rem; }
-.xam-rc-slider output { font-weight: 700; color: var(--xam-green); }
-.xam-rc-slider input[type=range] { display: block; width: 100%; margin: 3px 0 0; padding: 0; border: 0; background: transparent; accent-color: var(--xam-green); }
-.xam-mirror { width: min(530px, calc(100% - 26px)); }
+.xam-mirror[open] { animation: xam-mirror-enter 240ms ease-out both; }
+.xam-mirror[open]::backdrop { animation: xam-mirror-backdrop 240ms ease-out both; }
+.xam-mirror[data-closing=true], .xam-mirror[data-closing=true]::backdrop {
+  animation: xam-mirror-exit 200ms ease-in both;
+}
+@keyframes xam-mirror-enter {
+  from { opacity: 0; transform: scale(.985); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes xam-mirror-backdrop { from { opacity: 0; } to { opacity: 1; } }
+@keyframes xam-mirror-exit { to { opacity: 0; } }
 .xam-mirror-heading { display: flex; justify-content: space-between; align-items: start; gap: 9px; }
 .xam-mirror-metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin: 12px 0; }
 .xam-mirror-metrics > div { display: flex; flex-direction: column-reverse; background: #edf2e7; border-radius: 7px; padding: 7px; }
@@ -255,6 +255,7 @@
 .xam-mirror[data-auto=true] .xam-mirror-progress { display: block; animation: xam-mirror-countdown 5s linear forwards; }
 @keyframes xam-mirror-countdown { to { transform: scaleX(0); } }
 @media (prefers-reduced-motion: reduce) {
+  .xam-mirror[open], .xam-mirror[open]::backdrop,
   .xam-mirror[data-auto=true] .xam-mirror-progress { animation: none; }
 }
 @media (max-width: 460px) {

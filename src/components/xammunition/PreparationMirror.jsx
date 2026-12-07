@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react'
 import { rcScore, scoreDay } from './practice'
 
 const MIRROR_DURATION = 5000
+const MIRROR_FADE = 200
 const timeLabels = {
   rcPassage: 'XAT RC · per completed passage',
   rcQuestion: 'XAT RC · per question',
@@ -24,8 +25,8 @@ function summaries(exams, crRecords, rcRecords) {
   const crCorrect = crDays.reduce((count, day) => count + day.correct, 0)
   const crWrong = crDays.reduce((count, day) => count + day.wrong, 0)
   const rcDays = Object.values(rcRecords).map(rcScore)
-  const rcCorrect = rcDays.reduce((count, day) => count + day.correct, 0)
-  const rcTotal = rcDays.reduce((count, day) => count + day.total, 0)
+  const rcSum = rcDays.reduce((sum, day) => sum + day.sum, 0)
+  const rcTotal = rcDays.reduce((count, day) => count + day.count, 0)
   const accuracy = (correct, total) => total ? Math.round(correct / total * 100) + '%' : '—'
   const timings = Object.entries(timeLabels).map(([type, label]) => {
     let count = 0
@@ -48,7 +49,7 @@ function summaries(exams, crRecords, rcRecords) {
       ['XAT sessions', exams.length],
       ['Average XAT score', score],
       ['Avg. XAT time per question', average],
-      ['GMAT Club RC accuracy', accuracy(rcCorrect, rcTotal)],
+      ['GMAT Club RC accuracy', rcTotal ? Math.round(rcSum / rcTotal) + '%' : '—'],
       ['GMAT Club CR accuracy', accuracy(crCorrect, crCorrect + crWrong)],
     ],
     timings,
@@ -60,7 +61,7 @@ export default function PreparationMirror({ exams, crRecords, rcRecords }) {
   const button = useRef(null)
   const dialog = useRef(null)
   const timer = useRef(null)
-  const animation = useRef(null)
+  const fadeTimer = useRef(null)
   const { metrics, timings, hasProgress } = summaries(exams, crRecords, rcRecords)
 
   useEffect(() => {
@@ -69,30 +70,24 @@ export default function PreparationMirror({ exams, crRecords, rcRecords }) {
     if (!panel.open) panel.showModal()
     timer.current = window.setTimeout(() => {
       if (!panel.open) return
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !panel.animate) {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
         panel.close()
         return
       }
-      const start = panel.getBoundingClientRect()
-      const end = button.current.getBoundingClientRect()
-      const x = end.left + end.width / 2 - start.left - start.width / 2
-      const y = end.top + end.height / 2 - start.top - start.height / 2
-      animation.current = panel.animate([
-        { transform: 'translate(0, 0) scale(1)', opacity: 1 },
-        { transform: 'translate(' + x + 'px, ' + y + 'px) scale(.15)', opacity: 0 },
-      ], { duration: 260, easing: 'ease-in', fill: 'forwards' })
-      animation.current.finished.then(() => { if (panel.open) panel.close() }, () => {})
+      panel.dataset.closing = 'true'
+      fadeTimer.current = window.setTimeout(() => panel.close(), MIRROR_FADE)
     }, MIRROR_DURATION)
     return () => {
       window.clearTimeout(timer.current)
-      animation.current?.cancel()
+      window.clearTimeout(fadeTimer.current)
     }
   }, [])
 
   function reset() {
     window.clearTimeout(timer.current)
-    animation.current?.cancel()
+    window.clearTimeout(fadeTimer.current)
     delete dialog.current.dataset.auto
+    delete dialog.current.dataset.closing
     button.current.focus({ preventScroll: true })
   }
 

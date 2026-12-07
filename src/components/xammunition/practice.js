@@ -62,9 +62,12 @@ export function scoreDay(responses) {
   }
 }
 
+export function rcPercent(result) {
+  return typeof result === 'number' ? result : result.correct / result.total * 100
+}
+
 export function rcScore(records) {
   const passages = Object.values(records)
-  const correct = passages.reduce((sum, result) => sum + result.correct, 0)
-  const total = passages.reduce((sum, result) => sum + result.total, 0)
-  return { count: passages.length, correct, total, accuracy: total ? Math.round(correct / total * 100) + '%' : '—' }
+  const sum = passages.reduce((total, result) => total + rcPercent(result), 0)
+  return { count: passages.length, sum, accuracy: passages.length ? Math.round(sum / passages.length) + '%' : '—' }
 }
