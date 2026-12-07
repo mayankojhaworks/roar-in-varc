@@ -1,12 +1,9 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { useLocalStorage } from '../../hooks/useLocalStorage'
-import dm2018 from './dm/2018.json'
-import dm2019 from './dm/2019.json'
-import dm2020 from './dm/2020.json'
-import dm2021 from './dm/2021.json'
-
-const papers = { 2018: dm2018, 2019: dm2019, 2020: dm2020, 2021: dm2021 }
+const paperFiles = import.meta.glob('./dm/*.json', { eager: true, import: 'default' })
+const papers = Object.fromEntries(Object.values(paperFiles).map((paper) => [paper[0].year, paper]))
+const years = Object.keys(papers).map(Number).sort((a, b) => b - a)
 const sets = Object.fromEntries(Object.values(papers).flat().map((set) => [set.id, set]))
 const letters = 'ABCDE'
 
@@ -50,7 +47,7 @@ function Paragraphs({ lines }) {
   }
   flush()
   return blocks.map((block, i) => block.rows ? (
-    <div className="xam-dm-table" key={i} tabIndex={0} aria-label="Train timetable">
+    <div className="xam-dm-table" key={i} tabIndex={0} aria-label={block.rows[0][0].startsWith('Train Numbers') ? 'Train timetable' : 'Activity data'}>
       <table>
         <thead><tr>{block.rows[0].map((cell, j) => <th scope="col" key={j}>{cell}</th>)}</tr></thead>
         <tbody>{block.rows.slice(1).map((row, j) => <tr key={j}>{row.map((cell, k) => (
@@ -191,7 +188,7 @@ export function DmReview({ session, onBack }) {
 }
 
 export default function DmPractice({ onComplete }) {
-  const [year, setYear] = useState(2021)
+  const [year, setYear] = useState(years[0])
   const [selected, setSelected] = useState([])
   const [minutes, setMinutes] = useState(0)
   const [saved, setSaved] = useLocalStorage('roar-xammunition-dm-draft-v1', null)
@@ -300,7 +297,7 @@ export default function DmPractice({ onComplete }) {
       </div>}
       <div className="xam-dm-settings">
         <label>Paper <select value={year} onChange={(event) => setYear(Number(event.target.value))}>
-          {Object.keys(papers).reverse().map((value) => <option key={value}>{value}</option>)}
+          {years.map((value) => <option key={value}>{value}</option>)}
         </select></label>
         <label>Timer <select value={minutes} onChange={(event) => setMinutes(Number(event.target.value))}>
           <option value="0">Count up</option>

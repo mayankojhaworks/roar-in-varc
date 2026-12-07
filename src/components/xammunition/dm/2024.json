@@ -1,0 +1,879 @@
+[
+  {
+    "id": "2024-dm-1",
+    "year": 2024,
+    "title": "Set 1. Sharda, Vimla and the Missing Ring",
+    "passage": [
+      "Read the following scenario and answer the THREE questions that follow.",
+      "Mr. Singh lived in a sprawling housing society. He employed two part-time domestic helps, Vimla and Sharda. Vimla was responsible for cleaning and dusting, while Sharda took care of cooking.",
+      "Once Sharda fell ill and consequently took leave for three days. When Sharda returned to work, she learned that Mr. Singh’s gold ring, a gift from his mother, was missing. Suspecting theft, Mr. Singh had terminated Vimla. Mr. Singh asked Sharda to take additional responsibility of cleaning the house, along with an offer to double her salary. Sharda accepted the offer as her previous two jobs were lost due to frequent health-related absences. She was struggling to make ends meet; this offer would go a long way to help her.",
+      "Next day, while cleaning under the dressing table, Sharda found the gold ring. Overjoyed, Mr. Singh expressed his gratitude by presenting Sharda a reward of one thousand rupees! However, he made no mention of reinstating Vimla."
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "body": [
+          "Sharda was contemplating whether she should inform Vimla that she found Mr. Singh’s ring.",
+          "Which of the following considerations will BEST dissuade Sharda in sharing the information about the ring with Vimla?"
+        ],
+        "options": [
+          [
+            "Mr. Singh will probably terminate Sharda if he gets to know that she has revealed this information."
+          ],
+          [
+            "Had Vimla done her job properly, she would have found the ring and avoided this incident."
+          ],
+          [
+            "Vimla already knows she has not stolen anything, so telling her will not give her any new information."
+          ],
+          [
+            "Sharda is not keeping well, and Mr. Singh warned her that her frequent absences could lead to her termination."
+          ],
+          [
+            "Whenever Sharda was absent, Vimla used to help her by taking over her responsibilities."
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Mr. Singh owns the ring and employs the two workers. Vimla was dismissed because he suspected her of theft. Sharda found the ring after taking over Vimla’s cleaning duties. The other workers and employers in the housing society are affected by how such suspicions are handled.",
+          "EXPLANATION OF PARENT CASELET",
+          "Mr. Singh dismissed Vimla when he could not find his ring. Sharda took on the cleaning at double her salary and found the ring under the dressing table. Mr. Singh rewarded her but said nothing about giving Vimla her job back.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Sharda is deciding whether to tell Vimla where the ring was found. The question asks which consideration would give Sharda the strongest reason to keep that information to herself.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "B questions how well Vimla cleaned but gives Sharda little reason to stay silent. C confuses knowing she did not steal with knowing that the ring was found. D concerns Sharda’s absences and applies whether she speaks to Vimla or keeps quiet. E gives her a reason to tell Vimla because Vimla helped her in the past.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "A links the act of telling Vimla to a direct risk. If Mr. Singh hears about it, Sharda could lose a job that has made an important difference to her income."
+        ]
+      },
+      {
+        "number": 2,
+        "body": [
+          "Two months passed, and owing to Sharda’s improved health and dedication, Sharda started working in three more houses. However, Vimla was dismissed from her jobs in two more houses primarily due to the ring incident. News of the discovery of the lost ring had not become public, and Sharda wanted to help Vimla. Sharda is contemplating over possible actions.",
+          "Which of the following actions, by Sharda, will BEST help Vimla?"
+        ],
+        "options": [
+          [
+            "Confront Mr. Singh about concealing the discovery of the lost ring from the housing society residents."
+          ],
+          [
+            "Inform Vimla that the ring has been found and advise her to demand compensation from Mr. Singh for tarnishing her image."
+          ],
+          [
+            "Inform as many domestic helps in the housing society as possible that she has found the ring."
+          ],
+          [
+            "Quit the job at Mr. Singh’s house and ask him to consider offering that job to Vimla."
+          ],
+          [
+            "Divulge to Vimla’s employers in the housing society that she has found the ring."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Mr. Singh owns the ring and employs the two workers. Vimla was dismissed because he suspected her of theft. Sharda found the ring after taking over Vimla’s cleaning duties. The other workers and employers in the housing society are affected by how such suspicions are handled.",
+          "EXPLANATION OF PARENT CASELET",
+          "Mr. Singh dismissed Vimla when he could not find his ring. Sharda took on the cleaning at double her salary and found the ring under the dressing table. Mr. Singh rewarded her but said nothing about giving Vimla her job back.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Two other employers dismissed Vimla because of the ring incident. They have not heard that the ring was found. Sharda wants to help Vimla recover from the damage to her reputation.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A may cause a confrontation without reaching the employers who dismissed Vimla. B can let Vimla pursue compensation, but leaves her employers unaware of what happened to the ring. C spreads the news indirectly and may miss the people who acted on the suspicion. D risks Sharda’s own job and does little to repair Vimla’s reputation with her other employers.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "E reaches the people whose decisions were influenced by the accusation. Sharda can tell them directly what she found, giving them a reason to reconsider how they viewed Vimla and why they dismissed her."
+        ]
+      },
+      {
+        "number": 3,
+        "body": [
+          "The news of the discovery of the lost ring eventually became public. The domestic helps in the society were chagrined by the treatment meted out to Vimla and the fact that the news of the discovery was not made public immediately. They wanted to ensure that they would not get targeted every time if something goes missing.",
+          "Which of the following policy options will BEST minimize the chance of employers suspecting their domestic workers of theft in the future?"
+        ],
+        "options": [
+          [
+            "The domestic workers will undergo a daily search by the security guards when leaving the society."
+          ],
+          [
+            "When a domestic worker is terminated on suspicion of theft without proof, they will have to be paid at least one month’s salary in full."
+          ],
+          [
+            "The current address and contact details of all domestic workers should be submitted to the housing society."
+          ],
+          [
+            "If there is a suspicion of theft, the security guards will first conduct a thorough search of the affected house."
+          ],
+          [
+            "When a domestic worker is terminated on suspicion of theft, the employer will have to publicly apologize if the domestic worker can prove their innocence."
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Mr. Singh owns the ring and employs the two workers. Vimla was dismissed because he suspected her of theft. Sharda found the ring after taking over Vimla’s cleaning duties. The other workers and employers in the housing society are affected by how such suspicions are handled.",
+          "EXPLANATION OF PARENT CASELET",
+          "Mr. Singh dismissed Vimla when he could not find his ring. Sharda took on the cleaning at double her salary and found the ring under the dressing table. Mr. Singh rewarded her but said nothing about giving Vimla her job back.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The workers want to reduce the chance that employers suspect them whenever something goes missing. The question asks about the initial suspicion, before a decision on dismissal.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "B makes dismissal without proof more costly, but applies after suspicion has arisen. C gives the society contact details without answering whether a theft took place. D can help uncover a misplaced item once a problem is reported. E calls for an apology after a dismissal and leaves the worker to prove innocence.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "A is the supplied answer. The reasoning is that regular checks could deter theft and reassure employers before something goes missing. D could also reduce false accusations by finding a misplaced item, but its search begins after an incident is suspected."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2024-dm-2",
+    "year": 2024,
+    "title": "Set 2. Nalini’s Performance Bonus at Symbolis",
+    "passage": [
+      "Read the following scenario and answer the THREE questions that follow.",
+      "In Symbolis, an upcoming medium sized IT services organization, only 1% of the employees were awarded an annual performance bonus. This annual performance bonus was decided by a committee formed of different functional heads. When Ms. Nalini Kattakayam received the annual bonus for the first time in her five years at Symbolis, Ms. Shalini Sampath, a colleague with seven years of tenure at Symbolis, told Nalini that this annual bonus was less a reflection of Nalini’s performance and more a recognition of those who have fostered a strong rapport with the powers that be. Incidentally, Shalini had never received any performance bonus in her tenure at the company."
+    ],
+    "questions": [
+      {
+        "number": 4,
+        "body": [
+          "Shalini’s comments deeply hurt Nalini, especially since she had always considered Shalini to be a close friend. Nalini felt like declining the bonus, given her respect for and relationship with Shalini.",
+          "Which of the following reasons, if true, will BEST dissuade Nalini from declining the bonus?"
+        ],
+        "options": [
+          [
+            "Shalini, good at heart, is known for making insensitive comments."
+          ],
+          [
+            "Shalini is known for confronting her boss whenever they changed deadlines."
+          ],
+          [
+            "In her close group, Nalini is the first person to receive the bonus."
+          ],
+          [
+            "Very few people, who are not considered loyal, receive the bonus."
+          ],
+          [
+            "Shalini’s irreverent comment about her previous boss pushed her out of that team."
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Nalini received the bonus. Shalini, her friend and colleague, questioned why she received it. A committee of functional heads decides who receives the bonus. Nalini’s teammates are also affected by how the disagreement plays out at work.",
+          "EXPLANATION OF PARENT CASELET",
+          "Symbolis gives an annual bonus to only 1% of employees. Nalini received it for the first time after five years. Shalini, who had never received it, suggested that good relations with senior people mattered more than Nalini’s performance.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Nalini is hurt because she values Shalini’s opinion and is considering refusing the bonus. The question asks which fact would give her the strongest reason to reconsider that decision.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "B concerns Shalini’s response to a boss changing deadlines. C describes how rare the bonus is in Nalini’s group without explaining Shalini’s comment. D could reinforce the idea that loyalty affects awards. E describes one past incident with a boss without showing how Shalini usually speaks to people she cares about.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "A gives Nalini a reason to take the remark less personally. If Shalini often makes insensitive comments despite meaning well, Nalini has less reason to turn down the bonus solely because of what her friend said."
+        ]
+      },
+      {
+        "number": 5,
+        "body": [
+          "Since receiving the performance bonus, Nalini noticed a change in how her teammates behaved with her; they appeared indifferent towards her. Although there were no major issues, Nalini could not help but sense that her teammates began to perceive her as having a closer relationship with the top brass, following her recent accomplishment. Nalini assumed that her teammates might be influenced by Shalini; consequently, they seemed to be avoiding informal interactions with her.",
+          "As Nalini had to rely on the support of her teammates, what could Nalini BEST do to normalize her relationship with them?"
+        ],
+        "options": [
+          [
+            "Do nothing in the hope that things will normalize in time."
+          ],
+          [
+            "Confront Shalini and ask her to stop spreading rumors."
+          ],
+          [
+            "Invite her teammates for dinner on a weekend."
+          ],
+          [
+            "Start saying negative things about their bosses to her teammates."
+          ],
+          [
+            "Talk to her teammates regarding their indifference towards her."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Nalini received the bonus. Shalini, her friend and colleague, questioned why she received it. A committee of functional heads decides who receives the bonus. Nalini’s teammates are also affected by how the disagreement plays out at work.",
+          "EXPLANATION OF PARENT CASELET",
+          "Symbolis gives an annual bonus to only 1% of employees. Nalini received it for the first time after five years. Shalini, who had never received it, suggested that good relations with senior people mattered more than Nalini’s performance.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Nalini senses that her teammates are becoming distant. She suspects Shalini influenced them but does not know what they think. She needs their support at work.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A leaves any misunderstanding unresolved. B treats Nalini’s suspicion about Shalini as established without speaking to the team. C creates a social occasion but may leave the cause of the distance unanswered. D criticises the bosses and could make working relationships worse.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "E gives Nalini a chance to hear her teammates’ views and explain her own. A direct discussion can clear up what has changed and help them return to a workable relationship."
+        ]
+      },
+      {
+        "number": 6,
+        "body": [
+          "A significant project recently arrived at Symbolis, and Nalini was chosen to spearhead it. She was given the autonomy to create her own team to collaborate and drive this project to success. Nalini wanted to build a team where each of the team members worked with great comradery. As Shalini had previous experience of working with the client, Nalini offered her to join the team. However, Shalini expressed her willingness to work on the project only on the condition that she would be appointed as a team leader.",
+          "Nalini was aware that the client was very difficult to work with. Of the three previous projects with the client, only the one, where Shalini was a team member, was successfully completed.",
+          "What should be the BEST course of action for Nalini regarding the inclusion of Shalini in the team?"
+        ],
+        "options": [
+          [
+            "Form a team without Shalini and inform her boss about Shalini’s demand."
+          ],
+          [
+            "Ask Shalini to reconsider as this project can be important to both of them."
+          ],
+          [
+            "Tell her boss that Shalini should lead the team as she has worked with the client before."
+          ],
+          [
+            "Complain about Shalini’s attitude to the human resource manager."
+          ],
+          [
+            "Request her boss to order Shalini to join the team."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Nalini received the bonus. Shalini, her friend and colleague, questioned why she received it. A committee of functional heads decides who receives the bonus. Nalini’s teammates are also affected by how the disagreement plays out at work.",
+          "EXPLANATION OF PARENT CASELET",
+          "Symbolis gives an annual bonus to only 1% of employees. Nalini received it for the first time after five years. Shalini, who had never received it, suggested that good relations with senior people mattered more than Nalini’s performance.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Shalini has experience with a difficult client and worked on the only previous project with that client that succeeded. She will join only if she gets to lead. Nalini has to decide how to respond to that condition.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A excludes someone with relevant experience before trying to reach an agreement. C gives up the leadership Nalini was assigned. D escalates the disagreement to HR prematurely. E could get Shalini onto the team without securing her willingness to work with it.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "B lets Nalini explain why the project matters to both of them and ask Shalini to reconsider. That leaves room for Shalini to bring her experience to the project while Nalini keeps the leadership responsibility she was given."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2024-dm-3",
+    "year": 2024,
+    "title": "Set 3. Raman’s Responsibilities at Flying Groceries",
+    "passage": [
+      "Read the following scenario and answer the THREE questions that follow.",
+      "Raman had been working tirelessly as a Project Manager in the IT department of Flying Groceries, a renowned app-based supply chain company, for the past three years. Having graduated from a top-tier engineering college, he dived straight into the corporate world, managing projects with great zeal that inspired his seniors.",
+      "At the end of his first year with Flying Groceries, impressed with his hard work, Raman’s boss, Suraj, the founder-CEO of Flying Groceries, fast-tracked his promotion and made him Delivery Manager responsible for multiple projects of a vertical. Suraj also promised Raman the position of Chief Operation Officer in the fifth year of his tenure.",
+      "In search of a greater career trajectory, Raman pursued entrance exams for business schools. His efforts bore fruits as he secured a place in the country’s best business school, known for a strong alumni base, stellar placement records and demanding academic requirements.",
+      "Raman was delighted; he had three months to join the business school. Flying Groceries demanded that any employee who wished to leave the organization should give at least a month’s notice. Raman decided to continue working and enriching his work experience, which will be beneficial when applying to companies after graduating from the business school. Therefore, he decided not to share the news of the offer with anyone else for the time being."
+    ],
+    "questions": [
+      {
+        "number": 7,
+        "body": [
+          "Flying Groceries was planning to implement a much-needed update to enhance the functionality and user experience of their app. According to Suraj, the update was expected to take at least six months to complete. Suraj wanted Raman to lead this project because his leadership was critical for the project’s success. However, Raman knew that he would be there only for three months; he was not sure whether he should accept the project.",
+          "Which of the following information, if true, will BEST assist Raman in accepting the role of leading the project?"
+        ],
+        "options": [
+          [
+            "During his time with Flying Groceries, Raman finished some projects ahead of schedule."
+          ],
+          [
+            "Raman could requisition more human resources to his team for the next three months."
+          ],
+          [
+            "Suraj might advise against the update if he got to know that Raman was leaving soon."
+          ],
+          [
+            "The last two projects Raman led were successfully completed by his subordinates during his exams."
+          ],
+          [
+            "Raman had previously taken many projects home, and the business school would have no classes during the weekends."
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Raman is a Delivery Manager at Flying Groceries and has been admitted to a business school. Suraj is the founder-CEO and Raman’s boss. Raman’s team depends on decisions about project leadership, and HR can help with employment records.",
+          "EXPLANATION OF PARENT CASELET",
+          "Suraj promoted Raman quickly and promised him a senior role in his fifth year. Raman plans to leave for business school in three months but has kept the news private for now. The company requires at least a month’s notice.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Suraj wants Raman to lead an update expected to take at least six months. Raman will leave in three months. He needs a reason to believe the work can continue after his departure.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A shows that Raman sometimes finishes early, but says little about whether this project can be completed in half the expected time. B adds staff temporarily without establishing that staffing is what limits the schedule. C suggests the company may abandon the update. E relies on Raman continuing to work after leaving to attend a demanding programme.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "D gives Raman a concrete reason to trust a handover. His subordinates successfully finished two projects while he was away for exams, so there is evidence that the team can carry work forward without him."
+        ]
+      },
+      {
+        "number": 8,
+        "body": [
+          "After a couple of months, Raman resigned. Suraj was shocked by Raman’s resignation and asked him to reconsider his decision. When Raman expressed his inability to continue, Suraj felt betrayed. This led to a series of heated arguments between them, and they swore to never work together again.",
+          "Raman joined the business school; however, he soon realized that that summer internship placements were approaching. Consequently, he would require verification of his responsibilities from Flying Groceries.",
+          "Which of the following actions is the MOST appropriate for Raman to obtain his verification?"
+        ],
+        "options": [
+          [
+            "Raman should write a sincere and professional apology letter, expressing regret for the argument Raman had with Suraj."
+          ],
+          [
+            "Raman should write an email to Suraj, emphasizing Raman’s roles and responsibilities, and request him to approve them."
+          ],
+          [
+            "Raman should contact the HR representative to facilitate the verification of Raman’s responsibilities."
+          ],
+          [
+            "Raman should reach out to a mutual acquaintance within the company and ask her to intervene."
+          ],
+          [
+            "Raman should re-establish communication with Suraj through social media platforms like Facebook and persuade him there."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Raman is a Delivery Manager at Flying Groceries and has been admitted to a business school. Suraj is the founder-CEO and Raman’s boss. Raman’s team depends on decisions about project leadership, and HR can help with employment records.",
+          "EXPLANATION OF PARENT CASELET",
+          "Suraj promoted Raman quickly and promised him a senior role in his fifth year. Raman plans to leave for business school in three months but has kept the news private for now. The company requires at least a month’s notice.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Raman and Suraj parted after a heated argument. Raman now needs formal verification of his work responsibilities for the business school’s internship process.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A may help repair the relationship but does not request verification. B asks Suraj directly and could leave the request caught up in the disagreement. D relies on a colleague who may have no authority over verification. E uses a personal channel for an official request.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "C takes the request to HR, which can help obtain verification through the company’s process. It avoids making the first step depend on a personal exchange with Suraj."
+        ]
+      },
+      {
+        "number": 9,
+        "body": [
+          "Raman received a verification letter from Flying Groceries outlining his basic job responsibilities during his tenure there. However, Raman required a document to substantiate the additional responsibilities he undertook at Flying Groceries by going beyond his call of duty. Sadly, he did not have any documentation of such additional responsibilities.",
+          "Which of the following options will BEST help substantiate the additional responsibilities Raman undertook?"
+        ],
+        "options": [
+          [
+            "Raman should create documentation, detailing quantifiable metrics and results about his extra work based on his memory."
+          ],
+          [
+            "Raman should collect testimonials on his additional responsibilities from his ex-teammates at Flying Groceries."
+          ],
+          [
+            "Raman should write a public post on social media, appealing to Suraj, mentioning the challenges he faced while taking additional responsibilities, and how he overcame them."
+          ],
+          [
+            "Raman should call Suraj and explain that he will not be able to get a consulting or an operations job without verification."
+          ],
+          [
+            "Raman should reach out to the recently recruited Chief Supply Chain officer at Flying Groceries to highlight the additional work he contributed to facilitate the officer’s tasks."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Raman is a Delivery Manager at Flying Groceries and has been admitted to a business school. Suraj is the founder-CEO and Raman’s boss. Raman’s team depends on decisions about project leadership, and HR can help with employment records.",
+          "EXPLANATION OF PARENT CASELET",
+          "Suraj promoted Raman quickly and promised him a senior role in his fifth year. Raman plans to leave for business school in three months but has kept the news private for now. The company requires at least a month’s notice.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The verification letter covers Raman’s basic duties only. He needs supporting evidence of extra work that he carried out without keeping separate documentation.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A relies on Raman’s own memory and claims. C makes those claims public without adding independent support. D tells Suraj why verification matters without providing evidence of the work. E approaches someone who joined recently and may have limited knowledge of Raman’s responsibilities.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "B gives Raman accounts from former colleagues who saw the work. Their testimony can support specific claims about what he did beyond his formal role."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2024-dm-4",
+    "year": 2024,
+    "title": "Set 4. Prabhu’s Taxi Service in Kasta",
+    "passage": [
+      "Read the following scenario and answer the THREE questions that follow.",
+      "Kasta, a small industrial town hosted a steel plant and its associated ancillary companies. Most of its residents were steel plant employees from different states of the country. While the town offered employment opportunities, it lacked an airport. For those wanting to fly, the nearest airport was in Michaelganj, 100 kms from Kasta. To reach the airport, people rented taxi services available at Kasta, and Prabhu was one such taxi-service provider.",
+      "Prabhu’s rates were reasonable — a trip to airport cost Rs. 2200, but for a round trip, the fare was Rs. 3000. Yet, it was not just the affordability that made him popular, his reputation for punctuality and reliability was unmatched. When it came to ensuring the safety of women travelling alone, he would always be the first choice. Such was his trustworthiness that even the steel plant would solicit his services when expecting solo female visitors. Moreover, whenever residents encountered issues with their personal cars, they would turn to Prabhu for help.",
+      "However, the world shifted when the COVID-19 pandemic struck. Travel restrictions and safety concerns limited Prabhu’s trips to Michaelganj for over a year and a half. Financial strain followed, with accumulating interest on his home loan. He was weighed down by debt, but things improved once COVID-19 travel restrictions were lifted. Having faced financial hardships during COVID-19, he sought to offset his losses by raising the fare. Yet, he was aware of the stiff competition in town, where many others offered services at a similar fare as his."
+    ],
+    "questions": [
+      {
+        "number": 10,
+        "body": [
+          "Prabhu decided to increase the taxi fare for all future trips. He planned to charge Rs. 3000 for a one-way trip to the airport, and Rs. 1000 more for a round trip.",
+          "Which of the following facts will BEST help Prabhu’s regular customers in accepting the increase in fare?"
+        ],
+        "options": [
+          [
+            "Because, the cost of living has gone up in Kasta."
+          ],
+          [
+            "Because, Prabhu is punctual and reliable."
+          ],
+          [
+            "Because, Prabhu is facing financial hardships."
+          ],
+          [
+            "Because, Prabhu offers repair services to residents’ car-related issues."
+          ],
+          [
+            "Because, Prabhu serves many top officials of the steel plant."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Prabhu runs a taxi service. Kasta residents and the steel plant use it for airport trips. Other drivers compete for the same passengers.",
+          "EXPLANATION OF PARENT CASELET",
+          "Kasta is 100 kilometres from the nearest airport. Prabhu built his business on reasonable fares, punctuality and reliability. The pandemic cut bookings and left him under financial pressure. He wants to raise fares while competing with other drivers.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Prabhu wants regular customers to accept higher fares. The strongest reason is one that shows what those customers get in return for paying more.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A may explain a general rise in costs, and C explains Prabhu’s own need for more income. Neither gives customers a reason to choose his service at the higher price. D concerns help with their personal cars. E says who uses the taxi but gives less direct information about the ride itself.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "B points to punctuality and reliability, qualities that already made his service popular. A customer who needs to reach the airport on time has a reason to pay more for a driver they trust to show up."
+        ]
+      },
+      {
+        "number": 11,
+        "body": [
+          "After Prabhu increased his charges by 30%, the revenue flow was promising in the beginning, especially from the steel plant’s official trips. After a few months, he noticed a dip in private bookings. On exploring further, Prabhu realized that while women travelling solo still preferred Prabhu’s service, some of his regular customers were choosing his competitors when travelling as a family. However, he knew that his competitors, while charging lower than him, were still tardy and sometimes cancelled at the last minute.",
+          "Which of the following options will BEST help Prabhu to retain his revenue flow?"
+        ],
+        "options": [
+          [
+            "Revert the pricing of services to its prior rate."
+          ],
+          [
+            "Give 50% discount for personal trips."
+          ],
+          [
+            "Stick to his current increased charges."
+          ],
+          [
+            "Charge a premium when women travel solo."
+          ],
+          [
+            "Charge a premium for the steel plant’s official trips."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Prabhu runs a taxi service. Kasta residents and the steel plant use it for airport trips. Other drivers compete for the same passengers.",
+          "EXPLANATION OF PARENT CASELET",
+          "Kasta is 100 kilometres from the nearest airport. Prabhu built his business on reasonable fares, punctuality and reliability. The pandemic cut bookings and left him under financial pressure. He wants to raise fares while competing with other drivers.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Private family bookings have declined after the increase, but women travelling alone still book with Prabhu. Official trips have been an important source of revenue, and cheaper drivers are still less dependable.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A lowers the amount earned on every booking without assurance that the lost customers will return. B cuts private fares even more sharply. D and E add charges for customers whose bookings already help support the business, which could drive some of them away.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "C keeps the higher earnings per trip while protecting existing bookings from another increase. Prabhu’s reliability may still win back some families if they find the cheaper services less dependable."
+        ]
+      },
+      {
+        "number": 12,
+        "body": [
+          "Saroj, the new Chief Financial Officer (CFO) at the steel plant, used the services of Manoj when he first travelled from the Michaelganj airport to the plant. Manoj was a rival of Prabhu in the taxi service business at Kasta. Manoj, upon learning that Saroj would be responsible for hiring taxi services for the steel plant, charged Saroj only Rs. 1500 for that trip. Further, he assured Saroj to charge the same for a one way-trip and additional Rs. 500 for a round trip to the airport.",
+          "Upon realizing that the plant utilized Prabhu’s services for all official trips to the airport, Saroj contacted Prabhu to discuss the rates offered by Manoj and inquired why the plant should continue using his service when Manoj provided the same at a lower price. Prabhu realized that Manoj charged an extremely low price just to push Prabhu out of his business in the Steel Plant.",
+          "Which of the following reasons given by Prabhu will BEST help his cause?"
+        ],
+        "options": [
+          [
+            "Prabhu should warn Saroj that Manoj’s offer is not sustainable."
+          ],
+          [
+            "Prabhu should request Saroj to talk to a few of his colleagues before taking any decision."
+          ],
+          [
+            "Prabhu should introduce Saroj to Ms. Nidhi Tawde, his regular customer."
+          ],
+          [
+            "Prabhu should offer to lower his price to the one offered by Manoj, exclusively for the steel plant."
+          ],
+          [
+            "Prabhu should tell Saroj that Manoj is unreliable and tardy, and women are unsafe with him."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Prabhu runs a taxi service. Kasta residents and the steel plant use it for airport trips. Other drivers compete for the same passengers.",
+          "EXPLANATION OF PARENT CASELET",
+          "Kasta is 100 kilometres from the nearest airport. Prabhu built his business on reasonable fares, punctuality and reliability. The pandemic cut bookings and left him under financial pressure. He wants to raise fares while competing with other drivers.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Saroj, the new CFO, has received a much lower quote from Manoj. Prabhu needs to show why the plant might still prefer his service at a higher price.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A questions whether the lower price can last but says little about the service the plant will receive. C offers a reference chosen by Prabhu whom Saroj may not know. D keeps the client only by matching a price Prabhu considers very low. E relies on accusations from a direct competitor.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "B lets Saroj ask his own colleagues about their experience on official trips. Their accounts give him a way to assess Prabhu’s reliability before comparing it with the lower fare."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2024-dm-5",
+    "year": 2024,
+    "title": "Set 5. Vineeta’s SUV Purchase",
+    "passage": [
+      "Read the following scenario and answer the THREE questions that follow.",
+      "Ms. Vineeta Lama, a respected figure in the small town of Jampur, found herself stranded on the road, once again, when her old small hatchback car broke down. Finding herself alone on the deserted road with no one to help, Vineeta, in desperation called Shyam Saigal, the General Manager of Balaji Motors − the only dealership in Jampur that sells Diplomatico cars, the brand that Vineeta drives. Vineeta knew Shyam from her frequent visits for getting her hatchback car serviced. Surprisingly, he arrived within fifteen minutes, accompanied by a mechanic from his dealership. Further, he arranged for the vehicle to be towed and kindly offered Vineeta a ride home. On the way back, he advised Vineeta to exchange her old car with a new Sports Utility Vehicle (SUV) on a good discount from his dealership. He assured her that he would add several additional services to ensure her SUV remained in excellent condition for many years ahead."
+    ],
+    "questions": [
+      {
+        "number": 13,
+        "body": [
+          "Due to her old car’s frequent breakdowns, Vineeta decided it was a time to replace it. She was afraid whether buying a Diplomatico SUV from Balaji Motors, as suggested by Shyam, will be a right decision for her.",
+          "Which of the following pieces of additional information will help her the MOST in taking the right decision?"
+        ],
+        "options": [
+          [
+            "She has no idea which SUV to choose, and she feels that all SUVs are the same."
+          ],
+          [
+            "Her brother, an SUV enthusiast, staying in a metro city, has advised her to stay away from Diplomatico Cars."
+          ],
+          [
+            "In Jampur, SUVs have a 6-month waiting period; however, one red-coloured Diplomatico SUV, not her favourite colour, is available at Balaji Motors."
+          ],
+          [
+            "Jampur, being an old city with congested roads, has a parking problem in many areas."
+          ],
+          [
+            "A new dealership of Panther Motors, the highest selling car brand in the country, is about to come to the town soon."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Vineeta is the car buyer. Shyam manages Balaji Motors, the only Diplomatico dealership in Jampur. The dealership and its staff are involved in the sale and after-sales service.",
+          "EXPLANATION OF PARENT CASELET",
+          "Vineeta’s old car keeps breaking down. When it leaves her stranded, Shyam arranges help and suggests exchanging it for a new Diplomatico SUV. He offers a discount and extra services from his dealership.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Vineeta has decided to replace her car. She wants information that helps her judge Shyam’s specific recommendation to buy a Diplomatico SUV from Balaji Motors.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A restates her uncertainty. C is about waiting time and colour. D raises a concern about using SUVs generally in the town. E opens up another possible seller but offers no comparison with the Diplomatico SUV.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "B gives Vineeta advice about the exact brand Shyam is recommending, from someone she trusts who knows SUVs. It gives her a reason to ask what problems her brother sees and consider other models before committing."
+        ]
+      },
+      {
+        "number": 14,
+        "body": [
+          "Shyam’s satisfaction from meeting the month’s quota for selling SUVs turned to dismay when one of his young executives nervously told him that he mistakenly punched an extended warranty for free to Vineeta’s purchase contract earlier that morning. This could not be reversed from the company’s system and meant a loss of Rs. 19,000 for the dealership. The executive was very sorry and was ready to take accountability. However, the amount was too large to be borne by the executive.",
+          "Shyam was not concerned about placing accountability, but rather the recovery of the loss. He was unsure whether he should ask Vineeta for the money.",
+          "The following pieces of information are available to Shyam:",
+          "A. Shyam is aware that Vineeta is very happy with the deal he gave her for the car.",
+          "B. Shyam feels that Diplomatico’s software system is complicated for new employees, which might have also played a role in the error.",
+          "C. Vineeta has a wide network and can connect Shyam with many potential customers.",
+          "D. Vineeta’s brother, a car enthusiast, has enough knowledge of how car dealers operate.",
+          "E. Shyam feels that if he maintains the current sales volume, he might be able to persuade Diplomatico to write off the amount (Rs. 19,000).",
+          "Which of the following combinations, of the above pieces of information, will MOST likely stop Shyam from trying to recover the money from Vineeta?"
+        ],
+        "options": [
+          [
+            "A & B"
+          ],
+          [
+            "A & D"
+          ],
+          [
+            "C & D"
+          ],
+          [
+            "C & E"
+          ],
+          [
+            "B & E"
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Vineeta is the car buyer. Shyam manages Balaji Motors, the only Diplomatico dealership in Jampur. The dealership and its staff are involved in the sale and after-sales service.",
+          "EXPLANATION OF PARENT CASELET",
+          "Vineeta’s old car keeps breaking down. When it leaves her stranded, Shyam arranges help and suggests exchanging it for a new Diplomatico SUV. He offers a discount and extra services from his dealership.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "An employee added a free warranty by mistake. Shyam cannot reverse the entry and wants to recover the Rs. 19,000 loss. The question asks which two facts most discourage him from asking Vineeta for the money.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A combines Vineeta’s satisfaction with a possible cause of the error. B combines her satisfaction with her brother’s knowledge of dealerships. C recognises the value of her network but gives no alternative way to absorb the cost. E gives a possible write-off but pairs it with a fact that only explains the mistake.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "D combines statements C and E. Asking Vineeta for payment could harm a relationship that may bring in new customers. A possible write-off from Diplomatico gives Shyam another way to address the loss."
+        ]
+      },
+      {
+        "number": 15,
+        "body": [
+          "Three months passed. While returning from a friend’s house, Vineeta’s new SUV was hit by another car. Fortunately, she was not injured, but the SUV was badly damaged. Surprisingly, when Vineeta took the car for repairs to Balaji Motors, she was told that the repairs would not cost her anything as the extended warranty on her car covered such accidents. Vineeta could not recall purchasing such a warranty; hence, she contacted Shyam. Shyam informed her that the extended warranty was mistakenly punched into her contract by an executive. As this mistake could not be reversed due to the company’s rigid policies, Shyam bore the cost of Rs. 19,000. He further added that Vineeta should consider it a gift from Balaji Motors for purchasing the highest-priced Diplomatico SUV.",
+          "As Vineeta rode back home, she wondered if she should pay Rs. 19,000 to Shyam since the extended warranty came to her aid that day.",
+          "Which of the following is the MOST compelling rationale for Vineeta to justify not paying Rs. 19,000 to Shyam?"
+        ],
+        "options": [
+          [
+            "She paid more for the Diplomatico SUV, compared to the price of a similar SUV from Panther."
+          ],
+          [
+            "She is aware that for expensive SUVs like hers, dealers often offer free extended warranty."
+          ],
+          [
+            "The mistake happened three months back and is water under the bridge now."
+          ],
+          [
+            "Had the accident not happened, she would not have been aware of the warranty."
+          ],
+          [
+            "Shyam would have come back to her if he had needed the money."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Vineeta is the car buyer. Shyam manages Balaji Motors, the only Diplomatico dealership in Jampur. The dealership and its staff are involved in the sale and after-sales service.",
+          "EXPLANATION OF PARENT CASELET",
+          "Vineeta’s old car keeps breaking down. When it leaves her stranded, Shyam arranges help and suggests exchanging it for a new Diplomatico SUV. He offers a discount and extra services from his dealership.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The warranty covered repairs after an accident. Shyam says the dealership will treat it as a gift. Vineeta wants to know which reason most strongly supports accepting that benefit without paying him back.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A compares the prices of two cars without showing what benefits a dealer usually includes. C says the mistake happened months ago. D says she would not have discovered it without the accident. E relies on whether Shyam would have asked for the money.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "B gives a reason connected to the deal itself. If dealers often include free extended warranties with expensive SUVs, Vineeta can reasonably accept this warranty as a benefit the dealership might have offered on that purchase."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2024-dm-6",
+    "year": 2024,
+    "title": "Set 6. Admissions and Placements at ABC Business School",
+    "passage": [
+      "Read the following scenario and answer the THREE questions that follow.",
+      "ABC Business School was a school with a difference. Regarded as one of the top business schools in western India, but relatively unknown beyond that, the school catered to smaller organizations seeking to hire students for sales and marketing positions, with occasional openings in HR roles. These students were open to secure job opportunities, even if they offered relatively lower salaries. The organizations, that recruited from ABC, did not really care for the talent, but appreciated the students' ability to follow orders without questioning them. The school’s strength laid in its alumni, who consistently returned to the institution for recruitment, thereby ensuring the school’s continued existence. Given the placement record, the school attracted a specific segment of business school aspirants, who wanted a solid job but were not excited about learning."
+    ],
+    "questions": [
+      {
+        "number": 16,
+        "body": [
+          "Recently, some alumni of ABC threatened that their children should be given preference in admissions, or they would withdraw as recruiters. The director was, however, hesitant about allowing alumni to interfere in running the school because the fairness of the admissions process had earned ABC high respect within the corporate world that recruited from the school.",
+          "Which of the following reasons, if true, will BEST help the director NOT to worry about pandering to those alumni?"
+        ],
+        "options": [
+          [
+            "The alumni were the reason that ABC was able to attract corporates."
+          ],
+          [
+            "Some of the alumni were regularly teaching as guest faculty in the school."
+          ],
+          [
+            "The alumni depend upon ABC’s success to enhance their employability."
+          ],
+          [
+            "No business school, in the region, has allowed alumni any say in managing the operations."
+          ],
+          [
+            "ABC has not entertained any requests from the alumni till date."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The director manages ABC Business School. Alumni bring recruiters back to the school. Faculty teach the students, and students choose ABC largely for its job opportunities. The recruiters value graduates who fit the roles they offer.",
+          "EXPLANATION OF PARENT CASELET",
+          "ABC’s placement record depends heavily on alumni who return to recruit. The school serves a niche of mainly smaller employers and attracts students who value a secure job. Its decisions need to account for how this relationship works.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Some alumni threaten to stop recruiting unless the school favours their children. The director wants to maintain fair admissions without giving in to that threat.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A makes the threat more serious by showing the school’s dependence on alumni. B concerns guest teaching and says little about recruitment leverage. D shows what other schools do. E describes ABC’s past practice. Neither of the last two explains why the alumni would hesitate to follow through.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "C shows that the alumni also gain from ABC’s continued success. If the school’s standing helps their own career prospects, they have a reason to support it even if the director refuses preferential admissions."
+        ]
+      },
+      {
+        "number": 17,
+        "body": [
+          "Across the country, business schools were ranked by popular magazines. A few business schools in the same region were applying for rankings, hoping that rankings will affect their visibility among corporate houses and recruiters. To achieve a good rank, ABC faculty members, who have primarily focused on teaching thus far, would need to actively engage in research and consulting activities. The director was aware that asking the faculty to switch to research and consulting would not be easy.",
+          "Which of the following facts will BEST help the director not to worry about applying for rankings?"
+        ],
+        "options": [
+          [
+            "The alumni do not follow research publications in general."
+          ],
+          [
+            "The alumni do not care for the teachers, or classes, in general."
+          ],
+          [
+            "The alumni are aware that ABC offers a retainable talent pool."
+          ],
+          [
+            "ABC’s placements in the previous year were completed in 4 days."
+          ],
+          [
+            "ABC could never break into the top 40 ranks in the country when it applied earlier."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The director manages ABC Business School. Alumni bring recruiters back to the school. Faculty teach the students, and students choose ABC largely for its job opportunities. The recruiters value graduates who fit the roles they offer.",
+          "EXPLANATION OF PARENT CASELET",
+          "ABC’s placement record depends heavily on alumni who return to recruit. The school serves a niche of mainly smaller employers and attracts students who value a secure job. Its decisions need to account for how this relationship works.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Other schools are applying for rankings to attract recruiters. ABC would need its teaching-focused faculty to take on more research and consulting. The director needs a reason to feel comfortable staying out of the rankings exercise.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A and B describe what alumni do not follow or value but give no positive reason for them to keep recruiting at ABC. D shows that one placement round was quick without explaining what draws recruiters back. E shows ABC’s previous ranking performance without showing that it can maintain visibility with recruiters.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "C gives a reason for alumni to come back regardless of a ranking. They already know ABC offers graduates who are likely to stay with the employers that hire them. That makes ABC valuable to its existing recruiters."
+        ]
+      },
+      {
+        "number": 18,
+        "body": [
+          "A few faculty members complained to the director regarding the lack of attendance and seriousness among many students during classes and exams. The director knew that this had been the case for decades but became more rampant in the last few years. He was also aware that the classes were mostly rituals, conducted to tell the world that ABC believed in education and had little bearing on placements. However, he believed that students must be told to attend classes and take exams with serious attitude.",
+          "Which of the following announcements by the director will BEST ensure that faculty stop complaining about student attendance?"
+        ],
+        "options": [
+          [
+            "Students, who attend every class, should be given “thank you” notes from the director."
+          ],
+          [
+            "Students should be asked to pay a monetary penalty for missing classes."
+          ],
+          [
+            "Faculty members, who make classes very engaging, should be felicitated during the convocation."
+          ],
+          [
+            "Only students, with at least 85 percent class attendance, will participate in placements."
+          ],
+          [
+            "Students should be rewarded for contributing to in-class discussions and learning."
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The director manages ABC Business School. Alumni bring recruiters back to the school. Faculty teach the students, and students choose ABC largely for its job opportunities. The recruiters value graduates who fit the roles they offer.",
+          "EXPLANATION OF PARENT CASELET",
+          "ABC’s placement record depends heavily on alumni who return to recruit. The school serves a niche of mainly smaller employers and attracts students who value a secure job. Its decisions need to account for how this relationship works.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Faculty have complained about poor attendance. The director wants an announcement that will make students attend, even though many of them see placements as their main priority.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A offers recognition that may carry little weight with students who are skipping classes. B imposes a cost but does not connect attendance to what students most want. C rewards faculty, so its effect on attendance is indirect. E rewards participation but does not give absent students a strong reason to come to class regularly.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "D makes at least 85 percent attendance a condition for taking part in placements. It ties attendance to a goal that matters to the students, giving them a concrete reason to attend consistently."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2024-dm-7",
+    "year": 2024,
+    "title": "Set 7. Pipeline Safety at DeepSea",
+    "passage": [
+      "Read the following scenario and answer the THREE questions that follow.",
+      "DeepSea is a natural gas extraction company that retrieves natural gas from rock formations beneath the seabed. This gas is then transported through its extensive pipeline network to a bottling plant, located at the sea surface, for processing. The gas in rock formations is pressurized, enabling it to flow to the surface and reach the bottling plant. Yet, excessive pressure can cause bursts in the pipeline, leading to uncontrolled gas release, known as blowout. A blowout carries a staggering cost, encompassing not only environmental damage but also reputation loss and financial losses totaling crores of rupees. Additionally, the impacted section of the pipeline requires a complete replacement.",
+      "Industry safety regulations divide the pipeline network into three levels: Level 3 is the part under the seabed, Level 2 is the part above the seabed but in the deep sea, while Level 1 is near the surface. The safety regulations require multiple blowout preventer valves, from now on simply referred to as valves, to be placed at the three different levels of the pipeline network. The valves are normally kept closed, but when the pressure in any part of the pipeline rises beyond a critical level, nearby valves are opened remotely to release the pressure in a controlled manner to prevent blowout. The number of valves across the pipeline helps localize the pressure release, with a greater number of valves providing a backup mechanism, helping in improving pressure localization in case of a blowout. Given that the valves themselves can occasionally malfunction and not release the pressure when needed, using a higher number of valves ensures that a malfunctioning valve can seek the safety of a nearby functioning valve.",
+      "A valve can malfunction in two ways: it may fail to release pressure when needed, as previously mentioned, or it can leak gas during regular operation, resulting in unwanted losses. When a valve malfunctions, it necessitates manual replacement.",
+      "In the DeepSea Network, 30% of the valves are located at Level 3, which is the deepest level. The remaining valves are evenly distributed between the top two levels. These valves are critical to ensuring safety and are exclusively supplied by GoValve, a highly specialized manufacturer that holds a monopoly in the country’s market."
+    ],
+    "questions": [
+      {
+        "number": 19,
+        "body": [
+          "GoValve has recently proposed a maintenance package for the valves to DeepSea, which includes a clause that whenever a valve at Level 3 malfunctions, all valves at that level will be replaced. Accepting the clause will cost a significant premium. The management of DeepSea have the following pieces of additional information under consideration:",
+          "A. The valves are known to be prone to malfunction.",
+          "B. Any malfunction in one valve often results in leakage from the neighboring valves.",
+          "C. GoValve is ready to negotiate a discount if the clause is accepted.",
+          "D. Replacing the valves at Level 3 is a very difficult job, which is best done by GoValve.",
+          "E. The chances of pressure buildups are higher near the seabed.",
+          "Which of the following combinations, of the above pieces of additional information, will help the management of DeepSea the MOST in accepting the clause?"
+        ],
+        "options": [
+          [
+            "A, B & D"
+          ],
+          [
+            "A, B & E"
+          ],
+          [
+            "B, C & D"
+          ],
+          [
+            "A, C & D"
+          ],
+          [
+            "C, D & E"
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "DeepSea operates the pipeline. GoValve supplies its existing valves, and the industry regulator sets safety requirements. DeepSea has to account for the costs and environmental consequences of leaks and blowouts.",
+          "EXPLANATION OF PARENT CASELET",
+          "DeepSea uses valves on three pipeline levels to release excess pressure and prevent blowouts. Nearby valves provide backup if one fails. Valves can also leak during normal operation. Level 3 is the deepest level and contains 30% of the valves.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "GoValve wants DeepSea to pay a premium to replace every Level 3 valve whenever one fails. DeepSea needs facts that explain why replacing all of them would make sense.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "B gives useful evidence about failure and leakage but uses higher pressure near the seabed in place of specialist replacement. C substitutes a discount for evidence that valves often fail. D lacks the link between one failure and leaks in neighbouring valves. E likewise lacks that link and offers no evidence about how often valves malfunction.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "A combines statements A, B and D. Malfunctions are common, and one failure can be followed by leaks nearby. Replacing valves at that level is also difficult and is best handled by GoValve. Together, these facts explain why DeepSea might pay for replacement across the level after a failure."
+        ]
+      },
+      {
+        "number": 20,
+        "body": [
+          "A startup, SafeValve, has started importing a technologically superior brand of valves from abroad, which boasts a significant reduction in gas leakage. SafeValve has established a large inventory of these imported valves but is struggling to gain foothold in the local market. An NGO, working for the protection of marine lives, has appealed to DeepSea to replace their existing valves with the product from SafeValve. However, the installation of this new valve will require substantial modification in the pipeline, entailing unknown challenges in installation and maintenance.",
+          "Which of the following reasons, if TRUE, can DeepSea BEST cite to publicly reject the appeal?"
+        ],
+        "options": [
+          [
+            "The new valves cost twice as much as the existing valves."
+          ],
+          [
+            "GoValve is a reputed brand and had a partnership with DeepSea for a long time."
+          ],
+          [
+            "Only some developed countries have mandated the use of the new valves."
+          ],
+          [
+            "SafeValve depends exclusively on imports and may be prone to procurement issues."
+          ],
+          [
+            "GoValve follows the strictest global industry standards of leakage prevention."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "DeepSea operates the pipeline. GoValve supplies its existing valves, and the industry regulator sets safety requirements. DeepSea has to account for the costs and environmental consequences of leaks and blowouts.",
+          "EXPLANATION OF PARENT CASELET",
+          "DeepSea uses valves on three pipeline levels to release excess pressure and prevent blowouts. Nearby valves provide backup if one fails. Valves can also leak during normal operation. Level 3 is the deepest level and contains 30% of the valves.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "An environmental NGO wants DeepSea to switch to SafeValve’s imported valves because they leak less. DeepSea needs a public reason for declining, given that a switch would require substantial changes to the pipeline.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A focuses on purchase cost without answering the environmental concern. B points to DeepSea’s relationship with GoValve. C describes where the new valves are mandatory without showing how DeepSea handles leakage. D raises a supply risk but does not address leakage protection itself.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "E answers the NGO’s concern directly. If the current valves meet the strictest global leakage-prevention standards, DeepSea can point to a recognised basis for keeping them despite an alternative that may reduce leakage further."
+        ]
+      },
+      {
+        "number": 21,
+        "body": [
+          "A startup, SafeValve, has started importing a technologically superior brand of valves from abroad, which boasts a significant reduction in gas leakage. An update to industry safety regulations has come out, which allows a lower number of valves in a pipeline network, if technologically superior valves, similar to those imported by SafeValve, are used for the entire network.",
+          "DeepSea is aware that the more the number of valves, the better is DeepSea’s ability to contain blowouts. However, a higher number of valves increases the chance of a leakage. Therefore, DeepSea is contemplating a proposal to reduce the number of valves to almost half, by replacing the existing valves (by GoValve) with the valves sold by SafeValve.",
+          "A team, tasked with evaluating the proposal, has made some observations, listed below.",
+          "Which of the following observations is the MOST helpful in REJECTING the proposal?"
+        ],
+        "options": [
+          [
+            "There is no clear industry standard for the minimum number of valves required at a certain level."
+          ],
+          [
+            "At Level 1, the chance of a pressure rise is much lesser compared to the other two levels."
+          ],
+          [
+            "At Level 3, a blowout results in more time consuming and expensive repairs compared to the other two levels."
+          ],
+          [
+            "The superiority of the SafeValve products is only in terms of preventing leakage, not blowouts."
+          ],
+          [
+            "If a GoValve valve is opened to prevent a blowout, the chance of leakage from the valves within a certain distance increases."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "DeepSea operates the pipeline. GoValve supplies its existing valves, and the industry regulator sets safety requirements. DeepSea has to account for the costs and environmental consequences of leaks and blowouts.",
+          "EXPLANATION OF PARENT CASELET",
+          "DeepSea uses valves on three pipeline levels to release excess pressure and prevent blowouts. Nearby valves provide backup if one fails. Valves can also leak during normal operation. Level 3 is the deepest level and contains 30% of the valves.",
+          "The supplied text gives the answer key only."
+        ]
+      }
+    ]
+  }
+]

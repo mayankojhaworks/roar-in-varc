@@ -1,0 +1,954 @@
+[
+  {
+    "id": "2025-dm-1",
+    "year": 2025,
+    "title": "Caselet 1",
+    "passage": [
+      "Read the following scenario and answer the THREE questions that follow.",
+      "Aarya had always been a mediocre student. Luckily, after finishing her undergraduate degree from a tier-two engineering college, she secured a decent, but modestly paying job at a reputable IT company.",
+      "However, after a year on the job, Aarya found her role mundane. When her best friend at the company, Shruti, left to pursue an MBA from a top-tier business school, citing significant career growth and potential salary increase upon graduation, Aarya felt intrigued and inspired to follow the same path. Shruti appreciated Aarya’s aspirations, telling her that doing MBA from a top-tier business school could not only land Aarya a lucrative job, but also it could fast track her career progression. However, Aarya was concerned whether she would be able to balance between her MBA entrance-exam preparation and her current job. Aarya considered resigning to focus entirely on MBA entrance-exam preparation, but Shruti cautioned her that top-tier business schools might view a career break unfavourably, as they prefer continuous professional engagement.",
+      "The CEO of Aarya’s IT firm tied up with a premier business school to reserve thirty seats in an online management certificate program, aimed at grooming working professionals. The CEO, however, declared that the employees participating in this program will have to sign a three-year bond with the firm. Further, the CEO added that though good performance was a criterion for selection, he would hold authority to take a final call."
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "body": [
+          "Aarya, well aware of her academic limitations, was unsure about the time available to prepare for the MBA entrance exams. She contemplated going for the management certificate program, instead of preparing for the MBA entrance exams.",
+          "Which of the following considerations will BEST help Aarya decide whether to apply for the online management certificate program?"
+        ],
+        "options": [
+          [
+            "Aarya keeps getting appreciated for her performance by the HR department."
+          ],
+          [
+            "Shruti attempted the MBA entrance exams twice, before she could get selected."
+          ],
+          [
+            "Aarya feels that the online program is light enough to manage while working full time."
+          ],
+          [
+            "Aarya wants to be part of a very good alumni network."
+          ],
+          [
+            "Those who complete this online management certificate program do well in their career."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Aarya works at an IT company and wants to advance in her career. Shruti, her friend and former colleague, advises her about pursuing an MBA. The employer and business schools offer different routes for Aarya.",
+          "EXPLANATION OF PARENT CASELET",
+          "Aarya finds her current job routine. Shruti’s decision to pursue an MBA prompts Aarya to consider the same route. She is concerned about preparing while working, and Shruti warns that leaving her job could create a career gap that some schools might view unfavourably.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The certificate programme would let Aarya study while working, but it requires a three-year commitment to her employer. She needs to decide whether applying offers a credible route to the career growth she wants.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Praise from HR may help her case for selection. It tells her little about the value of completing the programme.",
+          "Option B. Shruti’s two attempts show that getting into an MBA can take time. Her experience gives no evidence about outcomes from this certificate.",
+          "Option C. A manageable workload makes the programme feasible. It still leaves Aarya to judge whether the qualification is worth the commitment.",
+          "Option D. A strong alumni network can be useful, but wanting one does not show that this programme will help her advance.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option E gives Aarya direct evidence about what people gain from completing the programme. If past participants have advanced in their careers, that outcome gives her a reason to weigh the certificate seriously against preparing for an MBA."
+        ]
+      },
+      {
+        "number": 2,
+        "body": [
+          "After working hard on MBA entrance-exam preparations for one year, Aarya received an admission offer from the two-year agribusiness program of a premier business school. While she aspired to be a part of that premier business school, she had no interest in agribusiness. While deliberating, she received an offer from a brand new, but buzzworthy, global one-year executive MBA program in General Management, in a mid-tier business school. The program boasted excellent placement for its first batch of students. While the program was typically geared towards students with a considerable industry experience, being new, it also allowed some exceptions for “well-deserving students” with little or no experience.",
+          "Aarya was worried whether, being a candidate with a minimal experience, she would be a good fit in the executive MBA program. Which of the following considerations would BEST help Aarya in taking admission in the one-year executive MBA program?"
+        ],
+        "options": [
+          [
+            "The executive MBA program offers generous scholarships to women with IT experience."
+          ],
+          [
+            "Aarya does not have the confidence to spend another year in MBA entrance-exam preparation."
+          ],
+          [
+            "The agribusiness program is not the flagship program of the premier business school."
+          ],
+          [
+            "Aarya has a better chance of furthering her career in a field of her interest through the executive MBA program."
+          ],
+          [
+            "The unique structure of the executive MBA program has gained a lot of attention from the new start-ups."
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Aarya works at an IT company and wants to advance in her career. Shruti, her friend and former colleague, advises her about pursuing an MBA. The employer and business schools offer different routes for Aarya.",
+          "EXPLANATION OF PARENT CASELET",
+          "Aarya finds her current job routine. Shruti’s decision to pursue an MBA prompts Aarya to consider the same route. She is concerned about preparing while working, and Shruti warns that leaving her job could create a career gap that some schools might view unfavourably.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Aarya must weigh a prestigious agribusiness programme she has little interest in against an executive MBA that normally admits more experienced students. The question asks what most strongly supports choosing the executive MBA.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. A scholarship could make the programme cheaper. It does not show whether the programme suits her career goals.",
+          "Option B. Her reluctance to prepare for another year explains why she wants to decide now. It gives no positive reason to choose this programme.",
+          "Option C. The agribusiness programme’s standing within the school does not resolve her lack of interest in the subject.",
+          "Option E. Attention from start-ups may make the programme more visible. It does not establish whether Aarya can move into the field she wants.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option D links the executive MBA to a career Aarya wants to pursue. It gives her a reason to accept the offer even though her experience differs from that of the programme’s typical student."
+        ]
+      },
+      {
+        "number": 3,
+        "body": [
+          "After working hard on MBA entrance-exam preparations for one year, Aarya received two admission offers: one from the two-year agribusiness program of a premier business school, and another one from a brand new, but buzzworthy, global one-year executive MBA program in General Management in a mid-tier business school. As she did not have much interest in agribusiness, Aarya opted to enrol in the one-year executive MBA program, and promptly submitted her first instalment of fees towards admission. She was very happy that she would soon embark on her MBA journey.",
+          "To her shock, a few days later, she received a call from the authorities of the mid-tier business school. They informed her that due to a technical glitch in their system, more admission offers were made than the available seats. Consequently, candidates lower on the merit list, including Aarya, were being offered a choice from the following options: a deferred admission next year to the same program, or a full refund of the fees. They also said, if interested, Aarya could right now join a similar program, starting in a newly launched campus of the same business school, where many seats were available.",
+          "Aarya considered the whole episode a breach of trust, and wondered, if it would at all be worthwhile to be associated with this business school now or in the future. Which of the following considerations will BEST restore her faith in this business school?"
+        ],
+        "options": [
+          [
+            "A deferment by a year will give her a chance to build on her work experience."
+          ],
+          [
+            "The business school runs many management training programs on ethical leadership for corporates."
+          ],
+          [
+            "A similar incident happened three years back in another business school, and all deferred candidates eventually got good placements."
+          ],
+          [
+            "Many mid-tier business schools give offers to more candidates than available seats to tackle rejections."
+          ],
+          [
+            "The business school owned the mistake, and tried their best to help the affected candidates."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Aarya works at an IT company and wants to advance in her career. Shruti, her friend and former colleague, advises her about pursuing an MBA. The employer and business schools offer different routes for Aarya.",
+          "EXPLANATION OF PARENT CASELET",
+          "Aarya finds her current job routine. Shruti’s decision to pursue an MBA prompts Aarya to consider the same route. She is concerned about preparing while working, and Shruti warns that leaving her job could create a career gap that some schools might view unfavourably.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The school offered more places than it had and then told Aarya she could not take the place she accepted as planned. The question asks what would restore her trust in this school.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. An extra year of work might benefit Aarya. That does not address why she lost confidence in the school.",
+          "Option B. Teaching ethical leadership does not show how the school handled its own error.",
+          "Option C. Good outcomes at another school give little evidence about how this school will treat the affected students.",
+          "Option D. Other schools may also make excess offers. The practice does not repair the breach of trust she experienced.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option E shows that the school acknowledged its own mistake and made a genuine effort to help affected candidates. How it responds to the problem gives Aarya a direct basis for deciding whether she can still trust it."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2025-dm-2",
+    "year": 2025,
+    "title": "Caselet 2",
+    "passage": [
+      "Read the following scenario and answer the THREE questions that follow.",
+      "Comprehension:",
+      "Ned Flanders and Homer Simpson Partners Limited is a law firm, known for its unwavering commitment to client satisfaction. They treat the clients as family members who have grown along with the firm. Further, they are highly regarded in the industry, consulted by the country’s top organizations. Among the founders, Homer Simpson is flamboyant, while Ned Flanders is serious. Together, they bring a dynamic balance to the team.",
+      "The organization believes in a strong socialization ritual that bonds the new lawyers (newcomers) with the existing members. Also, the socialization ritual ensures that newcomers fully understand the nature of their work and integrate seamlessly into the company’s culture. During their first week, newcomers are overloaded with a barrage of artificial tasks, unexpected client calls, and a challenging meeting with the founders. This results in newcomers getting overwhelmed, and doubting their decision to join the firm, only for the founders to meet them and reveal that this is one big prank and a way to welcome them to the organization. This socialization ritual has served them well for the past two decades. However, not all the newcomers appreciate the utility of this ritual.",
+      "One of the lawyers, Ms. Lisa Simpleton, who joined in 2023 and went through the same socialization ritual, found it unwelcoming. She believes that other newcomers might also share the same opinion. Lisa thinks that the current generation, especially post-COVID, needs more friendly welcome, and the firm must put an end to this ritual."
+    ],
+    "questions": [
+      {
+        "number": 4,
+        "body": [
+          "When a new batch of lawyers joins in 2024, Lisa feels that it is her moral responsibility to reprieve the newcomers from the ensuing stress. However, Lisa, like the others who joined along with her, is on probation for two years. During the probation period, her skills and performance are under evaluation. Upon successful completion of this two-year assessment, she will be eligible for confirmation. Since she is yet to be confirmed, she wants to be seen as fitting within the organization’s culture.",
+          "Which of the following options will BEST enable Lisa to save the newcomers from the socialization ritual, without being singled out for questioning the organization’s culture?"
+        ],
+        "options": [
+          [
+            "Seek a meeting with Ned Flanders, suggesting him to put an end to this practice."
+          ],
+          [
+            "Meet one of the newcomers in secret and tell her about this practice."
+          ],
+          [
+            "Organize a generic workshop for newcomers regarding workplace politics."
+          ],
+          [
+            "Join a team of lawyers, petitioning to the founders to end this practice."
+          ],
+          [
+            "Be silent this year until her performance review is over and she is confirmed."
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Ned Flanders and Homer Simpson founded the law firm. New lawyers go through its welcome ritual. Lisa Simpleton, who joined in 2023, believes the firm should change how it welcomes them.",
+          "EXPLANATION OF PARENT CASELET",
+          "The firm uses simulated tasks, calls and meetings to introduce new lawyers to the demands of the job. The founders eventually reveal that it was a prank. Lisa found the experience unwelcoming and thinks other recruits may share her view.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Lisa wants to spare the new recruits from the ritual. Because she is still on probation, she also wants to raise the issue without being singled out.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. A private meeting with Ned would make the objection identifiable as Lisa’s own.",
+          "Option B. Secretly warning one recruit may alert that person, but it leaves the ritual in place for everyone else and could expose Lisa if the disclosure becomes known.",
+          "Option C. A workshop on office politics does little to change or prevent the welcome ritual.",
+          "Option E. Remaining silent protects Lisa in the short term but does not help the current group of newcomers.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option D lets Lisa join others who share the concern and raise it with the founders together. A collective request gives her a way to seek a change for the entire group without being the sole person challenging the practice."
+        ]
+      },
+      {
+        "number": 5,
+        "body": [
+          "When a new batch of lawyers joins the organization in 2024, they receive an anonymous email, warning them about the socialization ritual, just as it is about to start. Though no newcomer paid heed to the mail, the founders are furious. They call a meeting, and announce that while employees are welcome to express their opinions, this cowardly act of sending an anonymous email shall not be tolerated. The watercooler discussions murmur Lisa’s name. Lisa is pleased that someone shares her perspective on the socialization ritual and has acted. However, she did not write the aforementioned email. As her name continues to be mentioned, she feels overwhelmed and wonders if she needs to do something about it.",
+          "Which of the following actions by Lisa can BEST enable her to defuse the situation?"
+        ],
+        "options": [
+          [
+            "She should apologize to the founders, taking accountability for creating a climate that resulted in someone sending the anonymous email."
+          ],
+          [
+            "She should simply focus on her work, and hope that the founders would ignore the rumours."
+          ],
+          [
+            "She should send a public email clarifying that while she has reservations about the practice, she is not the author of the anonymous email."
+          ],
+          [
+            "She should meet the founders and share that while she has reservations about the practice, she did not send the anonymous email."
+          ],
+          [
+            "She should publicly apologize for having questioned the tradition of the organization to put all doubts to rest."
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Ned Flanders and Homer Simpson founded the law firm. New lawyers go through its welcome ritual. Lisa Simpleton, who joined in 2023, believes the firm should change how it welcomes them.",
+          "EXPLANATION OF PARENT CASELET",
+          "The firm uses simulated tasks, calls and meetings to introduce new lawyers to the demands of the job. The founders eventually reveal that it was a prank. Lisa found the experience unwelcoming and thinks other recruits may share her view.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The founders are angry about an anonymous email. Although Lisa did not send it, colleagues are mentioning her name. She needs to clear up the misunderstanding without drawing more attention to it.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Accepting responsibility for creating the climate around the email could suggest she had a role she did not have.",
+          "Option B. Ignoring the rumours leaves the founders without a direct explanation from Lisa.",
+          "Option C. A public denial would state her position clearly, but it could spread the rumour and prolong discussion.",
+          "Option E. Apologising publicly for her opinion could suggest she had sent the email and would confuse two separate issues.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option D gives Lisa a private conversation with the people who need to hear her explanation. She can be honest about her reservations and state clearly that she did not send the email."
+        ]
+      },
+      {
+        "number": 6,
+        "body": [
+          "It is 2025: a new batch of lawyers has joined the firm. Some lawyers from the 2024 batch have approached the founders to express their appreciation for the intent behind the socialization ritual. They shared that the experience offered them a glimpse of the world they are about to enter. However, they feel that the ritual has become archaic in its execution, showing its age and necessitating some fresh thinking.",
+          "As they leave, Ned feels that the time has come to abandon the ritual due to changing times. However, Homer disagrees; he thinks that exposing the employees to what the profession has to offer, in the first week, is very critical. Moreover, it helps the organization know whether the newcomer is ready for such a profession. Further, he adds that the socialization ritual has been effectively helping them for decades in grooming the talents of their organization.",
+          "Which of the following actions should the founders BEST take, if they still want to welcome their newcomers by exposing them to the harsh reality of the profession, while being empathetic to the demands of the times?"
+        ],
+        "options": [
+          [
+            "They should, in their website, share details about how tough the workload is going to be."
+          ],
+          [
+            "They should get a mental health professional to design their socialization ritual."
+          ],
+          [
+            "They should stick to what they are doing but hire a mental health professional who the newcomers can refer to if they feel the need."
+          ],
+          [
+            "They should invite suggestions from their young lawyers regarding formulating a new socialization ritual."
+          ],
+          [
+            "They should talk to their competitors in the same industry and check what kind of practices they follow."
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Ned Flanders and Homer Simpson founded the law firm. New lawyers go through its welcome ritual. Lisa Simpleton, who joined in 2023, believes the firm should change how it welcomes them.",
+          "EXPLANATION OF PARENT CASELET",
+          "The firm uses simulated tasks, calls and meetings to introduce new lawyers to the demands of the job. The founders eventually reveal that it was a prank. Lisa found the experience unwelcoming and thinks other recruits may share her view.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The founders want to keep the useful introduction to the profession while changing how newcomers experience it. They need a way to retain the purpose and update the design.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. The website can describe the workload, but reading about it gives recruits little experience of the demands.",
+          "Option B. A mental health professional could help make the ritual less stressful. Giving them the entire design leaves less room for the lawyers who know the job and have experienced the ritual.",
+          "Option C. Offering support after the ritual leaves the practices that prompted the complaint in place.",
+          "Option E. Competitors may offer ideas. Their practices give less direct evidence about the needs of this firm’s recruits.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option D asks the lawyers who recently experienced the ritual how to improve it. They can identify what helped them understand the work and what made the welcome unnecessarily stressful. The founders can use that feedback to preserve the purpose while changing the way it is carried out."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2025-dm-3",
+    "year": 2025,
+    "title": "Caselet 3",
+    "passage": [
+      "Read the following scenario and answer the THREE questions that follow.",
+      "Comprehension:",
+      "Mr. Zubin Mistry is the owner and the chief editor of the newspaper The Pluralist, renowned for its high reporting standards and outstanding writing quality. The Pluralist’s authentic reporting distinguishes it from other newspapers that sensationalize news. They are responsible employers, known to be highly supportive towards their employees. Its news editing team is led by Ms. Ramya Kattabomman, a respected veteran in the newspaper reporting industry, well-known for her stringent adherence to the ethical standards of newspaper reporting.",
+      "Mr. Aditya Swaroop Verma, an award-winning senior journalist, has brought in an exposé into the activities of a mining company, operating in an ecologically vulnerable area. In his hard-hitting reporting style, he has presented interviews with tens of people, delineating how the mining company has used illegal means to start mining in that area. These mining activities may lead to the destruction of the local ecological balance. However, Aditya Swaroop is unable to obtain an interview with the management of the mining company.",
+      "Aditya Swaroop’s investigative report article offers significant revelations about the alleged illegal activities of the mining company which were hardly covered in the media otherwise. Nevertheless, his sources have requested for complete anonymity."
+    ],
+    "questions": [
+      {
+        "number": 7,
+        "body": [
+          "Ramya is trying to decide whether to publish the article. While publishing the article may enhance the reputation of The Pluralist, there are possibilities of political and economic backlash for reporting on the powerful mining company. She has consulted the legal team of the newspaper, who have warned that the report, relying mostly on anonymous sources, is likely to be legally vulnerable. On the other hand, Aditya Swaroop is a senior journalist, well known and well respected for the quality of his investigative reporting. The topic of the report is time sensitive: if the report is not published within the next 2-3 days, the mining company would get an important government project in the same area.",
+          "Which of the following reasons will BEST enable Ramya to publish the article?"
+        ],
+        "options": [
+          [
+            "Ramya should publish the article because her legal team is mostly over cautious about any possibility of backlashes."
+          ],
+          [
+            "Ramya should publish the article given the time-sensitive nature of the report."
+          ],
+          [
+            "Ramya should publish the article because any investigation by Aditya Swaroop has enhanced the reputation of The Pluralist till date."
+          ],
+          [
+            "Ramya should publish the article because a similar article was published on another mining company last week in another news daily."
+          ],
+          [
+            "Ramya should publish the article because the same news can get published by a competitor known for breaking such news."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Zubin owns The Pluralist and is its chief editor. Ramya leads news editing. Aditya is the journalist who investigated the mine. The mining company and the people interviewed are directly involved in the story.",
+          "EXPLANATION OF PARENT CASELET",
+          "The Pluralist is known for accurate reporting. Aditya’s investigation alleges that the company used illegal means to begin mining in an ecologically vulnerable area. His sources want anonymity, and he has been unable to interview company management.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Ramya has to weigh the report’s urgency and public importance against the risk of relying on anonymous sources. The question asks which reason gives her the strongest basis to proceed.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. A view that the legal team is usually cautious does not answer its specific concern about this report.",
+          "Option B. The deadline makes the report urgent. It says nothing about how reliable its findings are.",
+          "Option D. Another paper’s reporting on a different company gives no evidence about Aditya’s investigation.",
+          "Option E. A possible scoop for a competitor adds pressure to publish but offers no support for the report’s credibility.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option C gives Ramya positive evidence about the journalist whose work she is assessing. Aditya’s previous investigations have consistently strengthened the paper’s reputation. Among the given reasons, that record gives her the strongest grounds for confidence, although the concerns about this report still matter."
+        ]
+      },
+      {
+        "number": 8,
+        "body": [
+          "After the article is published next morning in The Pluralist, it goes viral. However, the mining company pushes back with a public declaration, contesting some of the findings of the article. While the potential inaccuracies do not entirely invalidate the article, they substantially undermine its message if proven true.",
+          "When Ramya asks Aditya Swaroop to bring in further proof to publish a rebuttal, he informs her that his sources, for a vital part of the article, were two employees recently fired by the mining company. And, they now admit that they were not completely honest in their initial interaction with him. Though some points raised in the article might still be valid, it is difficult to separate the inaccuracies given the unreliability of the sources. Ramya immediately brings it to the attention of Zubin, while admitting that she hastily permitted the publication of the article.",
+          "What is the MOST responsible action should Zubin take, keeping in view the recent developments due to the inaccuracies of the article?"
+        ],
+        "options": [
+          [
+            "Retract the entire article, and publish Ramya’s apology in the newspaper."
+          ],
+          [
+            "Retract the entire article, and publish that Aditya Swaroop will no longer be with the newspaper."
+          ],
+          [
+            "Publish a follow-up article disclosing the identity of the sources used for the article, attributing the responsibility of the errors to them."
+          ],
+          [
+            "Publish an article accusing the mining company of bullying witnesses to change their versions."
+          ],
+          [
+            "Publish a modified version of the article next day, defending the investigative journalism of Aditya Swaroop."
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Zubin owns The Pluralist and is its chief editor. Ramya leads news editing. Aditya is the journalist who investigated the mine. The mining company and the people interviewed are directly involved in the story.",
+          "EXPLANATION OF PARENT CASELET",
+          "The Pluralist is known for accurate reporting. Aditya’s investigation alleges that the company used illegal means to begin mining in an ecologically vulnerable area. His sources want anonymity, and he has been unable to interview company management.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Two sources admit they were not completely honest. The paper cannot reliably separate the inaccurate claims from the valid ones. The question asks how Zubin should take responsibility for the publication.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option B. Retracting the article would address the main problem. Announcing the reporter’s departure would make the response about personnel rather than explain the editorial lapse.",
+          "Option C. Naming sources who were promised anonymity shifts blame and leaves the paper’s own responsibility unaddressed.",
+          "Option D. The case supplies no evidence that the mining company bullied witnesses.",
+          "Option E. A revised article would be difficult to justify while the paper still cannot tell which claims are inaccurate.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option A withdraws the report because the paper cannot establish which parts are reliable. Ramya’s published apology acknowledges her decision to approve it hastily and makes the paper’s responsibility clear to readers."
+        ]
+      },
+      {
+        "number": 9,
+        "body": [
+          "After the article is published in The Pluralist, the mining company pushes back with a public declaration, contesting some of the findings of the article. This has hit Aditya Swaroop’s reputation because he trusted unreliable sources. Nevertheless, he is confident about the illegal activities of the mining company; he wants to redeem himself. He approaches Zubin with a request to go back to the mining company project to find new sources and rewrite an article with reliable pieces of evidence. Though his fresh investigation will require time and money, it might also enhance the reputation of the newspaper.",
+          "Zubin respects Aditya Swaroop and wants his reputation to be restored. However, Zubin is confident that continuing to work on the mining company project will not yield any results. Which of the following actions by Zubin will BEST enable Aditya Swaroop to enhance his diminishing reputation?"
+        ],
+        "options": [
+          [
+            "Assign Aditya Swaroop to work as an anonymous journalist for the next few months, until he feels confident of himself."
+          ],
+          [
+            "Ask Aditya Swaroop to start his own YouTube channel, since more people are aware of him now than before."
+          ],
+          [
+            "Tell Aditya Swaroop that he plans to delegate the mining company project to a fresh team, who will work in consultation with Aditya Swaroop."
+          ],
+          [
+            "Ask Aditya Swaroop to focus on mentoring new and young journalists instead of working on any investigative report for some time."
+          ],
+          [
+            "Assign a new investigative project to Aditya Swaroop, advising him to focus on the new project without worrying about the past project."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Zubin owns The Pluralist and is its chief editor. Ramya leads news editing. Aditya is the journalist who investigated the mine. The mining company and the people interviewed are directly involved in the story.",
+          "EXPLANATION OF PARENT CASELET",
+          "The Pluralist is known for accurate reporting. Aditya’s investigation alleges that the company used illegal means to begin mining in an ecologically vulnerable area. His sources want anonymity, and he has been unable to interview company management.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Aditya wants to rebuild his reputation through further reporting on the mine. Zubin believes that project will lead nowhere. The question asks how he can help Aditya recover professionally without committing more resources to that investigation.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Anonymous work gives Aditya little opportunity to rebuild a reputation attached to his name.",
+          "Option B. Starting a YouTube channel changes the platform without addressing the damage to his reputation as a journalist.",
+          "Option C. Putting another team on the same story would still spend time and money on a project Zubin expects to fail.",
+          "Option D. Mentoring could be useful, but it gives Aditya no immediate chance to produce a strong investigation of his own.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option E gives Aditya a fresh opportunity to demonstrate his investigative skills. A new project lets him rebuild his reputation through the quality of his reporting and meets Zubin’s concern about spending more on the mining story."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2025-dm-4",
+    "year": 2025,
+    "title": "Caselet 4",
+    "passage": [
+      "Read the following scenario and answer the THREE questions that follow.",
+      "Comprehension:",
+      "Humane Dynamix is a leadership training organization based in Mumbai. Established in 2015, the organization is gradually becoming a leader in behavioral training. In the organization, trainers are assigned to training projects based on their expertise. Corporates seek behavioral training services on a regular basis, from Humane Dynamix, for upskilling their executives. Humane Dynamix is headed by the Chief Executive Officer (CEO), to whom the Training Assignment Officer (TAO) reports. The TAO position rotates among the senior trainers for a fixed tenure; the CEO assigns this position to a senior trainer.",
+      "Companies, desirous of hiring Humane Dynamix, share their training needs with the organization. The TAO assigns a trainer to the client. Typically, the satisfied client requests for a particular trainer that the client is satisfied, giving repeat business to Humane Dynamix from the same client company. However, the TAO takes the final call. Years of training experience plays a big role in client satisfaction, and hence, senior trainers conduct most training programs while the newly recruited trainers apprentice with them. However, the senior trainers have the autonomy to decide on who they want to accept as an apprentice.",
+      "Further, during a training program, the senior trainer takes most of the sessions, if not all, while the apprentice helps the senior trainers to organize their sessions, and occasionally take a few sessions. As the apprentices gain experience, they start getting their own independent projects, but that typically takes quite some time.",
+      "Dheeraj, a senior trainer, takes over as the TAO. As soon as he assumes the office, the CEO shares a concern with him: “We have a lot of young trainers who we have recently recruited. Since they are not known to the outside world, they do not get enough opportunities. Many of them are impatient to prove their mettle. Unless they are assigned more programs, we risk losing them rapidly.”"
+    ],
+    "questions": [
+      {
+        "number": 10,
+        "body": [
+          "Dheeraj knows that his senior colleagues are very good at training, and, hence, they conduct most of the training programs. They keep the clients satisfied and, consequently, bring repeat business. However, as asked by the CEO, Dheeraj needs to do something to enable the young trainers get more opportunities and increase their training engagements.",
+          "Which of the following options should Dheeraj execute to BEST enable the young trainers to get more training opportunities, without affecting their relationships with the client companies?"
+        ],
+        "options": [
+          [
+            "Dheeraj should explore for those clients who would be comfortable working with the young trainers."
+          ],
+          [
+            "Dheeraj should request the repeat clients to switch to the services of the young trainers who bring a lot of energy to their sessions."
+          ],
+          [
+            "Dheeraj should mandate that the senior trainers must allow the young trainers to take at least thirty percent of their training sessions."
+          ],
+          [
+            "Dheeraj should assign some of the repeat projects from the satisfied clients with particular senior trainers to the young trainers."
+          ],
+          [
+            "Dheeraj should request the CEO to urge the senior colleagues in giving up some of their existing clients in the interest of others’ careers."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The CEO wants junior trainers to get more work. Dheeraj assigns projects as the Training Assignment Officer. Senior trainers, junior trainers and client companies are affected by those assignments.",
+          "EXPLANATION OF PARENT CASELET",
+          "Clients often ask for the experienced trainers they know. Juniors usually assist senior trainers and lead only a few sessions before getting independent projects. The CEO worries that newer trainers may leave if they wait too long for opportunities.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Dheeraj must give junior trainers more time teaching while protecting the relationships clients have built with senior trainers.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Finding clients who are willing to take juniors may help. It depends on there being enough such clients to provide regular opportunities.",
+          "Option B. Asking repeat clients to switch gives juniors a chance, but removes the experienced trainers those clients already trust.",
+          "Option D. Reassigning whole projects gives juniors experience abruptly and can disappoint clients who asked for a particular trainer.",
+          "Option E. Asking seniors to surrender clients creates the same risk to client relationships and could cause resentment among the trainers.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option C gives junior trainers at least 30% of the sessions in senior-led programmes. They get regular practice, and clients continue to work with the senior trainer they know."
+        ]
+      },
+      {
+        "number": 11,
+        "body": [
+          "Dheeraj decided to assign some of the repeat clients, at random, to their young trainers, to address the concerns of the CEO. Many young trainers appreciated him for giving them more opportunities.",
+          "Sudha Iyer, a senior trainer, popular for her training programs in “Deceptive Communication Methods,” was surprised to see that some of her long-standing clients were assigned to a young person. She was concerned that the clients would feel shortchanged. Moreover, she was chagrined that she was not even consulted. This led to the reduction in her number of training hours.",
+          "Since, Humane Dynamix incentivizes trainers who cross a mandated number of training hours every year, Sudha was also concerned about her possible revenue loss. Sudha wanted Dheeraj to stop assigning established clients to the young trainers. Which of the following actions would BEST help Sudha to stop Dheeraj from assigning her programs to the young trainers?"
+        ],
+        "options": [
+          [
+            "She should approach the CEO and request that Dheeraj be removed from his role as the TAO."
+          ],
+          [
+            "She should contact the client companies and ask them to reject Dheeraj's assigned trainers."
+          ],
+          [
+            "She should confront the CEO and share that his concerns should not be addressed at the cost of her revenues."
+          ],
+          [
+            "She should propose training the young trainers in her innovative methods so that they become independent in future."
+          ],
+          [
+            "She should share with Dheeraj that assigning her client companies to novice trainers will lead to loss of those clients."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The CEO wants junior trainers to get more work. Dheeraj assigns projects as the Training Assignment Officer. Senior trainers, junior trainers and client companies are affected by those assignments.",
+          "EXPLANATION OF PARENT CASELET",
+          "Clients often ask for the experienced trainers they know. Juniors usually assist senior trainers and lead only a few sessions before getting independent projects. The CEO worries that newer trainers may leave if they wait too long for opportunities.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Dheeraj has reassigned some of Sudha’s established clients. She is concerned about losing training hours and about the clients’ reaction. The question asks how she can persuade him to stop reassigning these programmes.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Asking the CEO to remove Dheeraj escalates the disagreement and gives little reason to change the assignment policy.",
+          "Option B. Asking clients to reject their assigned trainers draws them into an internal disagreement and could damage trust in the firm.",
+          "Option C. Raising only her lost revenue with the CEO gives him little reason to change a policy intended to develop younger trainers.",
+          "Option D. Offering to mentor junior trainers can help them in future. It leaves the immediate reassignments unresolved.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option E raises the matter directly with Dheeraj and explains why losing established clients would hurt Humane Dynamix. It gives him a business reason to reconsider the assignments, while addressing Sudha’s concern about those clients."
+        ]
+      },
+      {
+        "number": 12,
+        "body": [
+          "Dheeraj assigned a repeat client of Nandini Hegde, another very senior trainer, to Kirti Gowda, a promising young trainer.",
+          "A few days later, the client company reached out to Nandini, off the record, and informed her that they were very unhappy with Kirti’s training. They also shared that Dheeraj, when informed about this, had claimed that the client would appreciate Kirti with more exposure to her training programs.",
+          "What BEST can Nandini do to regain the client for herself, without appearing to be against the organization’s focus on providing the young trainers more opportunities?"
+        ],
+        "options": [
+          [
+            "Tell the client that to ensure quality, they must demand her exclusively as the trainer for their upcoming training programs."
+          ],
+          [
+            "Propose to Dheeraj that in future assignments with the client, Kirti be a co-trainer with Nandini to help improve her performance."
+          ],
+          [
+            "Engage in a follow up conversation with the client, requesting that they communicate their concerns to the CEO of Humane Dynamix directly."
+          ],
+          [
+            "Share the client’s feedback with Kirti, and ask her to opt out of future training assignments with that client."
+          ],
+          [
+            "Arrange a meeting with Dheeraj, informing him that she is aware of the situation, and Dheeraj’s actions may lose the client for Humane Dynamix."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The CEO wants junior trainers to get more work. Dheeraj assigns projects as the Training Assignment Officer. Senior trainers, junior trainers and client companies are affected by those assignments.",
+          "EXPLANATION OF PARENT CASELET",
+          "Clients often ask for the experienced trainers they know. Juniors usually assist senior trainers and lead only a few sessions before getting independent projects. The CEO worries that newer trainers may leave if they wait too long for opportunities.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Nandini’s former client is unhappy with Kirti. Nandini wants to return to the assignment while giving Kirti a genuine opportunity to develop.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Asking the client to insist on Nandini alone leaves Kirti no chance to work on the account.",
+          "Option C. Asking the client to go straight to the CEO escalates the problem without proposing a way to improve the training.",
+          "Option D. Asking Kirti to withdraw removes her from the assignment without giving her a chance to improve.",
+          "Option E. Warning that the firm might lose the client identifies the risk. It gives Dheeraj no plan that supports both the client and Kirti.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option B brings Nandini back as a co-trainer. The client gets the benefit of her experience, while Kirti keeps a role and can learn from working alongside her."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2025-dm-5",
+    "year": 2025,
+    "title": "Caselet 5",
+    "passage": [
+      "Read the following scenario and answer the THREE questions that follow.",
+      "Comprehension:",
+      "TrueColor, an event management company in eastern India, had been in a business of inviting Tollywood singers to a city called Tivanna, and made money out of selling tickets of their concerts. The stars were paid a fixed fee regardless of the number of tickets sold. The company had a specialized team that negotiated the singers’ fee with their managers. However, for selling the tickets of such events, they were reliant on an external media agency called Zedius. Zedius had a long-standing relationship with TrueColor, and had been instrumental in achieving a target of 50,000 tickets for each of the flagship events.",
+      "Mr. Sukanta Rao joined TrueColor as an inhouse sales and marketing manager, a position exclusively created for him. The CEO, Mr. Adil Banerjee, had assigned a task of increasing the sales of tickets to 100,000. In Sukanta’s earlier stint, he had seen that similar cities sell more than 75,000 tickets for such events. He felt that, over time, reaching 100,000 was plausible for TrueColor."
+    ],
+    "questions": [
+      {
+        "number": 13,
+        "body": [
+          "Sukanta felt that the aspirational target can be achieved only if Zedius is replaced. However, he is not sure if he should make any major changes in his first year.",
+          "Which of the following reasons will BEST help Sukanta NOT to start making major changes immediately?"
+        ],
+        "options": [
+          [
+            "Zedius has managed TrueColor’s marketing for the last five years."
+          ],
+          [
+            "The owners of Zedius are respected citizens of Tivanna."
+          ],
+          [
+            "Sukanta needs more time to learn about the dynamics of the eastern market."
+          ],
+          [
+            "TrueColor recruited Sukanta specifically to increase ticket sales by whatever means necessary."
+          ],
+          [
+            "For around a decade, ticket sales have consistently hovered at 50,000."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Adil is TrueColor’s CEO. Sukanta has been hired to increase its ticket sales. Zedius is the outside agency that sells tickets for TrueColor’s events.",
+          "EXPLANATION OF PARENT CASELET",
+          "TrueColor organises concerts in Tivanna. Zedius has helped sell about 50,000 tickets per flagship event. Adil wants Sukanta to raise sales to 100,000, a target Sukanta believes is possible over time.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Sukanta suspects that replacing Zedius could help him meet the target. He is new to the company and needs to decide whether to make a major change immediately.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Five years of service shows that Zedius knows the business. The length of the relationship does not establish whether a change should be made now.",
+          "Option B. The owners’ standing in Tivanna says little about the agency’s ability to increase sales.",
+          "Option D. Sukanta’s mandate explains why he must improve sales. It does not show that immediate changes are required.",
+          "Option E. Sales remaining at 50,000 gives a reason to consider a new approach. It does not support postponing the decision.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option C gives Sukanta a specific reason to wait. More time to understand the eastern market and how Zedius operates would allow him to judge whether replacing the agency would help, and to plan any transition more carefully."
+        ]
+      },
+      {
+        "number": 14,
+        "body": [
+          "Just two weeks before the flagship event, Adil received a few emails from competing media agencies that accused Zedius of selling phony tickets in the “black” market. When Adil enquired with the security agency in charge of gatekeeping the events, they told him that they had no mechanism to check the authenticity of tickets.",
+          "Which of the following options will BEST help Adil to ignore the accusations from the competing media agencies, and maintain status quo?"
+        ],
+        "options": [
+          [
+            "In Tivanna, the competing media agencies keep defaming each other out of fierce competition."
+          ],
+          [
+            "Zedius promises a particular threshold of ticket sales as decided by TrueColor."
+          ],
+          [
+            "Zedius is the largest media agency in Tivanna."
+          ],
+          [
+            "Some attendees admitted to paying cash to gate keepers to get in."
+          ],
+          [
+            "Tivanna being a small city, a few prominent personalities have to be allowed in without tickets."
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Adil is TrueColor’s CEO. Sukanta has been hired to increase its ticket sales. Zedius is the outside agency that sells tickets for TrueColor’s events.",
+          "EXPLANATION OF PARENT CASELET",
+          "TrueColor organises concerts in Tivanna. Zedius has helped sell about 50,000 tickets per flagship event. Adil wants Sukanta to raise sales to 100,000, a target Sukanta believes is possible over time.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Competing agencies accuse Zedius of selling fake tickets. The gatekeeping agency cannot verify the tickets. The question asks which fact most supports keeping the current arrangement on the information given.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option B. A sales guarantee addresses how many tickets Zedius will sell. It says nothing about whether the tickets are genuine.",
+          "Option C. The size of the agency does not establish its conduct or make the accusations less credible.",
+          "Option D. Paying gatekeepers for entry raises a separate concern about entry controls and gives Adil more reason to look into them.",
+          "Option E. Letting particular guests enter without tickets does not explain the allegation that fake tickets were sold.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option A gives Adil a reason to give the rivals’ accusations less weight. If rival agencies routinely make damaging claims about one another, their emails alone are weak grounds for changing agencies just before the event. This does not establish whether the allegation is true."
+        ]
+      },
+      {
+        "number": 15,
+        "body": [
+          "The following year, Sukanta discussed with Adil that unless they got into the ticket selling process, they might not be able to improve the ticket numbers. However, this would mean moving away from Zedius, and the transition could cause short-term pains since TrueColor would be entering into unchartered territory. Further, Sukanta added that TrueColor would achieve self-sufficiency over couple of years. Adil was concerned about the risk of taking over an activity that the organization was not competent at, but understood Sukanta’s point. In the interest of building long-term competencies, he authorized Sukanta to take it forward. Sukanta did not renew Zedius’s contract in the following year; instead, he recruited a skeletal team of three freshers from a premier business school as his support staff.",
+          "As the event approached, the team dedicated themselves to executing their plan. However, by the time the ticket sales window closed, they managed to sell only 40,000 tickets. This shift in strategy provoked considerable dissent within the company, challenging Sukanta's decision.",
+          "Disturbed by the situation, witnessing the internal turmoil, Adil must now navigate the company's immediate reaction.",
+          "Which of the following should now be Adil’s BEST course of action?"
+        ],
+        "options": [
+          [
+            "He should make Sukanta and his team to go back to Zedius immediately."
+          ],
+          [
+            "He should wait and watch as the investment in Sukanta may need more time to bear result."
+          ],
+          [
+            "He should engage a different media agency which is working for TrueColor’s main competitor."
+          ],
+          [
+            "He should dismiss Sukanta’s team and let the earlier media agency to take over."
+          ],
+          [
+            "He should threaten Sukanta that if sales do not improve by next year, he and his team will be fired."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Adil is TrueColor’s CEO. Sukanta has been hired to increase its ticket sales. Zedius is the outside agency that sells tickets for TrueColor’s events.",
+          "EXPLANATION OF PARENT CASELET",
+          "TrueColor organises concerts in Tivanna. Zedius has helped sell about 50,000 tickets per flagship event. Adil wants Sukanta to raise sales to 100,000, a target Sukanta believes is possible over time.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The new in-house sales team sold 40,000 tickets in its first attempt. Adil authorised a transition expected to have short-term costs. He must now decide how to respond to the disappointing result.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Returning immediately to Zedius would interrupt the effort to build in-house sales skills after just one event.",
+          "Option C. Using an agency that works for a competitor introduces a possible conflict and keeps TrueColor dependent on an outside seller.",
+          "Option D. Dismissing the team would remove the people hired to develop the new capability before they have time to learn from the first attempt.",
+          "Option E. Threatening dismissal raises pressure without addressing the team’s need to develop its processes and experience.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option B gives the team time to learn and improve while Adil watches the results. One shortfall matters, but it is consistent with the short-term difficulty that both men anticipated when agreeing to a transition that could take a couple of years."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2025-dm-6",
+    "year": 2025,
+    "title": "Caselet 6",
+    "passage": [
+      "Read the following scenario and answer the THREE questions that follow.",
+      "Comprehension:",
+      "KindCare hospital, located in the small industrial town of Chinar, is one of the largest hospitals within 50-kilometers radius. It is well-regarded among the locals for emergency services. However, for critical surgeries, they prefer to travel to the nearest city Shamili, which is 100 kilometers away.",
+      "When KindCare was established 50 years ago, the town was still in its early stages of development. Consequently, the hospital needed to incorporate several facilities within its premises, including a 24-hour cafeteria, to accommodate needs of the patients and their relatives who would come from nearby places. Another facility that KindCare built and takes pride in is its state-of-the-art testing lab. It is the most sought-after testing lab in Chinar even today when many independent labs have come up around KindCare. Moreover, many other facilities have also come up in the surrounding area of the hospital such as pharmacies, food joints, hotels etc. Further, a standalone pharmacy chain has gained a strong foothold in Chinar as they expand their reach into Tier-3 cities.",
+      "When it comes to KindCare, a significant proportion of its patients are outpatients with a substantial number seeking emergency services. As the sole 600-bed hospital in the region, KindCare plays a crucial role in medical services, and receives generous funding from two major corporations operating locally, further enabling KindCare to cater to the growing medical needs of the community.",
+      "During the COVID-19 pandemic, KindCare made significant investment in enhancing internet connectivity, enabling many doctors, and the majority of administrative staff, to seamlessly work remotely. This investment also allowed KindCare to bring in doctors from other cities through remote care.",
+      "Further, COVID-19 was a wakeup call for KindCare to enhance their infrastructure. Though KindCare made significant improvements, they kept the major renovations on hold due to the constant flow of patients. KindCare believes that if the held renovations are not taken up on an urgent basis now, the operations at the hospital will get obstructed."
+    ],
+    "questions": [
+      {
+        "number": 16,
+        "body": [
+          "KindCare feels that it needs to be better prepared before a similar situation like COVID-19 chances upon the city again. The hospital decides to invest immediately in improving their infrastructure. However, this would mean that, temporarily, it should either reduce, or shut down the operations of a few departments. It is considering the following options:",
+          "A) Reduce their outpatient capacity to half",
+          "B) Shut down the cafeteria for the period of renovation",
+          "C) Ask their administrative staff to work remotely",
+          "D) Strip the pharmacy operations down to emergency and critical medications",
+          "E) Shut down the medical lab, and arrange medical tests from a local lab",
+          "Which of the following combinations will LEAST affect the functioning of the hospital?"
+        ],
+        "options": [
+          [
+            "ACD"
+          ],
+          [
+            "BCD"
+          ],
+          [
+            "ABC"
+          ],
+          [
+            "BCE"
+          ],
+          [
+            "ABE"
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "KindCare’s management must plan the renovations. Patients, families and hospital staff depend on the services affected. Nearby pharmacies, food outlets and laboratories provide alternatives for some services.",
+          "EXPLANATION OF PARENT CASELET",
+          "KindCare handles many outpatient visits and emergencies and is known for its testing lab. It has already invested in technology that lets many staff work remotely. It now needs to carry out major renovations while continuing to serve patients.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "KindCare needs to reduce some services temporarily to renovate. The combination should leave the hospital’s most important work running with as little disruption as possible.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Remote administration and a reduced pharmacy are workable, but halving outpatient services affects a large share of the hospital’s patients.",
+          "Option C. Closing the cafeteria and moving administration off-site cause limited disruption. Halving outpatient capacity outweighs those advantages.",
+          "Option D. Closing the cafeteria and shifting administration are feasible. Closing the hospital’s testing lab also moves an important diagnostic service off-site.",
+          "Option E. Closing the cafeteria is relatively manageable. The combination also halves outpatient capacity and closes the testing lab.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option B selects B, C and D. People can use nearby food outlets, administrators already have experience working remotely and the pharmacy can still supply emergency and critical medicines. Outpatient, emergency and diagnostic services can continue."
+        ]
+      },
+      {
+        "number": 17,
+        "body": [
+          "KindCare needs to maintain a large inventory of medicines and other auxiliary supplies in their storage unit. The storage unit ensures adequate and timely supply to Intensive Care Unit and the emergency services, and always runs to capacity. The renovation team suggests that the storage unit be shut down for seven days for urgent renovation. However, the hospital building being old, in the past, renovation work had stretched beyond estimated time. Which of the following actions BEST ensures KindCare operates efficiently during the renovation of the storage unit?"
+        ],
+        "options": [
+          [
+            "Renovate the storage unit part by part while halving the capacity of the emergency services until the renovation completes."
+          ],
+          [
+            "Shut down the hospital until further notice, except for the emergency ward, which can run on outside supplies."
+          ],
+          [
+            "Shut down the cafeteria until further notice and relocate the storage unit."
+          ],
+          [
+            "Rent a large space, about one hour away from the hospital, for seven days."
+          ],
+          [
+            "Start building a new storage facility, as their capacity is already stretched."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "KindCare’s management must plan the renovations. Patients, families and hospital staff depend on the services affected. Nearby pharmacies, food outlets and laboratories provide alternatives for some services.",
+          "EXPLANATION OF PARENT CASELET",
+          "KindCare handles many outpatient visits and emergencies and is known for its testing lab. It has already invested in technology that lets many staff work remotely. It now needs to carry out major renovations while continuing to serve patients.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The storage unit supplies emergency services and the ICU. The renovation may take longer than seven days. The hospital needs supplies to remain easy to reach throughout the work.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Renovating in stages retains some storage but halves emergency capacity during the work.",
+          "Option B. Keeping only the emergency ward open interrupts most of the hospital’s services and leaves that ward reliant on outside supplies.",
+          "Option D. A location an hour away makes timely access harder. A seven-day rental may also be too short if renovation overruns.",
+          "Option E. Building a new facility could address future capacity. It does not provide temporary storage for this renovation.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option C keeps medicines and other supplies on hospital premises by relocating storage to the cafeteria. Staff can still reach supplies promptly, and nearby food outlets give patients and families alternatives while the cafeteria is closed."
+        ]
+      },
+      {
+        "number": 18,
+        "body": [
+          "KindCare Hospital has to renovate its storage unit, given the complexity of the medicines and the need to store other critical supplies. The renovation is supposed to take seven days. However, as the work starts, the team entrusted with the work realizes that the work will take more than 15 days. KindCare feels that even this revised estimate is modest. Already the outpatient services are affected, and people visiting the hospital are being turned away. Stretching it further will attract a strong public resentment.",
+          "Which of the following actions offers the MOST sustainable solution for KindCare to reduce the number of patients being turned away?"
+        ],
+        "options": [
+          [
+            "Resume some operations from rented spaces, scattered around the region."
+          ],
+          [
+            "Start reduced operations gradually, and hire a team of experts to find ways to expedite the renovation."
+          ],
+          [
+            "Arrange with a larger hospital, in Shamili, to take over their critical patients."
+          ],
+          [
+            "Bring in a reputed renovation team at triple the cost, which guarantees to finish this work in three days."
+          ],
+          [
+            "Stop the renovation work immediately, and resume normal operations."
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "KindCare’s management must plan the renovations. Patients, families and hospital staff depend on the services affected. Nearby pharmacies, food outlets and laboratories provide alternatives for some services.",
+          "EXPLANATION OF PARENT CASELET",
+          "KindCare handles many outpatient visits and emergencies and is known for its testing lab. It has already invested in technology that lets many staff work remotely. It now needs to carry out major renovations while continuing to serve patients.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The work is expected to take more than fifteen days, and people seeking outpatient care are already being turned away. The question asks how KindCare can reduce that disruption while completing the renovation.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Rented spaces could restore some services, but scattered sites would make it harder to coordinate staff, supplies and patients.",
+          "Option B. Reduced operations could help some patients. The proposal gives no clear completion date and leaves the hospital operating at reduced capacity.",
+          "Option C. Referring critical patients to Shamili helps a different group from the outpatients currently being turned away.",
+          "Option E. Stopping the renovation would defer the storage problem and could require another closure when work resumes.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option D is expensive, but the replacement team guarantees completion in three days. This shortens the period in which patients are turned away and completes the work the hospital needs without another interruption for the same renovation."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2025-dm-7",
+    "year": 2025,
+    "title": "Caselet 7",
+    "passage": [
+      "Read the following scenario and answer the THREE questions that follow.",
+      "Comprehension:",
+      "Sundaram Stores operated in a gated community, situated about 30 Kilometers away from the main town. The store owner Mr. Sundareswaran Pichaimuthu, or Sundaram as he was called by everyone, secured a space in the gated society through a competitive bidding process. The residents’ association, led by Mr. Thangamoorthy Selvaganapathy, selected Sundaram over three other bidders, based on his willingness to pay the highest rent. Desperate to augment his post-retirement income, Sundaram agreed to pay a very high rent, banking on the prospect of generating exceptional revenue from the gated community.",
+      "Sundaram was awarded the contract to establish the store, with provisions for a review every three years. Feeling elated during the meeting with the residents’ association to finalize the contract, he enthusiastically committed to offering a 15% discount on all groceries and stationary, cementing goodwill and reinforcing the partnership established through the contract. The association was delightedly taken aback by his generous assurance. Sundaram hoped to make up the difference through volume.",
+      "Although his sales were strong during the initial months, he soon realized that the SUV-owning residents of the gated community primarily made their purchases at large, branded retail chains in the main town. These stores offered deeper discounts, which he could not afford to compete with. However, gradually, Sundaram store became their go-to store for daily essentials and occasional urgent big purchases such as replacing a broken mixer-grinder."
+    ],
+    "questions": [
+      {
+        "number": 19,
+        "body": [
+          "While reviewing his monthly accounts, Sundaram realized that he was barely breaking even, primarily due to the substantial rent he was paying to the residents’ association. He realized that while his sales were stagnated, the rental costs were contractually scheduled to increase every three years. He was determined to do something to increase his profits.",
+          "Which of the following will be the MOST sustainable way to increase Sundaram’s profits?"
+        ],
+        "options": [
+          [
+            "He should meet with the residents’ association to negotiate a lower rent."
+          ],
+          [
+            "He should advertise about his shop through a leaflet in the gated community."
+          ],
+          [
+            "He should remove all the discounts he was offering and sell at the maximum retail price."
+          ],
+          [
+            "He should offer to procure items unavailable at his shop from the town on residents’ demand."
+          ],
+          [
+            "He should introduce “cheap Wednesdays” where he will sell groceries at 40% discount."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Sundaram operates a store inside a gated community. The residents’ association rents him the space. The residents buy from his store for convenience and from larger retailers in town for other purchases.",
+          "EXPLANATION OF PARENT CASELET",
+          "Sundaram won the contract by offering the highest rent and promised a 15% discount. He expected high sales to make up for the discount. Residents continued to make many purchases in town, but came to rely on his shop for daily essentials and urgent purchases.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "High rent and stagnant sales leave Sundaram close to breaking even. He needs a way to improve profits that can work with the purchases residents already make.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Lower rent would help, but the association chose his offer through competitive bidding and may decline to renegotiate.",
+          "Option B. Leaflets cost money and may have little effect because residents already know about his shop.",
+          "Option D. Bringing items from town adds travel and handling costs, with no clear gain in profit.",
+          "Option E. A 40% discount would cut margins further. Residents might also shift purchases to the discount day.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option C raises the amount Sundaram earns on each item sold without requiring new spending. Residents already rely on his shop for convenience and urgent purchases, giving him a basis for retaining some of that demand after withdrawing the discount."
+        ]
+      },
+      {
+        "number": 20,
+        "body": [
+          "To increase his profits, Sundaram diversified into selling vegetables. Earlier, a vegetable vendor used to visit the gated community once every week. The vendor, after seeing dismal sales ever since Sundaram started selling vegetables, stopped visiting the gated community. The residents’ association did not like losing the rent they were receiving from the vendor. Additionally, the maintenance staff of the gated community benefitted from receiving vegetables either for free or at extremely low prices, as the vendor, reluctant to take back the unsold stock, chose to distribute them at little to no cost. This enabled the residents’ association to retain maintenance staff whose attrition rate was increasing with more gated communities coming up in the nearby area.",
+          "Which of the following options will BEST address the concerns of the residents’ association arising out of Sundaram getting into selling vegetables?"
+        ],
+        "options": [
+          [
+            "The residents’ association should request for bids from various shop owners to open another grocery store in the vacant place."
+          ],
+          [
+            "The residents’ association should ask Sundaram to use the erstwhile space for selling vegetables and pay rent for the same."
+          ],
+          [
+            "The residents’ association should impose a fine on Sundaram since he was not contracted to sell vegetables."
+          ],
+          [
+            "The residents’ association should discount the rent for the vegetable vendor to increase competition and ask him to continue."
+          ],
+          [
+            "The residents’ association should ask Sundaram to give a specific quantity of vegetables to the maintenance staff for free."
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Sundaram operates a store inside a gated community. The residents’ association rents him the space. The residents buy from his store for convenience and from larger retailers in town for other purchases.",
+          "EXPLANATION OF PARENT CASELET",
+          "Sundaram won the contract by offering the highest rent and promised a 15% discount. He expected high sales to make up for the discount. Residents continued to make many purchases in town, but came to rely on his shop for daily essentials and urgent purchases.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The vegetable vendor’s departure costs the association rent and removes a benefit that helped it retain maintenance staff. The best response should address both concerns.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. A second grocery store could provide rent, but it would not bring back the staff’s access to the vendor’s unsold vegetables.",
+          "Option B. Additional rent from Sundaram could replace some income. It gives no reason to expect the staff benefit to return.",
+          "Option C. A fine penalises Sundaram without restoring the vendor’s rent or the staff benefit.",
+          "Option E. Free vegetables from Sundaram would help the staff, but would give the association no rent from the vendor’s former space and would add to Sundaram’s costs.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option D gives the vendor a financial reason to return. If he does, the association can collect some rent again and maintenance staff can regain access to the low-cost or free vegetables they used to receive."
+        ]
+      },
+      {
+        "number": 21,
+        "body": [
+          "Sundaram is a happy man now. He has managed to get contracts with two more nearby gated communities. He feels like the grocery king of the suburb.",
+          "However, his happiness is short-lived as Rush’em, a new startup, begins making waves among gated communities. This app-based startup promises to deliver any grocery item within 15 minutes, leveraging its own large warehouses. Earlier, Rush’em was confined to the main town, but now, the startup has expanded its delivery services to the suburbs, including gated communities where Sundaram operates. Of course, for the suburbs, Rush’em promises delivery within 60 minutes, given the distance.",
+          "Though not an official slogan, the rumour in the market is that Rush’em’s founder inspired her employees by shouting “Rush’em or Crash’em, but Push’em through that door!” Sundaram started losing business to Rush’em. He felt rushed, pushed, and was wondering if his business would come crashing.",
+          "What should Sundaram BEST do to ensure that his revenues do not come down due to Rush’em?"
+        ],
+        "options": [
+          [
+            "Sundaram should not bother since the nearest town is 30 kilometers away."
+          ],
+          [
+            "Sundaram should explore starting his own delivery startup Finish’em, dedicated to the suburb, competing with Rush’em."
+          ],
+          [
+            "Sundaram should employ a few helpers who will do home delivery of his products within 10 minutes across the three gated communities."
+          ],
+          [
+            "Sundaram should demand that his rent be reduced to one-third since Rush’em has free access to these societies"
+          ],
+          [
+            "Sundaram should start giving discounts on every product he sells."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Sundaram operates a store inside a gated community. The residents’ association rents him the space. The residents buy from his store for convenience and from larger retailers in town for other purchases.",
+          "EXPLANATION OF PARENT CASELET",
+          "Sundaram won the contract by offering the highest rent and promised a 15% discount. He expected high sales to make up for the discount. Residents continued to make many purchases in town, but came to rely on his shop for daily essentials and urgent purchases.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Rush’em now delivers to the suburbs within an hour, and Sundaram is already losing sales. He needs an affordable way to compete on delivery convenience.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Distance from town offers little protection now that Rush’em delivers in his communities.",
+          "Option B. Building a delivery start-up would take time and more investment than providing delivery from his existing shops.",
+          "Option D. Lower rent could ease his costs, but it would do nothing to provide the delivery service attracting customers to Rush’em.",
+          "Option E. Discounts could reduce his margins and still leave customers choosing the rival for doorstep delivery.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option C takes advantage of Sundaram’s nearby shops. A few helpers can deliver his existing stock within ten minutes across the three communities, making delivery faster without building a separate delivery business."
+        ]
+      }
+    ]
+  }
+]

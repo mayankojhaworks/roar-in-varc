@@ -1,0 +1,1021 @@
+[
+  {
+    "id": "2023-dm-1",
+    "year": 2023,
+    "title": "Caselet 1",
+    "passage": [
+      "Read the following scenario and answer the THREE questions that follow.",
+      "Bharat Business School (BBS), a premier business school, was renowned for the quality education it provided. Its faculty, known for their domain area expertise and excellence in teaching, competed with each other for a better student feedback. Of late, the institute was finding it difficult to upgrade its course content with rapidly changing global business scenario. The difficulties multiplied when the school realized that some of senior faculty would retire on regular basis, starting in the near future. To overcome these difficulties, BBS decided to recruit young faculty in all the departments (e.g., Economics, Finance, Marketing, HRM, Production etc).",
+      "When the Dean - Academics scanned the applications, she found three distinct types of aspirants viz. (i) A type candidates who were very good teachers, competent at teaching the courses taught by existing faculty members; (ii) B type candidates who were average teachers, competent at creating and teaching new courses that would complement existing courses, taught by the current faculty; (iii) C type candidates were not-so-good teachers, willing to teach any course BBS required.",
+      "Note1: A course is termed complementary when it covers latest content and complements existing courses offered by a department.",
+      "Note2: Each department decides the suite of courses to be offered."
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "body": [
+          "Given the above context, which of the following options will be the BEST recruitment decision for BBS?"
+        ],
+        "options": [
+          [
+            "Hire B type candidates so that all types of courses can be offered to students"
+          ],
+          [
+            "Don’t recruit and request the existing faculty to develop complementary courses"
+          ],
+          [
+            "Hire C type candidates, as they can teach any course"
+          ],
+          [
+            "Hire A type candidates unconditionally and allow them to teach courses taught by the existing faculty"
+          ],
+          [
+            "Hire A type candidates on a condition that they will have to develop complementary courses."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The Dean of Academics oversees recruitment at BBS. Each department decides what to teach. Current faculty, applicants and students are affected by the decisions.",
+          "EXPLANATION OF PARENT CASELET",
+          "BBS needs to keep its teaching strong as senior faculty retire and update its courses as business changes. Type A applicants are strong teachers of existing courses. Type B applicants can develop and teach complementary courses. Type C applicants are willing to teach any course but have weaker teaching skills.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "BBS needs a recruitment decision that preserves teaching quality, prepares for retirements and helps the school update its courses.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Type B applicants can develop complementary courses. Hiring only these applicants leaves BBS without the strong teachers it needs to take over established courses.",
+          "Option B. Asking current faculty to do more leaves the coming staff shortage unresolved and adds work to their existing duties.",
+          "Option C. Willingness to teach any course is useful, but the candidates’ weaker teaching does not protect the school’s standards.",
+          "Option D. Type A applicants can cover established courses. Hiring them unconditionally gives them no explicit responsibility for updating the curriculum.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option E recruits teachers with the skills to teach existing courses and makes the development of complementary courses a condition of hiring. This addresses both the need for strong teaching and the need to update what students learn."
+        ]
+      },
+      {
+        "number": 2,
+        "body": [
+          "Suppose the Dean - Academics wanted to reduce future conflicts and political manoeuvring to ensure harmony among faculty.",
+          "Which of the following options will BEST reduce conflicts and politicking amongst the faculty?"
+        ],
+        "options": [
+          [
+            "Hire B type candidates to teach complementary courses"
+          ],
+          [
+            "Hire C type candidates and allow them to teach all types of courses"
+          ],
+          [
+            "Hire A type candidates to teach existing courses and ask existing faculty to teach new courses"
+          ],
+          [
+            "Hire A type candidates, and let the new as well as existing faculty offer same courses"
+          ],
+          [
+            "Hire B type candidates and allow them to teach all kinds of courses"
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The Dean of Academics oversees recruitment at BBS. Each department decides what to teach. Current faculty, applicants and students are affected by the decisions.",
+          "EXPLANATION OF PARENT CASELET",
+          "BBS needs to keep its teaching strong as senior faculty retire and update its courses as business changes. Type A applicants are strong teachers of existing courses. Type B applicants can develop and teach complementary courses. Type C applicants are willing to teach any course but have weaker teaching skills.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The Dean is now trying to reduce conflict among faculty. Look for an arrangement that gives new and existing teachers distinct responsibilities and limits competition over who teaches the same courses.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option B. Giving Type C recruits access to all courses creates overlap in teaching assignments and does little to protect course quality.",
+          "Option C. This preserves strong teaching in existing courses, but displaces current faculty from courses they know and asks them to take on different work.",
+          "Option D. Having both groups offer the same courses creates direct competition for assignments and students.",
+          "Option E. Type B recruits can develop complementary courses, but letting them teach everything creates unnecessary overlap with existing faculty.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option A gives Type B recruits responsibility for complementary courses while current faculty continue teaching established courses. Their work adds to the department’s offerings and gives the two groups less reason to compete over the same courses."
+        ]
+      },
+      {
+        "number": 3,
+        "body": [
+          "Suppose the Dean-Academics wanted to ensure the most efficient utilization of faculty resources. Which of the following hiring decisions will ensure the MOST efficient utilization of faculty resources?"
+        ],
+        "options": [
+          [
+            "Hire A type candidates and let the new as well as existing faculty teach same courses"
+          ],
+          [
+            "Hire B type candidates to teach complementary courses"
+          ],
+          [
+            "Ask existing faculty to develop complementary courses"
+          ],
+          [
+            "Hire C type candidates and assign them teaching-assistant responsibilities"
+          ],
+          [
+            "Hire A type candidates, capable of developing complementary courses"
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The Dean of Academics oversees recruitment at BBS. Each department decides what to teach. Current faculty, applicants and students are affected by the decisions.",
+          "EXPLANATION OF PARENT CASELET",
+          "BBS needs to keep its teaching strong as senior faculty retire and update its courses as business changes. Type A applicants are strong teachers of existing courses. Type B applicants can develop and teach complementary courses. Type C applicants are willing to teach any course but have weaker teaching skills.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The Dean wants to use faculty resources efficiently. The strongest choice should cover regular teaching and help develop new courses without duplicating work unnecessarily.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Hiring Type A candidates to teach exactly the same courses as current faculty can duplicate coverage without adding new content.",
+          "Option B. Type B candidates bring useful course development skills, but are described as average teachers. This option does less to cover the need for strong teaching as staff retire.",
+          "Option C. Giving course development entirely to existing faculty adds to their workload and does not provide replacements for retiring staff.",
+          "Option D. Assigning teaching assistants may help with some tasks, but it does little to fill the need for strong teachers who can develop courses.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option E specifies Type A candidates who can also develop complementary courses. The same recruits can contribute to high-quality teaching and update the courses offered, making better use of each appointment."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2023-dm-2",
+    "year": 2023,
+    "title": "Caselet 2",
+    "passage": [
+      "Read the following scenario and answer the THREE questions that follow.",
+      "During the floods of 2018-2019, a group of philanthropists led by Niyabuddin, wished to open free food centre for the needy. Their motto was that “no human should be hungry.” Nothing gives more satisfaction to the philanthropists than to see the hungry eat to the fullest.",
+      "Post Covid-19, the group started a food centre by the name Win Borne Life Care Food (WBLCF) in a small town called Palakkad. The centre started gaining popularity as the number of people enjoying free meals increased over time. Initially, WBLCF offered a standardized menu consisting of idli, upma, puttu for breakfast, curd rice for lunch, and idli or upma for supper. Six women were employed by WBLCF to prepare all the meals. As the number of diners increased, they started expecting a variety in the menu.",
+      "At WBLCF, not all the diners eat \"free\": while two-thirds of diners get free food, one-third would donate some amount to a transparent charity box kept at the entrance. For example, a man donated Rs. 500 after consuming two idlis, and a woman approached Niyabuddin and inquired about donating 10 kilogrammes of rice. Those who could not afford to donate, were often seen prostrating worshipfully in front of the charity box.",
+      "Some caring individuals made monetary donation while others donated rice, fruits and vegetables to WBLCF. Further, the centre received enquiries from many locals on how they could contribute to the cause.",
+      "As the centre was lauded for its philanthropic work by people of the town, Niyabuddin intended to replicate the initiative in the nearby districts. However, he is concerned about the cost that goes into running the centre. Almost 75 percent of the donated amount goes into buying the cooking ingredients, while the rest goes into paying salaries, operations and maintenance costs."
+    ],
+    "questions": [
+      {
+        "number": 4,
+        "body": [
+          "From the following, choose the MOST important challenge that Niyabuddin has to overcome to sustain WBLCF."
+        ],
+        "options": [
+          [
+            "Getting enough finances and donations"
+          ],
+          [
+            "Paying salaries to employees"
+          ],
+          [
+            "Attracting enough diners"
+          ],
+          [
+            "Having enough cooks and employees"
+          ],
+          [
+            "Preparing only local dishes for diners"
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Niyabuddin leads the philanthropists who run WBLCF. Six women prepare the meals. Diners include people who eat for free and people who donate. Other members of the community also contribute.",
+          "EXPLANATION OF PARENT CASELET",
+          "WBLCF wants hungry people to eat their fill. As demand and expectations about the menu grow, Niyabuddin is thinking about starting centres in nearby districts. Ingredients account for most of the money the centre spends.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Niyabuddin wants to sustain the food centre. The question asks which challenge matters most to its ability to keep serving meals.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option B. Paying salaries is essential, but it is one of several expenses the centre must cover.",
+          "Option C. The centre is already drawing more diners. Its problem is finding the resources to feed them.",
+          "Option D. Having enough staff matters, but the centre must be able to pay them and buy ingredients before it can use their labour.",
+          "Option E. Menu variety may matter to diners. It is less fundamental than having the supplies and money to prepare meals at all.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option A covers the underlying need. The centre depends on donations and other contributions to buy ingredients, pay staff and meet operating costs. Without enough resources for these recurring expenses, it cannot sustain the current service."
+        ]
+      },
+      {
+        "number": 5,
+        "body": [
+          "Niyabuddin realised that on some days the food was wasted while on other days diners went back hungry. He sought advice from a consultant friend on how to reduce wastage. The consultant suggested the following:",
+          "1. Launch a mobile app so that diners can pre-inform their arrival to WBLCF.",
+          "2. Ask diners who enjoy free meal to distribute excess food to hungry on streets",
+          "3. Ask diners to eat less as it is good for health",
+          "4. Preach people to eat less",
+          "5. Ration amount of food to be served to the diners",
+          "Which of the above ideas will not be consistent with the core ethos of WBLCF?"
+        ],
+        "options": [
+          [
+            "2, 3 & 5"
+          ],
+          [
+            "3, 4 & 5"
+          ],
+          [
+            "1, 3 & 4"
+          ],
+          [
+            "2, 3 & 4"
+          ],
+          [
+            "1, 2 & 3"
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Niyabuddin leads the philanthropists who run WBLCF. Six women prepare the meals. Diners include people who eat for free and people who donate. Other members of the community also contribute.",
+          "EXPLANATION OF PARENT CASELET",
+          "WBLCF wants hungry people to eat their fill. As demand and expectations about the menu grow, Niyabuddin is thinking about starting centres in nearby districts. Ingredients account for most of the money the centre spends.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Some days the centre has excess food and on other days people go hungry. The question asks which ideas conflict with its commitment to letting hungry diners eat their fill.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. It correctly includes 3 and 5, but 2 would help distribute surplus food to other hungry people.",
+          "Option C. It correctly includes 3 and 4. Advance notice in 1 can help the centre estimate demand without limiting what diners eat.",
+          "Option D. It identifies the two suggestions that tell people to eat less, but includes redistribution and leaves out rationing.",
+          "Option E. Only 3 directly conflicts with the mission. Planning for demand and giving excess food to hungry people are consistent with it.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option B gives 3, 4 and 5. Suggestions 3 and 4 tell people to eat less, and 5 limits how much they can be served. Each can leave diners eating less than they need, contrary to the centre’s aim."
+        ]
+      },
+      {
+        "number": 6,
+        "body": [
+          "Niyabuddin wanted to conserve local recipes that can be used to prepare mouth-smacking dishes for the diners.",
+          "Which of the following could be the BEST way to conserve local recipes?"
+        ],
+        "options": [
+          [
+            "Hold a weekly competition for the best local dish and get it judged and documented by local volunteers"
+          ],
+          [
+            "Request a lady once a week in Palakkad to cook food at WBLCF on voluntary basis and document the recipes"
+          ],
+          [
+            "Tie up with one of food delivery partners to help them document the recipes"
+          ],
+          [
+            "Tie-up with the chef of the best restaurant in Palakkad to document recipes"
+          ],
+          [
+            "Ask free diners to contribute towards one recipe for a dish and give them the responsibility to document it"
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Niyabuddin leads the philanthropists who run WBLCF. Six women prepare the meals. Diners include people who eat for free and people who donate. Other members of the community also contribute.",
+          "EXPLANATION OF PARENT CASELET",
+          "WBLCF wants hungry people to eat their fill. As demand and expectations about the menu grow, Niyabuddin is thinking about starting centres in nearby districts. Ingredients account for most of the money the centre spends.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Niyabuddin wants to preserve local recipes for use at the centre. The best approach should bring in a range of recipes and provide a regular way to record them.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option B. Inviting one cook per week can preserve a recipe, but a competition can involve several local cooks at a time.",
+          "Option C. A delivery partner can transport food, but that role gives no particular way to find and document local recipes.",
+          "Option D. A chef can offer expertise. Recipes from a single restaurant would represent a narrower set of cooking traditions.",
+          "Option E. Diners may know useful recipes, but drawing only on their contributions leaves out other local cooks and gives less structure to the recording process.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option A invites local cooks to share dishes regularly and asks volunteers to judge and document them. This gives WBLCF a systematic way to preserve a wider range of recipes from the community."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2023-dm-3",
+    "year": 2023,
+    "title": "Caselet 3",
+    "passage": [
+      "Go through the following scenario and answer the THREE questions that follow.",
+      "To prepare a dish (e.g., Dosa- Sambhar, Idli-chutney, Rajma-Chawal, Mawa-Bati), the chef has to finish nine activities, some of which could be done simultaneously, while others could not be done simultaneously (see diagram). One of the challenges faced by the chef was to precisely calculate the preparation time of a dish and communicate the waiting time to the customers.",
+      "However, based on the past data, the chef had an idea about approximate time taken to complete each activity. He had noted down the best (optimistic), worst (pessimistic) and most likely (most commonly observed) time to finish each of the nine activities. Further, the chef realised that frequency of occurrence of most likely time was 66.666%, and the frequency of occurrence of pessimistic and optimistic times were 16.666% each. The diagram below shows the activities involved and the table shows the optimistic, pessimistic, and most likely times for each activity. Time is indicated in minutes in the table below.",
+      "Activity diagram",
+      "A → B → D → F → G → I",
+      "A → C → E → H → I",
+      "Activity | Optimistic (16.666%) | Pessimistic (16.666%) | Most likely (66.666%)",
+      "A        | 1                    | 1                     | 1",
+      "B        | 2                    | 3                     | 3",
+      "C        | 10                   | 13                    | 12",
+      "D        | 5                    | 5                     | 5",
+      "E        | 3                    | 6                     | 4",
+      "F        | 1                    | 1                     | 1",
+      "G        | 5                    | 10                    | 7",
+      "H        | 9                    | 13                    | 10",
+      "I        | 5                    | 5                     | 5",
+      "The expected time to prepare the dish is the weighted average of optimistic, pessimistic and most likely time."
+    ],
+    "questions": [
+      {
+        "number": 7,
+        "body": [
+          "Which of the following is the expected wait time for the chef to communicate to the customers?"
+        ],
+        "options": [
+          [
+            "Approx. 22.0"
+          ],
+          [
+            "Approx. 51.0"
+          ],
+          [
+            "Approx. 47.3"
+          ],
+          [
+            "Approx. 32.3"
+          ],
+          [
+            "Approx. 40.0"
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The chef plans and carries out the activities needed to prepare the dish. Customers rely on the waiting time the chef communicates.",
+          "EXPLANATION OF PARENT CASELET",
+          "The dish requires nine activities. A comes first, after which two branches can run in parallel. I can begin only after both branches finish. The table gives optimistic, pessimistic and most likely durations for each activity.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The question asks for the expected preparation time. Average each activity’s three durations using weights of approximately one-sixth, one-sixth and four-sixths. Then follow the order shown in the diagram.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. About 22 minutes is too short because it leaves insufficient time for the longer branch and the final activity.",
+          "Option B. About 51 minutes is too long. It gives too much weight to time spent on activities that can take place in parallel.",
+          "Option C. About 47.3 minutes exceeds the elapsed time because both branches start after A and can run together.",
+          "Option E. About 40 minutes also exceeds the result from the weighted activity times.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option D gives about 32.3 minutes. After A takes 1 minute, B–D–F–G takes 16 minutes and C–E–H takes about 26.33 minutes. The longer branch determines when I can start. Adding I’s 5 minutes gives 1 + 26.33 + 5, or about 32.33 minutes."
+        ]
+      },
+      {
+        "number": 8,
+        "body": [
+          "Customer dissatisfaction is the difference of actual waiting time (AWT) and expected waiting time (EWT). AWT is the actual time spent by customer before being served the dish. EWT of the customer is the time communicated by the chef.",
+          "What is the minimum waiting time (EWT) that the chef should communicate to minimise customer dissatisfaction?"
+        ],
+        "options": [
+          [
+            "38"
+          ],
+          [
+            "33"
+          ],
+          [
+            "40"
+          ],
+          [
+            "42"
+          ],
+          [
+            "35"
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The chef plans and carries out the activities needed to prepare the dish. Customers rely on the waiting time the chef communicates.",
+          "EXPLANATION OF PARENT CASELET",
+          "The dish requires nine activities. A comes first, after which two branches can run in parallel. I can begin only after both branches finish. The table gives optimistic, pessimistic and most likely durations for each activity.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The chef wants the smallest quoted time that also covers the longest wait in the table. Under the solution’s interpretation, a customer is dissatisfied when preparation runs beyond the quoted time.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option B. A quote of 33 minutes is below the 38-minute maximum and can leave the customer waiting longer than promised.",
+          "Option C. A quote of 40 minutes covers the longest wait, but 38 minutes is enough.",
+          "Option D. A quote of 42 minutes also covers the longest wait. It exceeds the necessary time by 4 minutes.",
+          "Option E. A quote of 35 minutes leaves up to 3 minutes of unaccounted waiting.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option A gives 38 minutes. With pessimistic times, A takes 1 minute, B–D–F–G takes 19 minutes and C–E–H takes 32 minutes. I starts after the 32-minute branch and takes 5 more minutes. The smallest quote covering that schedule is 1 + 32 + 5."
+        ]
+      },
+      {
+        "number": 9,
+        "body": [
+          "Which of the following is the MOST volatile activity for the chef?"
+        ],
+        "options": [
+          [
+            "G"
+          ],
+          [
+            "B"
+          ],
+          [
+            "C"
+          ],
+          [
+            "H"
+          ],
+          [
+            "E"
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The chef plans and carries out the activities needed to prepare the dish. Customers rely on the waiting time the chef communicates.",
+          "EXPLANATION OF PARENT CASELET",
+          "The dish requires nine activities. A comes first, after which two branches can run in parallel. I can begin only after both branches finish. The table gives optimistic, pessimistic and most likely durations for each activity.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "To compare volatility, use the largest gap between an activity’s weighted average and either of its extreme times.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option B. B averages about 2.83 minutes. Its largest gap is about 0.83 minutes.",
+          "Option C. C averages about 11.83 minutes. Its largest gap is about 1.83 minutes.",
+          "Option D. H averages about 10.33 minutes. Its largest gap is about 2.67 minutes.",
+          "Option E. E averages about 4.17 minutes. Its largest gap is about 1.83 minutes.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option A identifies G. Its weighted average is about 7.17 minutes. The gap from this average to the pessimistic time of 10 minutes is about 2.83 minutes, the largest gap among the listed activities."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2023-dm-4",
+    "year": 2023,
+    "title": "Caselet 4",
+    "passage": [
+      "Read the following scenario and answer the THREE questions that follow.",
+      "Arti, CEO of an FMCG company, was under pressure from the Board of Governors (BoG) to increase diversity in the workforce. The board wanted the company to hire candidates with vision impairment*, as it believed that they contributed to organizations in many unique ways.",
+      "The CEO was apprehensive of hiring visually impaired candidates; she was not sure about the feasibility of accommodating them in the current setting. Moreover, Arti was unsure as to how the visually impaired could contribute meaningfully to the organization.",
+      "(* A person, with a vision impairment in a range of 60-100 percent, is referred to as a visually impaired person. A person with 100 percent vision impairment cannot see at all.)"
+    ],
+    "questions": [
+      {
+        "number": 10,
+        "body": [
+          "The following arguments were presented to Arti about the candidates with vision impairment:",
+          "1.Visually impaired can do some activities better than the normal people and hence complement other employees.",
+          "2.Visually impaired can motivate other employees to work harder.",
+          "3. Visually impaired can act as a role model for other disadvantaged people in the society",
+          "4. Visually impaired can work harder to prove themselves",
+          "5. Hiring visually impaired people may enhance organizational reputation which may consequently lead to better sales.",
+          "6. Visually impaired have to be paid 20 percent extra salary.",
+          "From the above arguments, which of the following options indicate that CEO’s apprehensions are misplaced?"
+        ],
+        "options": [
+          [
+            "1,2,3,4,5 Only"
+          ],
+          [
+            "1,2,3,4,5&6"
+          ],
+          [
+            "1,2,3,4 Only"
+          ],
+          [
+            "1,2,4,6 Only"
+          ],
+          [
+            "1,2,4,5 Only"
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Arti is the CEO. The Board of Governors wants a more diverse workforce. Candidates with vision impairment and the company’s current employees are affected by the hiring decision.",
+          "EXPLANATION OF PARENT CASELET",
+          "The board believes that candidates with vision impairment can make useful contributions. Arti wants to know what they can contribute and whether the workplace can accommodate them.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The question asks which arguments give Arti reasons to reconsider her doubts. Treat the statements as proposed arguments and distinguish potential benefits from an additional cost.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option B. It includes the five possible benefits, but statement 6 raises a cost concern rather than easing Arti’s doubts.",
+          "Option C. It excludes the cost concern, but leaves out the possible benefit to the company’s reputation and sales.",
+          "Option D. It includes several possible benefits and also includes the extra salary cost. That cost gives Arti another concern to assess.",
+          "Option E. It excludes the cost concern, but leaves out the possible role-model effect described in statement 3.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option A includes 1 through 5. They point to possible contributions through complementary skills, effects on colleagues, a role-model effect, individual effort and reputation. Statement 6 describes an extra cost and therefore belongs outside the set of arguments supporting the hire."
+        ]
+      },
+      {
+        "number": 11,
+        "body": [
+          "Arti wanted to follow the suggestion given by the Board of Governors; however, she was not sure if the company was ready to accommodate candidates with 100 percent visual impairment. Also, the concern of involving such employees in meaningful activities was constantly bothering her. Hence, she constituted a committee to come up with recommendations that would help the company in hiring 100 percent visually impaired employees After two months of deliberations, the committee came up with the following recommendations:",
+          "1. Hire visually impaired employees unconditionally as it is any company’s social responsibility",
+          "2. Hire visually impaired employees in the activities they can contribute",
+          "3. Ensure visually impaired friendly office space, food courts, restrooms, parking etc.",
+          "4. Allow guide dogs to assist employees with 100 percent vision impairment in the office premises",
+          "Which of the following options will BEST allay concerns as well as be fair to all stakeholders?"
+        ],
+        "options": [
+          [
+            "3 & 4 Only"
+          ],
+          [
+            "2, 3 & 4 Only"
+          ],
+          [
+            "1, 3 & 4 Only"
+          ],
+          [
+            "1 & 3 Only"
+          ],
+          [
+            "1, 2 & 3 Only"
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Arti is the CEO. The Board of Governors wants a more diverse workforce. Candidates with vision impairment and the company’s current employees are affected by the hiring decision.",
+          "EXPLANATION OF PARENT CASELET",
+          "The board believes that candidates with vision impairment can make useful contributions. Arti wants to know what they can contribute and whether the workplace can accommodate them.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Arti wants people with complete vision impairment to have meaningful work and be able to use the workplace. The question asks for a combination that addresses both concerns.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Accessible facilities and guide dogs help people use the workplace. This combination does not address which work they could do.",
+          "Option C. It provides accessibility and assistance, but unconditional hiring leaves the question of matching people to suitable roles unanswered.",
+          "Option D. It calls for hiring and accessible facilities. It leaves out both the match to suitable work and the provision for guide dogs.",
+          "Option E. It includes matching people to roles and adapting the office. It leaves out guide dogs and also adds unconditional hiring.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option B includes 2, 3 and 4. It matches people to work they can contribute to, makes the premises accessible and allows guide dogs where needed. Together, the three measures address the job itself and the conditions needed to do it."
+        ]
+      },
+      {
+        "number": 12,
+        "body": [
+          "Suresh refuses to be served coffee by visually impaired baristas, but he does believe in donating to the visually impaired. The following statements could explain why Suresh does not want to be served by visually impaired baristas.",
+          "1. He thinks that visually impaired are inefficient at serving coffee.",
+          "2. His parents have taught him to donate, instead of accepting services from challenged individuals.",
+          "3. He believes that his refusal to be served will have adverse consequences.",
+          "4. He feels joyous amongst visually impaired; sharing his life and caring for them.",
+          "From the following, choose the option that BEST explains Suresh’s biased behaviour."
+        ],
+        "options": [
+          [
+            "1,3,4 Only"
+          ],
+          [
+            "1,2,4 Only"
+          ],
+          [
+            "1,2,3,4"
+          ],
+          [
+            "1,2 Only"
+          ],
+          [
+            "2,3,4 Only"
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Arti is the CEO. The Board of Governors wants a more diverse workforce. Candidates with vision impairment and the company’s current employees are affected by the hiring decision.",
+          "EXPLANATION OF PARENT CASELET",
+          "The board believes that candidates with vision impairment can make useful contributions. Arti wants to know what they can contribute and whether the workplace can accommodate them.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Suresh is willing to donate but refuses service from a barista with vision impairment. The answer must explain why he rejects the service despite being willing to help.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Statement 1 provides a reason for refusing. Statements 3 and 4 do not explain why he refuses service.",
+          "Option B. Statements 1 and 2 explain his behaviour. The positive feelings in statement 4 add no reason for refusing.",
+          "Option C. It includes the two relevant reasons alongside two statements that do not explain the refusal.",
+          "Option E. Statement 2 can explain why he prefers to donate, but this option omits his assumption about the baristas’ ability.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option D includes 1 and 2. Suresh may doubt the baristas’ ability to serve coffee and may have learnt to donate rather than accept a service. Both statements explain his behaviour without treating his assumptions as facts about the baristas."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2023-dm-5",
+    "year": 2023,
+    "title": "Caselet 5",
+    "passage": [
+      "Read the following scenario and answer the TWO questions that follow.",
+      "Moonlighting is the practice of working for one organisation while also accepting additional responsibilities and jobs, typically without the employer's knowledge in another organization. It is named as such because it is typically performed at night or on the weekends. “Doing two remote jobs at once was already happening; it was the biggest open secret out there in tech,\" said a US techie.",
+      "Due to weaker margins, major Indian IT companies such as Infosys, TCS, and Wipro announced that they would delay, postpone, or reduce variable pay-outs to employees for the first quarter of fiscal year 2023. This drew attention to Moonlighting.",
+      "The Indian IT industry was divided on the issue of Moonlighting. Some considered it unethical, while others viewed it as an urgent necessity. Infozeta Chairman Patrick's stance on this matter was crystal clear. \"There is a great deal of talk about people working part-time in the tech industry. This is cheating, pure and simple,\" he had tweeted.",
+      "However, McMillan, CEO of Betauniverse, does not consider Moonlighting as \"cheating.\". \"Employment is a contract between an employer who pays me for working 'n' number of hours per day,\" he explained. “Now, what I do after that time is entirely up to me; I can do whatever I please.\""
+    ],
+    "questions": [
+      {
+        "number": 13,
+        "body": [
+          "Which of the following options will have the LEAST negative consequence on Moonlighting employees?"
+        ],
+        "options": [
+          [
+            "Employer reducing daily working hours from eight hours to six hours"
+          ],
+          [
+            "Increased family problems because employees will not spend quality time at home"
+          ],
+          [
+            "Poor physical health of employees because of excess work"
+          ],
+          [
+            "Employees's performance may be adversely affected because of over working"
+          ],
+          [
+            "Employer reducing salaries of employees because of Moonlighting"
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Employees considering extra work and their primary employers are the main stakeholders. Patrick and McMillan represent different views within the IT industry.",
+          "EXPLANATION OF PARENT CASELET",
+          "The case describes moonlighting as taking additional work while employed elsewhere. Changes to variable pay drew attention to the practice. Patrick sees it as cheating, while McMillan believes employees can decide how to spend their time outside contracted hours.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The question asks which consequence would do the least harm to employees who take on additional work.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option B. Less time with family can strain relationships.",
+          "Option C. Excess work can harm physical health and make the arrangement difficult to sustain.",
+          "Option D. A decline in performance can harm an employee’s position in their main job.",
+          "Option E. A pay cut directly reduces earnings from the main job.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option A reduces regular working hours from eight to six. It gives employees more time to manage their other commitments. The option specifies no pay cut, and it avoids the direct harm to family life, health, performance or earnings described in the other choices."
+        ]
+      },
+      {
+        "number": 14,
+        "body": [
+          "Mr. Q is an IT professional who works for a small company in Bangalore. His office hours are from 2:00 p.m. to 10:00 p.m.; thus, he wants to utilize his morning time. He thought of taking up extra work; however, he is not sure about the righteousness of his decision. His company does not have any clear policy on Moonlighting. As he is confused, he seeks opinions of the people who work in his industry to understand ethical dimension of Moonlighting. The following opinions are shared with Mr. Q:",
+          "Opinion 1: Moonlighting is unacceptable since the employer has a complete right over the employee.",
+          "Opinion 2: Moonlighting is a choice of the employee, and that the employer has no authority over the employee's conduct after office hours.",
+          "Opinion 3: Moonlighting leads to employee missing out on important organizational work.",
+          "Opinion 4: While Moonlighting, the employee might unknowingly leak critical information gained from one organization to the other.",
+          "Opinion 5: It is OK to Moonlight as employers are exploitative and underpay employees.",
+          "Given the abovementioned opinions, which of the following combinations will BEST help Mr. Q to realize that Moonlighting is unethical?"
+        ],
+        "options": [
+          [
+            "Opinions 2 & 4"
+          ],
+          [
+            "Opinions 3 & 4"
+          ],
+          [
+            "Opinions 1 & 5"
+          ],
+          [
+            "Opinions 2 & 3"
+          ],
+          [
+            "Opinions 2 & 5"
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Employees considering extra work and their primary employers are the main stakeholders. Patrick and McMillan represent different views within the IT industry.",
+          "EXPLANATION OF PARENT CASELET",
+          "The case describes moonlighting as taking additional work while employed elsewhere. Changes to variable pay drew attention to the practice. Patrick sees it as cheating, while McMillan believes employees can decide how to spend their time outside contracted hours.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Mr. Q is considering extra work in the mornings. His company has no clear policy. The question asks which combination gives him the strongest ethical reasons to reconsider.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Opinion 4 raises a confidentiality risk, but opinion 2 defends the freedom to take on additional work and leaves out the concern about missed duties.",
+          "Option C. Opinion 1 opposes moonlighting on the basis of an employer’s control, while opinion 5 defends it. The pair gives no clear account of the duties at risk.",
+          "Option D. Opinion 3 raises concern about missed work. Opinion 2 defends individual choice and leaves out the confidentiality issue.",
+          "Option E. Both opinions offer reasons for allowing moonlighting. Neither sets out a duty that the second job might compromise.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option B includes opinions 3 and 4. A second job could lead Mr. Q to neglect work he owes his main employer. It could also put confidential information at risk. These are two concrete ethical concerns even in the absence of an explicit policy."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2023-dm-6",
+    "year": 2023,
+    "title": "Caselet 6",
+    "passage": [
+      "Read the following scenario and answer the TWO questions that follow.",
+      "The CEO of the Jamshedpur Tea Factory (JTF) was in a quandary over employees skipping work. It was becoming increasingly difficult for him to identify employees who faked illness to skip work. The work of the employees was complex and intricate, and they had to report to eight supervisors. “Faking illness” made it difficult for JTF to judiciously decide on “Promotion” and “Training” of employees. An employee could only be promoted on the completion of a multi-skilling training program. Further, to be nominated for the training program, an employee must be recommended by a minimum of six supervisors. JTF wanted to promote only sincere and deserving employees.",
+      "The CEO was thinking of changing the policy regarding leave, training & promotion."
+    ],
+    "questions": [
+      {
+        "number": 15,
+        "body": [
+          "Which of the following will be the MOST efficient course of action for JTF and yet be fair to the employees?"
+        ],
+        "options": [
+          [
+            "Let supervisors decide on the leave of an employee."
+          ],
+          [
+            "Let the CEO office decide on promotion but each supervisor will decide on the leave."
+          ],
+          [
+            "Let the CEO office decide on the leave as well as promotions."
+          ],
+          [
+            "Let status quo continue"
+          ],
+          [
+            "Let the CEO office decide on leave but supervisors will recommend promotions."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The CEO manages leave and promotion policy at JTF. Eight supervisors oversee each employee. Employees depend on fair leave and training decisions to have a chance of promotion.",
+          "EXPLANATION OF PARENT CASELET",
+          "JTF has trouble distinguishing genuine illness from false claims. Promotion requires completing training in several skills. To be nominated for that training, an employee needs support from at least six supervisors.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The CEO wants a fair and efficient process for leave, training and promotion. The company needs consistent leave decisions and input from supervisors who observe the employees’ work.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Supervisor control over leave can produce different standards for similar requests. The option gives no improvement to the promotion process.",
+          "Option B. Leaving leave decisions to individual supervisors can make the standards inconsistent. Giving promotions to the CEO’s office also removes the explicit role of supervisors in recommending candidates.",
+          "Option C. A single leave authority is useful. Centralising promotion as well risks losing the supervisors’ direct knowledge.",
+          "Option D. The present arrangement has already made it hard to identify deserving employees. Keeping it leaves that problem unresolved.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option E gives the CEO’s office responsibility for leave so requests can be judged consistently. It retains the supervisors’ input on promotion because they have direct knowledge of the employees’ work. The policy uses the two groups where their roles are most useful."
+        ]
+      },
+      {
+        "number": 16,
+        "body": [
+          "Which of the following policies will be MOST prone to error while selecting deserving and sincere employees?"
+        ],
+        "options": [
+          [
+            "Outsource all leave decisions to a doctor whose judgment will be final"
+          ],
+          [
+            "Let the CEO office decide on promotions but supervisors will decide on the leave."
+          ],
+          [
+            "Outsource all leave decisions to a lawyer whose judgement will be final"
+          ],
+          [
+            "Let the CEO office decide on leave but supervisors will recommend the promotion."
+          ],
+          [
+            "Let the CEO office decide on the leave as well as promotions."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The CEO manages leave and promotion policy at JTF. Eight supervisors oversee each employee. Employees depend on fair leave and training decisions to have a chance of promotion.",
+          "EXPLANATION OF PARENT CASELET",
+          "JTF has trouble distinguishing genuine illness from false claims. Promotion requires completing training in several skills. To be nominated for that training, an employee needs support from at least six supervisors.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The question reverses the earlier task. Look for the policy most likely to make mistakes when identifying employees who are sincere and deserve promotion.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. A doctor can bring relevant expertise to decisions about illness. The option does not change who assesses work or recommends promotion.",
+          "Option C. A lawyer is less suited to judging illness than a doctor. This option still gives leave decisions one point of review and does not transfer promotion decisions.",
+          "Option D. Central review can make leave decisions more consistent. Supervisors still contribute what they know about performance.",
+          "Option E. The CEO’s office could miss details about employee performance. It would still use one authority for reviewing leave.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option B leaves leave decisions with several supervisors who may apply different standards, while the CEO’s office decides promotion. This combines inconsistent leave judgements with less direct input from the people who observe the employees’ work."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2023-dm-7",
+    "year": 2023,
+    "title": "Caselet 7",
+    "passage": [
+      "Read the following scenario and answer the THREE questions that follow.",
+      "Dhan, a poor but enterprising 15-year-old, resided in the world’s largest slum in a metropolitan city, along with her widowed mother. The densely packed slum housed about a million people, mostly in rickety one room tenements, connected by labyrinthine lanes and by-lanes. Dhan’s mother worked intermittently as a daily wager in a small savoury factory. For a 15-year-old, Dhan’s life was hectic. She spends two hours every day in fetching water for the household, packing breakfast and lunch for her mother. In addition, she had to prepare supper. On her mother’s insistence, Dhan also attended an evening bridge school run by an NGO. Dhan’s dream was to provide a comfortable life to her mother and take her family out of poverty. Of late, Dhan observed that the customers to a nearby tea-cum-savoury stall (TCS), were mostly the slum dwellers, who thronged the stall for its low prices and lack of alternatives. Further, Dhan gathered that the TCS could not cater to all of its customers, and the owner still made a neat Rs.800 profit per day. Dhan saw that a probable first step towards her family’s economic independence could be to own her own TCS."
+    ],
+    "questions": [
+      {
+        "number": 17,
+        "body": [
+          "From the following, choose the BEST option that will increase Dhan’s chances of realising her dream of starting a venture?"
+        ],
+        "options": [
+          [
+            "Hire someone at Rs.10 per day to fetch water for the household"
+          ],
+          [
+            "Request mother to fetch water for the household"
+          ],
+          [
+            "Request mother to pack her own breakfast and lunch"
+          ],
+          [
+            "Request mother to stop working and be a partner in the new venture"
+          ],
+          [
+            "Stop going to the bridge school"
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Dhan wants to start a venture to improve life for herself and her mother. Her mother earns money intermittently at a savoury factory. The local stall owner and customers are part of the market Dhan has observed.",
+          "EXPLANATION OF PARENT CASELET",
+          "Dhan balances school with household work. The nearby stall attracts customers through low prices and few alternatives. It makes a profit despite being unable to serve everyone, so Dhan sees an opening for a stall of her own.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Dhan wants the strongest practical support for starting the stall. Several options free up some of her time, but the venture also needs someone who can help run it.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Paying for water collection would free time, but it would cost money and give Dhan no partner in the stall.",
+          "Option B. Asking her mother to fetch water shifts the work to someone already trying to earn for the household.",
+          "Option C. Asking her mother to pack meals may save Dhan some time. It does not provide direct help in starting the business.",
+          "Option E. Leaving school gives Dhan more time at the cost of her education. It does not give her help in running the venture.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option D lets Dhan ask her mother to join as a partner. Her mother already has experience working in a savoury factory, and they can share the work of setting up and running the stall. This gives Dhan more direct help with the venture than simply freeing up time."
+        ]
+      },
+      {
+        "number": 18,
+        "body": [
+          "Within two years of establishment, Dhan’s TCS is not only outcompeting its nearest rivals in the slum but has also earned a goodwill for the quality and taste of its products. Hence, it has become famous within the slum as “Dhan Dhana Dhan” brand. Dhan now aspires to expand the reach of her savouries into the metropolitan region. Dhan wishes to scale up her savoury production from 100 kg to 1000 kg per day while maintaining quality. Dhan realizes that her establishment does not have the space for expansion on its own.",
+          "Which of the following options will BEST help Dhan to scale up production with least investment, tightly control quality, and also protect her business interests?"
+        ],
+        "options": [
+          [
+            "Buy additional space within the slum and establish own manufacturing unit"
+          ],
+          [
+            "Outsource the production, along with secret recipes, to a mass savoury production unit outside the slum"
+          ],
+          [
+            "Lease space in the metropolitan region and establish a manufacturing unit of TCS"
+          ],
+          [
+            "Stop catering to the slum dwellers and start serving the metropolitan region exclusively"
+          ],
+          [
+            "Provide the savoury dough and preparation instructions to 100 willing women in the slum and co-opt them as business partners"
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Dhan wants to start a venture to improve life for herself and her mother. Her mother earns money intermittently at a savoury factory. The local stall owner and customers are part of the market Dhan has observed.",
+          "EXPLANATION OF PARENT CASELET",
+          "Dhan balances school with household work. The nearby stall attracts customers through low prices and few alternatives. It makes a profit despite being unable to serve everyone, so Dhan sees an opening for a stall of her own.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Dhan needs to increase output tenfold. She has limited space and wants to invest as little as possible while controlling quality and keeping her recipes safe.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Buying space gives Dhan control, but it requires substantial spending on premises and a manufacturing unit.",
+          "Option B. A large producer could make more savouries, but Dhan would have to hand over her secret recipes and rely on another business to maintain quality.",
+          "Option C. Leasing space avoids buying it, but Dhan would still have to set up a new manufacturing unit.",
+          "Option D. Switching customers changes where the savouries are sold. It does not provide the capacity she needs.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option E adds production capacity through local partners. Dhan can supply the dough and specify how it is prepared without giving away the recipe or paying for a larger factory. Keeping the input and instructions consistent also helps her maintain quality."
+        ]
+      },
+      {
+        "number": 19,
+        "body": [
+          "Dhan with her ingenuity finds a way to scale up her production capacity on her own terms. Though Dhan’s TCS has become the famous “Dhan Dhana Dhan” brand within the slum, it is still unknown to the outside world. Thus, Dhan embarks on the next challenge of creating a market for savouries amongst the masses in the metropolitan region.",
+          "From the following, choose the BEST option that will help Dhan to sell her products, at the lowest price, to a maximum number of metropolitan customers?"
+        ],
+        "options": [
+          [
+            "Hire a celebrity who currently endorses a diamond jewellery brand to endorse the “Dhan Dhana Dhand” brand"
+          ],
+          [
+            "Overwhelm the metropolitan residents with digital advertisements on Instagram."
+          ],
+          [
+            "Engage slum dwellers commuting daily to metropolitan region for work, to sell the products on commission basis"
+          ],
+          [
+            "Hire a few sales executives to sell products of Dhan Dhana Dhan brand"
+          ],
+          [
+            "Reach out to the malls and high-end retail stores in the metropolitan region through a few marketing executives to sell the products"
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Dhan wants to start a venture to improve life for herself and her mother. Her mother earns money intermittently at a savoury factory. The local stall owner and customers are part of the market Dhan has observed.",
+          "EXPLANATION OF PARENT CASELET",
+          "Dhan balances school with household work. The nearby stall attracts customers through low prices and few alternatives. It makes a profit despite being unable to serve everyone, so Dhan sees an opening for a stall of her own.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Dhan can now produce more savouries, but the brand is little known outside the slum. She needs a way to reach many metropolitan customers while keeping selling costs low.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. A celebrity endorsement adds marketing expense without providing a way to get the savouries to customers.",
+          "Option B. Advertising may create awareness, but it can be costly and does not itself provide a means of selling the product.",
+          "Option D. Hiring sales executives adds staff costs and provides a smaller sales network than an existing group of commuters.",
+          "Option E. Malls and high-end stores may reach some customers, but their costs and customer base make them a poor fit for broad, low-price sales.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option C lets Dhan use routes that commuters already travel. Paying them a commission ties the selling expense to actual sales and helps her reach customers in several parts of the city without a large fixed sales cost."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2023-dm-8",
+    "year": 2023,
+    "title": "Caselet 8",
+    "passage": [
+      "Read the following scenario and answer the THREE questions that follow.",
+      "In recent years, complaints of sexual harassment at “Fair Consulting” had increased exponentially. Fair Consulting had a gender-neutral, anti-sexual harassment policy and a committee to adjudicate on complaints. During the hearing of complaints, allegations and counter-allegations would fly thick and fast. This made it difficult for the adjudicating committee to conclusively decide on the complaints."
+    ],
+    "questions": [
+      {
+        "number": 20,
+        "body": [
+          "Fair Consulting was mulling over three interventions to reduce sexual harassment cases in the workplace. They are:",
+          "1. Educate employees about the company’s anti-sexual harassment policy",
+          "2. Profile employees with a propensity to engage in acts of sexual harassment",
+          "3. Discipline sexual offenders",
+          "Which of the following options will the employees find LEAST ostracizing?"
+        ],
+        "options": [
+          [
+            "2 & 3"
+          ],
+          [
+            "2 Only"
+          ],
+          [
+            "1 Only"
+          ],
+          [
+            "3 Only"
+          ],
+          [
+            "1 & 2"
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Fair Consulting’s employees, people who bring complaints, people accused of misconduct and potential witnesses are affected. The adjudicating committee hears and decides complaints.",
+          "EXPLANATION OF PARENT CASELET",
+          "Complaints of sexual harassment have risen. Fair Consulting has a gender-neutral policy and a committee. Conflicting allegations make it hard for the committee to reach a reliable decision.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The company is considering ways to reduce harassment. The question asks which intervention employees are least likely to experience as being singled out or excluded.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. Profiling can label people as likely offenders, and discipline singles out particular employees.",
+          "Option B. Profiling alone still risks making people feel targeted based on a judgement about their conduct.",
+          "Option D. Discipline may be necessary for proven misconduct, but it is directed at particular people and is more likely to feel exclusionary than general training.",
+          "Option E. Education is widely applicable, but adding profiling introduces the risk of stigma.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option C selects statement 1 alone. Teaching all employees what the policy says and how it applies helps prevent misconduct without identifying particular employees as likely offenders."
+        ]
+      },
+      {
+        "number": 21,
+        "body": [
+          "The CEO of Fair Consulting wanted the adjudicating committee to reduce the number of errors while deciding on sexual harassment complaints. The employees suggested that the committee could do the following to reduce errors in judgment.",
+          "1. Listen to the arguments of both the complainant and the accused together",
+          "2. Listen to the arguments of both the complainant and the accused separately",
+          "3. Involve a member of women’s commission",
+          "4. Take the help of a retired judge",
+          "5. Hire a forensic expert to verify evidences",
+          "From the following, choose the MOST effective sequence that would help the committee to arrive at the right decision."
+        ],
+        "options": [
+          [
+            "2, 4, 1"
+          ],
+          [
+            "1, 2, 4"
+          ],
+          [
+            "2, 1 ,5"
+          ],
+          [
+            "2, 3, 4"
+          ],
+          [
+            "1, 2, 3"
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Fair Consulting’s employees, people who bring complaints, people accused of misconduct and potential witnesses are affected. The adjudicating committee hears and decides complaints.",
+          "EXPLANATION OF PARENT CASELET",
+          "Complaints of sexual harassment have risen. Fair Consulting has a gender-neutral policy and a committee. Conflicting allegations make it hard for the committee to reach a reliable decision.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The committee wants a sequence that reduces mistakes. The proposed steps should allow it to hear each account clearly, clarify differences and check contested evidence.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. It starts with separate accounts. It calls on a retired judge before using a joint hearing to clarify differences and leaves out forensic verification.",
+          "Option B. It includes both forms of hearing. By starting with a joint hearing, it loses the chance to hear each account independently first.",
+          "Option D. It starts with separate accounts and brings in outside expertise. It leaves out the joint step to clarify discrepancies and the specialist check of evidence.",
+          "Option E. It includes separate and joint hearings. It begins with the joint hearing and substitutes another member’s input for independent verification of evidence.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option C gives 2, 1 and 5. The committee first hears each person separately so both can present their own account. A joint hearing can clarify points where the accounts differ. A forensic expert can then verify evidence that needs specialist checking."
+        ]
+      },
+      {
+        "number": 22,
+        "body": [
+          "Of late, the adjudicating committee received a complaint from a junior female consultant. Her immediate boss cracked a bawdy joke about her in the office tuck shop. When the committee probed the alleged misconduct, they identified an independent witness. She agreed to give her testimony to the committee: however, she was unsure if she would like to be identified either by the complainant or the accused. The convenor of the committee was confused about the stance to be taken on the witness’s concern.",
+          "Which of the following will be the BEST stance to be taken by the convenor?"
+        ],
+        "options": [
+          [
+            "The convenor should ensure that the witness identifies herself because both the accused and the complainant must identify themselves."
+          ],
+          [
+            "The convenor should ensure that witness identify herself as it will ensure that she will not present frivolous proof related to the inquiry."
+          ],
+          [
+            "The convenor should not let witness’s identity be revealed as it might expose her to a threat either from the respondent or the accused."
+          ],
+          [
+            "The convenor should not allow witness’s identity to be revealed as either the accused or the complainant can use the witness’s arguments to their advantage."
+          ],
+          [
+            "The convenor should not allow witness’s identity to be revealed because complainant can sabotage the inquiry process."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Fair Consulting’s employees, people who bring complaints, people accused of misconduct and potential witnesses are affected. The adjudicating committee hears and decides complaints.",
+          "EXPLANATION OF PARENT CASELET",
+          "Complaints of sexual harassment have risen. Fair Consulting has a gender-neutral policy and a committee. Conflicting allegations make it hard for the committee to reach a reliable decision.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "An independent witness is willing to testify but is unsure about being identified to either party. The convenor must decide whether to disclose her identity.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "Option A. The parties’ need to identify themselves does not establish that the witness should also be named. Disclosure may discourage her from testifying.",
+          "Option B. Naming the witness does not establish that her evidence is reliable. The committee can assess her testimony without treating disclosure as proof of accuracy.",
+          "Option D. How the parties use the evidence is a separate issue from whether they know who gave it. The option leaves the risk to the witness unaddressed.",
+          "Option E. The case gives no reason to suspect that the complainant would sabotage the inquiry.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Option C keeps the witness’s identity confidential because identifying her could expose her to pressure or threats. The committee can still hear her account and assess the evidence she provides."
+        ]
+      }
+    ]
+  }
+]

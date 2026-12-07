@@ -1,0 +1,888 @@
+[
+  {
+    "id": "2022-dm-1",
+    "year": 2022,
+    "title": "Set 1. Raghubir’s SUV and the New Emission Norms",
+    "passage": [
+      "Read the following scenario and answer the THREE questions that follow.",
+      "Comprehension:",
+      "Raghubir, a reputed doctor, practices medicine in a tier-three city. He owns an imported SUV which he bought 10 years ago, using his hard- earned savings of nearly 5 years. Initially, he used to take it for long rides, but for the last 6-7 years, he only commutes to his clinic, a 10-minute drive from his home.",
+      "The SUV has been his proud possession but it demands high maintenance. Also, the diesel-guzzling SUV does not comply with the new emission norms being introduced in the tier-one and tier-two cities. Of late, a few newspapers reported that the new emission norms may be introduced in tier-three cities as well. This news has worried Raghubir."
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "body": [
+          "Raghubir is afraid that once the new emission norms are rolled out, he might not be able to use his SUV anymore.",
+          "Which of the following options will BEST put Raghubir at ease with using his SUV for some more time?"
+        ],
+        "options": [
+          [
+            "His mechanic assures him that the new norms will not be introduced anytime soon"
+          ],
+          [
+            "His lawyer friends in his city recently bought non-compliant SUVs from tier-two cities"
+          ],
+          [
+            "His city has many other SUVs which are as old as his"
+          ],
+          [
+            "As a sought-after doctor, all the law enforcement officials are his patients"
+          ],
+          [
+            "Non-compliant SUVs are still plying in tier-two cities"
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Raghubir owns the SUV and uses it to get to his clinic. Anya, his daughter, is concerned about its emissions. The authorities would decide when and how to apply the new emission norms in his city.",
+          "EXPLANATION OF PARENT CASELET",
+          "Raghubir is attached to the SUV he bought ten years ago. He now uses it mainly for a ten-minute commute. The vehicle needs costly maintenance and fails the new emission norms. Reports that the norms could reach his city have made him worry about whether he can keep using it.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Raghubir wants a reason to feel comfortable using his SUV a little longer. The question asks what would reassure him under the circumstances.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A rests on a mechanic’s prediction about regulation. C shows that other old SUVs are present, but age alone says little about whether they will be allowed on the roads. D relies on personal connections with enforcement officials. E shows that some non-compliant SUVs are still on the road, but their owners could be ignoring the rules.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "B points to a recent decision by his lawyer friends in the same city to buy vehicles with the same compliance problem. Their decision gives him a more concrete reason for reassurance than the mere presence of old SUVs. It gives him no guarantee about when the rules will change."
+        ]
+      },
+      {
+        "number": 2,
+        "body": [
+          "Anya, Raghubir’s daughter, works in a metro city. She is concerned about private transport emissions and is unhappy with her father’s diesel-guzzling SUV. Though she wants her father to be more environmentally responsible, she is aware that any drastic suggestion might attract strong resistance. Hence, she wants a solution, acceptable to Raghubir, that gently dissuades him from using his SUV on a daily basis.",
+          "Which of the following actions by Anya will BEST dissuade Raghubir from using his SUV on a daily basis?"
+        ],
+        "options": [
+          [
+            "Request Raghubir to use public transport for his daily commute, and use the SUV sparingly"
+          ],
+          [
+            "Ask his mechanic to explore if the SUV can be retrofitted with a CNG kit"
+          ],
+          [
+            "Take away Raghubir’s SUV to the metro city and gift him a new SUV"
+          ],
+          [
+            "Gift Raghubir a small petrol car and convince him to sell his SUV"
+          ],
+          [
+            "Ask Raghubir’s secretary to ferry him to the clinic daily in her car, except for the weekends"
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Raghubir owns the SUV and uses it to get to his clinic. Anya, his daughter, is concerned about its emissions. The authorities would decide when and how to apply the new emission norms in his city.",
+          "EXPLANATION OF PARENT CASELET",
+          "Raghubir is attached to the SUV he bought ten years ago. He now uses it mainly for a ten-minute commute. The vehicle needs costly maintenance and fails the new emission norms. Reports that the norms could reach his city have made him worry about whether he can keep using it.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Anya wants Raghubir to drive the SUV less often. Any plan must be easy enough for him to accept and must respect his attachment to the vehicle.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A asks him to change how he commutes by switching to public transport. B concerns a change in fuel and leaves him free to use the SUV daily. C takes his SUV away and gives him another one to drive. D asks him to sell a vehicle he values.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "E replaces his daily drive with a ride to the clinic on working days other than weekends. His routine changes little, and he can keep the SUV and use it when he chooses."
+        ]
+      },
+      {
+        "number": 3,
+        "body": [
+          "The new emission norms are about to get implemented in tier-three cities, and Raghubir’s city will follow suit shortly. Hence, Raghubir starts exploring options of buying an electric vehicle (EV). He lists the following factors that will guide him on buying an electric car:",
+          "P. EVs within Raghubir’s budget can cover his daily commute, but not the long rides.",
+          "Q. A new electric SUV in the market, within his budget, nearly has the same look and feel of his present SUV.",
+          "R. EVs cannot be driven beyond a speed of 70 kmph.",
+          "S. New charging stations on the main highway, connecting his city to the closest metro city, may come up in another year.",
+          "T. The only shop, selling EVs in his city, is ready to trade in Raghubir’s SUV at a reasonable price.",
+          "The above listed factors have been arranged in a DECREASING order of influence in the options given below.",
+          "Which of the following options will BEST help Raghubir buy an electric vehicle immediately?"
+        ],
+        "options": [
+          [
+            "TQRPS"
+          ],
+          [
+            "QRTPS"
+          ],
+          [
+            "QTPSR"
+          ],
+          [
+            "TQRSP"
+          ],
+          [
+            "SPTQR"
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Raghubir owns the SUV and uses it to get to his clinic. Anya, his daughter, is concerned about its emissions. The authorities would decide when and how to apply the new emission norms in his city.",
+          "EXPLANATION OF PARENT CASELET",
+          "Raghubir is attached to the SUV he bought ten years ago. He now uses it mainly for a ten-minute commute. The vehicle needs costly maintenance and fails the new emission norms. Reports that the norms could reach his city have made him worry about whether he can keep using it.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The rules are about to reach his city. Raghubir is comparing five factors by how strongly they would encourage him to buy an electric vehicle right away.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A and D put the trade-in ahead of the look and feel of the replacement, then give high priority to the speed limit. B puts the speed limit ahead of the trade-in despite his short commute. E starts with charging stations that may only open in a year.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "C gives the order Q, T, P, S, R. A model that feels like his current SUV addresses his attachment. The trade-in helps him make the switch, and the available range covers his daily commute. Future highway charging is less urgent, and the speed limit has little effect on his ten-minute drive."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2022-dm-2",
+    "year": 2022,
+    "title": "Set 2. Future Leaders School",
+    "passage": [
+      "Read the following scenario and answer the THREE questions that follow.",
+      "Comprehension:",
+      "Future Leaders is one of the most prestigious private schools in a small town, next to an industrial hub. Most of its students come from affluent families, but there are some who belong to middle-income and lower middle-income families as well. The school charges an annual fee of ₹2 lakhs, inclusive of all charges, payable at the beginning of the academic year. Roughly 20% of the fees collected goes into paying the salaries of the teachers, another 30% for the upkeep of the school, and roughly 20% for miscellaneous expenses in running day-to-day businesses like supply, cleaning etc. The remaining goes into an exigency corpus.",
+      "This year, like the rest of the country, the town has been hit by the coronavirus pandemic. The classes have been shifted online. The local authorities have mandated that all schools have to reduce their fees by 20%. Further, parents should be given extended time to pay the fees if they are in financial distress. Six months into the academic year, only 40% of the parents have paid even the reduced annual fees."
+    ],
+    "questions": [
+      {
+        "number": 4,
+        "body": [
+          "Ajay Biswas, the rector of the school, is alarmed by the shortfall in fee payments and wants to find the best solution to manage the situation. He does not want to trouble parents who might be genuinely in financial distress, but feels that there may be a possibility that many parents are taking advantage of the situation.",
+          "Which of the following actions by the school will BEST make financially capable parents pay the fees?"
+        ],
+        "options": [
+          [
+            "Call parents every three days, requesting them to pay the fees and help their school out"
+          ],
+          [
+            "Share through local newspapers that the school is facing financial crunch and may have to close down if parents don’t pay fees"
+          ],
+          [
+            "Offer 10% and 5% discounts to parents paying fees within the next one week and two weeks respectively"
+          ],
+          [
+            "Give a 10% bonus marks to all those students who have paid the fees"
+          ],
+          [
+            "Ask parents to submit a proof of financial distress within two weeks, failing which can bar their wards from attending classes"
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Ajay Biswas is the school’s rector. The trustees oversee its finances, parents pay the fees, teachers receive salaries and students attend classes. Local authorities have ordered schools to reduce fees and give parents in financial distress more time to pay.",
+          "EXPLANATION OF PARENT CASELET",
+          "Future Leaders has moved classes online during the pandemic and reduced its fees by 20%. Six months into the year, only 40% of parents have paid the reduced fee. The school needs cash while still allowing genuinely distressed parents extra time.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Biswas wants parents who can afford the reduced fees to pay. At the same time, he wants families in financial distress to receive the extra time allowed by the authorities.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A pressures parents with frequent calls without distinguishing who can afford to pay. B risks alarming families and damaging confidence in the school. C cuts fee income further and benefits those who can pay quickly. D ties academic marks to parents’ financial circumstances.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "E asks families seeking more time to show that they are in financial distress. That allows them to ask for an extension while giving financially capable families a clear deadline and a consequence if they neither pay nor provide proof."
+        ]
+      },
+      {
+        "number": 5,
+        "body": [
+          "The board of trustees of the school is concerned about the current financial situation and has called Biswas for a meeting. The trustees have thought of the following actions, as listed below, to improve the school finances immediately:",
+          "P. Appeal to the local industrialists to donate to the school",
+          "Q. Withhold 20% of teachers' salary till the situation improves",
+          "R. Ask parents to pay up within a week or show a proof of financial distress",
+          "S. Stop online classes for a week to signal the desperate financial crunch",
+          "T. Start an extra section in every class and offer admission to whoever is willing to pay fees",
+          "Biswas is tasked to find the most feasible way of alleviating the financial crunch immediately.",
+          "Which of the following combinations of the above listed actions, in a DECREASING order of preference, will BEST help Biswas in achieving his goal?"
+        ],
+        "options": [
+          [
+            "PRSQT"
+          ],
+          [
+            "TSRPQ"
+          ],
+          [
+            "QRSPT"
+          ],
+          [
+            "PSTRQ"
+          ],
+          [
+            "RSQTP"
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Ajay Biswas is the school’s rector. The trustees oversee its finances, parents pay the fees, teachers receive salaries and students attend classes. Local authorities have ordered schools to reduce fees and give parents in financial distress more time to pay.",
+          "EXPLANATION OF PARENT CASELET",
+          "Future Leaders has moved classes online during the pandemic and reduced its fees by 20%. Six months into the year, only 40% of parents have paid the reduced fee. The school needs cash while still allowing genuinely distressed parents extra time.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The trustees need a ranking based on what can improve cash flow immediately. An action is more useful if it saves cash or brings fees in promptly.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A and D put uncertain donations first. B gives first priority to opening and filling new sections, which would take time. E starts by asking parents to pay but puts a pause in classes ahead of the immediate cash savings from deferring part of salary payments.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "C gives the order Q, R, S, P, T. Withholding part of salaries saves cash in the short term, and asking parents to pay or show proof of distress could bring fees in quickly. The pause in classes would signal urgency but does not generate cash by itself. Donations and new admissions are less likely to bring in money immediately."
+        ]
+      },
+      {
+        "number": 6,
+        "body": [
+          "Teachers of Future Leaders contribute to its stellar reputation. Moreover, they assist the school in arriving at several critical decisions. Biswas resents their involvement in school matters as he has to listen to their collective voice rather than the other way around. Biswas feels that the current situation offers him an opportunity to get back at the teachers. He wants to discuss the possibility of reducing teachers’ salaries by 20% with the board of trustees.",
+          "Which of the following, if true, will BEST enable Biswas to present his case for reducing teachers’ salaries?"
+        ],
+        "options": [
+          [
+            "Two other well-known private schools in the city, struggling to survive, have resorted to a pay cut"
+          ],
+          [
+            "Future Leaders pays higher salaries to its teachers in comparison to the other schools in the city."
+          ],
+          [
+            "Most of the teachers are alumni of the school, and hence, should be asked to give back to the school through a pay cut"
+          ],
+          [
+            "30% of the most experienced teachers may resign if there is a pay cut"
+          ],
+          [
+            "Teachers' salaries are a significant part of the school’s operating cost"
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Ajay Biswas is the school’s rector. The trustees oversee its finances, parents pay the fees, teachers receive salaries and students attend classes. Local authorities have ordered schools to reduce fees and give parents in financial distress more time to pay.",
+          "EXPLANATION OF PARENT CASELET",
+          "Future Leaders has moved classes online during the pandemic and reduced its fees by 20%. Six months into the year, only 40% of parents have paid the reduced fee. The school needs cash while still allowing genuinely distressed parents extra time.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Biswas wants to make a case to the trustees for a 20% salary reduction. The question asks which new fact would give him the strongest argument for it.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "B shows a pay difference without establishing that a cut is justified during the crisis. C relies on an obligation that does not follow from having studied at the school. D warns that experienced teachers may leave and therefore weakens his case. E shows that a cut could affect costs but does not provide a comparable example of schools using it to respond to financial trouble.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "A gives the trustees a precedent. Two other well-known schools facing financial trouble have already used pay cuts. Biswas can point to that comparable situation when making his case."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2022-dm-3",
+    "year": 2022,
+    "title": "Set 3. Research Scientists at FuRSCA",
+    "passage": [
+      "Read the following scenario and answer the THREE questions that follow.",
+      "Comprehension:",
+      "Fundamental Research in Science for Corporate Applications (FuRSCA) is an R&D unit of a Public Sector Undertaking (PSU). FuRSCA’s employees are research scientists who assist the Public Sector Undertaking through their R&D. Given the far-reaching implications of its research, FuRSCA was established as a separate entity near the factory of the PSU.",
+      "FuRSCA has three levels of hierarchy viz.: junior, senior and chief scientists and all of them reside on the campus. Hence, every scientist, regardless of hierarchy, resides in a house that is similar in all aspects. Though the scientists are entitled to a house rent allowance (HRA), given the distance of FuRSCA from the city, housing them on the campus makes sense.",
+      "The new recruits are provided a transit accommodation in the institute’s studio apartments, until vacant houses are available. For these recruits, a queue has been created on the basis of their date of joining and not on hierarchy, with the most recent recruit going to the last in the queue. Execution of this policy is the responsibility of the FuRSCA Chief Administrative Officer (CAO), who reports to the Director of FuRSCA."
+    ],
+    "questions": [
+      {
+        "number": 7,
+        "body": [
+          "Harsh Kohli resides in house no. 324. Since long, Harsh wants to move from a 3 series house to a 2 series house because his mother-in-law, a chief scientist, lives alone in house no. 225. A few years back, Harsh formally requested the CAO to allow him to move to a 2 series house whenever available. Recently, when house no. 224 becomes vacant, Harsh appeals to the CAO for that house, citing his earlier request. Currently, there are five scientists waiting in the queue and Sauf Tangud is on the top of the queue.",
+          "From the following options, choose the BEST action to be taken by the CAO without violating the existing housing policy."
+        ],
+        "options": [
+          [
+            "Allot house no. 224 to Sauf, asking Harsh to negotiate a possible swap with Sauf"
+          ],
+          [
+            "Ask Harsh to join the queue because scientists in the queue should be given priority"
+          ],
+          [
+            "Ignore Harsh’s request since it violates the housing policy"
+          ],
+          [
+            "Ask Harsh to move to the house no. 224 immediately, and allocate Harsh’s house to Sauf"
+          ],
+          [
+            "Create a separate queue for extant residents and give them the first right to refuse"
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The Chief Administrative Officer (CAO) manages housing and reports to FuRSCA’s Director. Current residents and recruits waiting for regular housing are affected by how the policy is applied.",
+          "EXPLANATION OF PARENT CASELET",
+          "FuRSCA offers similar houses to scientists of all ranks. New recruits live in studio apartments while they wait for a regular house. Their place in the queue depends on when they joined.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Harsh wants the vacant house next to his mother-in-law. Sauf is first in the queue for a regular house. The CAO must consider Harsh’s request while honouring Sauf’s priority.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A gives Sauf a house but leaves Harsh’s request dependent on a private swap. B puts an existing resident in the queue without using the opportunity to free up his present house. C dismisses a long-standing request that can be accommodated. E introduces a new priority for current residents.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "D lets Harsh move to house 224 and gives his vacated house to Sauf. The houses are similar, and Sauf still receives the next regular allotment ahead of the other recruits."
+        ]
+      },
+      {
+        "number": 8,
+        "body": [
+          "Rawng Regrud joins FuRSCA recently and is placed third in the housing queue. He has been temporarily housed in a studio apartment. Given that the studio apartment is too small, he requests his sister to take care of their ailing parents while he awaits a regular house allotment. As months pass, his sister finds it difficult to accommodate her parents along with her in-laws. She requests Rawng to accommodate them with his family. Since he is third in the queue, he may not get a house allotted in the near future. He approaches the CAO with a request to be moved up the queue on humanitarian grounds.",
+          "Which of the following responses by the CAO shall be perceived as the MOST appropriate by all the stakeholders?"
+        ],
+        "options": [
+          [
+            "Ask Rawng to meet with the director of FuRSCA and present his case to get an exception"
+          ],
+          [
+            "Ask Rawng to negotiate and arrive at a consensus with the two scientists ahead in the queue which the CAO shall implement"
+          ],
+          [
+            "Inform Rawng that nothing can be done since violation of rules will set a wrong precedence"
+          ],
+          [
+            "Facilitate Rawng in getting a house in the city, along with a free commutation for the first three months"
+          ],
+          [
+            "Move Rawng to the top of the queue, and make a rule that scientists with ailing parents shall be given preference"
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The Chief Administrative Officer (CAO) manages housing and reports to FuRSCA’s Director. Current residents and recruits waiting for regular housing are affected by how the policy is applied.",
+          "EXPLANATION OF PARENT CASELET",
+          "FuRSCA offers similar houses to scientists of all ranks. New recruits live in studio apartments while they wait for a regular house. Their place in the queue depends on when they joined.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Rawng’s studio is too small for his family and his ailing parents. He asks to move ahead of two other scientists. The CAO needs a response that helps him and respects their place in the queue.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A passes the request for an exception to the Director. B asks the two scientists to give up their priority and can put them under pressure to agree. C preserves the queue but gives Rawng no practical help. E immediately changes the order and introduces a new priority rule.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "D helps Rawng find enough space in the city and provides free transport for the first three months. This gives him a way to house his parents while he waits his turn for campus accommodation."
+        ]
+      },
+      {
+        "number": 9,
+        "body": [
+          "Of late, the CAO has received several requests from the residents of 3 series houses to move to other series houses. The CAO is aware that this is largely because of their own noisy factory nearby. Due to limited housing available on the campus, he must do something before the problem worsens. He wants to find a solution that makes the lives of 3 series residents more comfortable.",
+          "Which of the following actions can BEST help the CAO in achieving his goal?"
+        ],
+        "options": [
+          [
+            "Provide 3 series residents with a hardship allowance of 15% of basic salary"
+          ],
+          [
+            "Offer a higher HRA to 3 series residents, nudging them to move to the city"
+          ],
+          [
+            "Introduce a policy of accelerated promotion for junior scientists living in 3 series quarters"
+          ],
+          [
+            "Appeal to the top management to make the factory work for only five days a week"
+          ],
+          [
+            "Install expensive sound proof windows in the 3 series quarters"
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The Chief Administrative Officer (CAO) manages housing and reports to FuRSCA’s Director. Current residents and recruits waiting for regular housing are affected by how the policy is applied.",
+          "EXPLANATION OF PARENT CASELET",
+          "FuRSCA offers similar houses to scientists of all ranks. New recruits live in studio apartments while they wait for a regular house. Their place in the queue depends on when they joined.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Residents of 3 series houses want to move because of factory noise. There are too few campus houses to address the problem by moving everyone.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A compensates residents but leaves them living with the noise. B encourages them to leave campus. C changes promotions without improving the houses. D asks management to cut the factory’s working week and would still leave residents exposed to noise on working days.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "E makes the existing houses more comfortable by reducing how much noise reaches the rooms. Residents can remain on campus, and the CAO does not need to find replacement houses."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2022-dm-4",
+    "year": 2022,
+    "title": "Set 4. Development in Korkai",
+    "passage": [
+      "Read the following scenario and answer the THREE questions that follow.",
+      "Comprehension:",
+      "Korkai is a serene village, nestled in a small island, separated from the mainland by a strait — the world forgot to name. Its inhabitants are mostly fishermen; a few are cattle-grazers too. A boat ride across the strait is the only mode of transport to the mainland.",
+      "Budugu, the boatman, ferries people, cattle, and bicycles across the strait in his boat for a living. The remoteness and the lack of connection to the mainland has served him well. He has a family of five. His two daughters are away studying in a city college and dream of corporate jobs in the cities. His ailing mother and wife complete his family.",
+      "Budugu sent his daughters to study in the city as there is only one school in Korkai, run by an NGO. The NGO prepares the village kids for higher studies. For those who cannot go to cities, the NGO teaches them about the virtues of the local way of life.",
+      "Budugu is a member of the village Panchayat that runs the village administration. At Korkai, hardly anyone remembers the local MLA or MP. Interestingly, the local MLA visited last week, and informed the islanders of major changes planned for the region: urgent construction of a bridge connecting the island to the mainland, and real estate development. She announced that the island will become a well-known eco-tourism destination in the state. She stressed that the local livelihood, dependent on fortunes at the sea, might enjoy the certainty in minimum wages, meted out by the eco-resort owners. Nevertheless, some villagers fear that the bridge will irreversibly change their lives and livelihoods."
+    ],
+    "questions": [
+      {
+        "number": 10,
+        "body": [
+          "Budugu fears that the proposed bridge will leave him jobless, and is determined to do something about it. He wants to gather effective support in order to get the construction of the proposed bridge delayed.",
+          "Which of the following will be the MOST feasible option for Budugu to gather effective support?"
+        ],
+        "options": [
+          [
+            "Form a boat rowers' association and sit on a hunger strike to protest the proposed bridge"
+          ],
+          [
+            "Inform the environmental experts in the nearby cities that the strait is home to rare fish, frogs and turtles"
+          ],
+          [
+            "Suspend his boat services till the villagers start supporting his cause"
+          ],
+          [
+            "Partner with the local NGO and campaign that the developments will ruin the local way of life"
+          ],
+          [
+            "Get a resolution passed by the Panchayat that the bridge will ruin the local way of life"
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Budugu earns his living ferrying people across the strait and sits on the village Panchayat. The local MLA is promoting the project. Villagers and the local NGO have an interest in how development affects island life. Budugu’s family depends on his income.",
+          "EXPLANATION OF PARENT CASELET",
+          "The MLA has announced a bridge and plans for real estate and ecotourism. She argues that development could offer villagers steadier wages. Some residents fear permanent changes to their livelihoods, and the bridge threatens Budugu’s ferry business.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Budugu wants enough support to delay the bridge. As a member of the Panchayat, he can try to turn concerns about village livelihoods into a formal position.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A depends on organising a protest and does not show that the village broadly supports it. B raises an environmental concern without showing how construction would affect the species named. C disrupts the villagers’ only transport to the mainland and could alienate them. D can draw attention to the issue but lacks the formal standing of a Panchayat resolution.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "E uses the body that runs village administration. A resolution gives local concerns an official voice and carries more weight than Budugu objecting on his own or campaigning with the NGO."
+        ]
+      },
+      {
+        "number": 11,
+        "body": [
+          "The local MLA is worried about the resistance to the project. This project, like her other successful projects in nearby villages, was supposed to garner a significant amount of funding. Moreover, it would make her the face of development in the state; perhaps, even would land her a ministerial berth. However, Budugu’s activism has cast the project in a bad light among the popular minds. The MLA wants to protect her pro-development image.",
+          "Which of the following is the BEST course of action for the MLA?"
+        ],
+        "options": [
+          [
+            "Create a fishermen and boat rowers’ cooperative in the island and donate generously to it"
+          ],
+          [
+            "Invite the village Panchayat for a discussion on a possible compromise solution"
+          ],
+          [
+            "Appoint a task force to find alternative land nearby for the project"
+          ],
+          [
+            "Discredit Budugu in a public meeting by announcing that he is putting his interests over and above the village development"
+          ],
+          [
+            "Publicise widely that the project will improve the socio-economic condition of the island"
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Budugu earns his living ferrying people across the strait and sits on the village Panchayat. The local MLA is promoting the project. Villagers and the local NGO have an interest in how development affects island life. Budugu’s family depends on his income.",
+          "EXPLANATION OF PARENT CASELET",
+          "The MLA has announced a bridge and plans for real estate and ecotourism. She argues that development could offer villagers steadier wages. Some residents fear permanent changes to their livelihoods, and the bridge threatens Budugu’s ferry business.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Budugu’s campaign has made the project look harmful to some people. The immediate question is which action best protects the MLA’s image as someone who delivers development.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A helps a group with a direct stake in the project but does little to explain its benefits to the wider public. B could help resolve the disagreement but does not directly communicate the project’s benefits. C moves the focus to finding another site. D makes the dispute personal and shifts attention away from what the project could deliver.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "E directly addresses the public’s view of the project. Publicising how it is expected to improve local incomes and living conditions gives the MLA a way to explain why she considers it development."
+        ]
+      },
+      {
+        "number": 12,
+        "body": [
+          "As the project gets delayed, Budugu becomes a well-known social activist with a lot of followers. When Pragati, his elder daughter, finishes her education and starts looking for employment, a few known corporates refuse her a job because of her father’s “anti-development” stand.",
+          "Which of the following options BEST communicates to the corporates that Pragati has an identity of her own?"
+        ],
+        "options": [
+          [
+            "Start a blog and update it regularly with views on current affairs"
+          ],
+          [
+            "Discuss in a social media post why she supports the proposed development in her island village"
+          ],
+          [
+            "Showcase on social media the accolades and awards she received in her college"
+          ],
+          [
+            "Stop using her last name in her job applications"
+          ],
+          [
+            "Go all out on social media to explain how her father’s activism is misconstrued by certain corporates"
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Budugu earns his living ferrying people across the strait and sits on the village Panchayat. The local MLA is promoting the project. Villagers and the local NGO have an interest in how development affects island life. Budugu’s family depends on his income.",
+          "EXPLANATION OF PARENT CASELET",
+          "The MLA has announced a bridge and plans for real estate and ecotourism. She argues that development could offer villagers steadier wages. Some residents fear permanent changes to their livelihoods, and the bridge threatens Budugu’s ferry business.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Some employers judge Pragati by her father’s activism. She wants to show them that her abilities and achievements can be evaluated on their own.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A can show her views, but general commentary may have little bearing on her application. B keeps attention on the bridge dispute and her difference with her father. D conceals the link without showing what she has achieved. E makes the discussion about defending her father.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "C directs employers to awards and recognition that Pragati earned herself. It gives them a basis for evaluating her independently of her father’s position on the project."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2022-dm-5",
+    "year": 2022,
+    "title": "Set 5. Dileep Dosan’s Dosa Stall",
+    "passage": [
+      "Read the following scenario and answer the THREE questions that follow.",
+      "Comprehension:",
+      "Dileep Dosan sells dosas in front of an upscale hospital at a city in Punjab. He only sells two varieties of dosas: plain for ₹25 and masala for ₹40.",
+      "His dosa stall is popular amongst the hospital staff members, who mostly hail from South India and form his core clientele. They frequent his stall during office hours as they find his dosas to be reasonably priced. Though the hospital staff members can visit the upscale food court on the top floor of the hospital, they prefer his stall for breakfast and lunch, and even for occasional evening snacks. His daily sale volume varies between 300 and 400 dosas, in which the demand for masala dosas is around 50-60%."
+    ],
+    "questions": [
+      {
+        "number": 13,
+        "body": [
+          "One day, Dileep, while walking through the hospital food court, sees a vacant spot. He wonders if he can shift his stall to that spot.",
+          "Which of the following information will dissuade him the MOST from shifting his stall to the food court?"
+        ],
+        "options": [
+          [
+            "The food court closes by 10:30 pm, though his current stall is open till midnight."
+          ],
+          [
+            "The food court has no other stall selling dosas."
+          ],
+          [
+            "The food court sees a daily footfall of about 5000 people."
+          ],
+          [
+            "All the restaurants in the food court, except the fast-food stalls, sell North Indian meal during lunch time."
+          ],
+          [
+            "On enquiry, he learnt that the cheapest dish in the food court is priced at ₹200."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Dileep owns the dosa stall. Hospital employees are his regular customers. Other hospital visitors are potential customers, and the hospital runs the food court where Dileep is considering a move.",
+          "EXPLANATION OF PARENT CASELET",
+          "Dileep’s stall outside the hospital sells plain and masala dosas at low prices. Hospital staff prefer it for meals and snacks even though they can eat at the food court. Their repeat purchases account for much of his business.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Dileep is thinking about moving inside. He needs to know which new fact poses the greatest risk to the appeal of his current business.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A removes some late-night trading time, but most regular customers buy during office hours. B gives him fewer direct competitors. C offers exposure to more people. D leaves room for a South Indian lunch option alongside the North Indian meals.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "E points to a large gap between food court prices and the prices his regular customers value. It suggests that fitting into the food court’s pricing may make it harder to keep his dosas affordable for the staff."
+        ]
+      },
+      {
+        "number": 14,
+        "body": [
+          "Dileep shifts his stall to the hospital food court. He prices his plain dosa at ₹40 and masala dosa at ₹60. However, two months on, he is serving only about 150 dosas per day. The clientele is mostly the same hospital staff members, who had been his customers before he moved to the food court.",
+          "Which of the following actions will BEST help Dileep in increasing his sales?"
+        ],
+        "options": [
+          [
+            "Reduce price by 20% for hospital staff, and increase the price by 50% for others"
+          ],
+          [
+            "Introduce a South Indian meal, exclusively for the hospital staff members at a discounted rate of ₹40 per plate"
+          ],
+          [
+            "Increase prices of all the food items by 50% and introduce a new Shezwan dosa at ₹200 a plate"
+          ],
+          [
+            "Add more varieties of dosas at higher price points, and reduce plain and masala dosa prices to ₹25 and ₹40 respectively"
+          ],
+          [
+            "Introduce a North Indian meal, and give a discount of 20% to the hospital staff members"
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Dileep owns the dosa stall. Hospital employees are his regular customers. Other hospital visitors are potential customers, and the hospital runs the food court where Dileep is considering a move.",
+          "EXPLANATION OF PARENT CASELET",
+          "Dileep’s stall outside the hospital sells plain and masala dosas at low prices. Hospital staff prefer it for meals and snacks even though they can eat at the food court. Their repeat purchases account for much of his business.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Dileep raised both prices when he moved, and daily sales fell to about 150 dosas. Most of the people still buying from him are the regular hospital employees he served outside.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A gives the staff a discount but charges other visitors more. B adds a meal exclusively for staff instead of addressing the pricing of the dosas that built his business. C raises prices further. E changes the menu and offers a staff discount without restoring the old prices of the main items.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "D restores the plain and masala dosas to ₹25 and ₹40 for everyone. That addresses the price increase on the two items his regulars bought. Additional varieties at higher prices give customers more choice without making the original items costlier."
+        ]
+      },
+      {
+        "number": 15,
+        "body": [
+          "On the first anniversary of his stall at the food court, Dileep reviews his customer base. Almost all of his customers are the hospital staff members. Though he wishes to serve the general visitors at the hospital, they avoid his stall. On enquiring, he discovers that visitors generally avoid his stall because it is majorly frequented by the hospital staff members, giving it a feel of a staff canteen. Dileep realizes his best efforts have not given him any extra sales and the visitors can potentially increase his revenue by a considerable amount.",
+          "Which of the following options can BEST help Dileep in discouraging hospital staff members from visiting his stall while increasing his overall revenue?"
+        ],
+        "options": [
+          [
+            "Charge the hospital staff members a premium to offset the losses due to their presence"
+          ],
+          [
+            "Request the hospital management to prohibit hospital staff from entering the food court"
+          ],
+          [
+            "Introduce a massive discount on price for the next two months to increase the footfall"
+          ],
+          [
+            "Appeal to the hospital management to give a space in the staffroom where an exclusive dosa counter can be set up by Dileep"
+          ],
+          [
+            "Provide a discount to those hospital staff members who order on phone, and deliver food in their staffroom"
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Dileep owns the dosa stall. Hospital employees are his regular customers. Other hospital visitors are potential customers, and the hospital runs the food court where Dileep is considering a move.",
+          "EXPLANATION OF PARENT CASELET",
+          "Dileep’s stall outside the hospital sells plain and masala dosas at low prices. Hospital staff prefer it for meals and snacks even though they can eat at the food court. Their repeat purchases account for much of his business.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Visitors avoid the stall because so many staff members use it that it feels like a staff canteen. Dileep wants fewer staff at the counter while keeping their orders and attracting other customers.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A risks losing regular customers by charging them more. B bars staff from the whole food court and is wider than the problem Dileep needs to solve. C may bring even more staff to the counter. D could separate the groups, but depends on getting a second space from the hospital.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "E gives staff a reason to order by phone and receive food in their staffroom. Dileep can keep those sales while reducing the staff presence at the counter, which may help attract visitors."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2022-dm-6",
+    "year": 2022,
+    "title": "Set 6. Research Priorities at A2Z",
+    "passage": [
+      "Read the following scenario and answer the THREE questions that follow.",
+      "Comprehension:",
+      "A2Z is a state-funded leading engineering college in the country, renowned for its teaching and placements. Now, A2Z aspires to be a global leader in research as well. A2Z has, therefore, decided to push for better quality research from its newly recruited faculty members. In the past, a few faculty members were confirmed because of their exceptional teaching feedback even though their research output was below par. Currently, the Dean, in consultation with the academic council, has included the quality of research as a mandatory requirement along with teaching excellence for the confirmation of the newly recruited faculty members. (The academic council comprises of the senior faculty members from different departments.)",
+      "Initially, newly recruited faculty members are put on a probation for three years. Either they are confirmed or their probation is extended or their services are terminated, based on teaching and research contributions. Once confirmed, their job is secure along with other additional perquisites.",
+      "Aparna joined the social sciences department of A2Z two years back. She is amongst the many faculty members, recruited after the new norms for confirmation were introduced. She completed her doctorate from a reputed university in the USA, with a significant research contribution. However, after joining A2Z, Aparna got deeply involved in social outreach as COVID-19 was spreading. Though her social outreach has given her immense satisfaction, she has nothing to show against research contributions; further, it has impacted her teaching effectiveness. Her confirmation is due in a year."
+    ],
+    "questions": [
+      {
+        "number": 16,
+        "body": [
+          "The Dean, during the annual appraisal of Aparna, realizes that her research contribution needs considerable investment of time and efforts. He is concerned that her performance could set a wrong precedent for the new faculty recruits. The dean wants to communicate to the new faculty recruits that research contribution is critical.",
+          "Which of the following actions will BEST help the Dean in achieving the objective, while being fair to Aparna?"
+        ],
+        "options": [
+          [
+            "Appreciate Aparna’s social outreach, but advise her to focus on research and teaching contributions as they are essential for confirmation"
+          ],
+          [
+            "Extend Aparna’s probation period by an additional year, while reminding her about the research and teaching contributions needed for confirmation"
+          ],
+          [
+            "Increase her teaching and research requirements, while extending her probation period by two years"
+          ],
+          [
+            "Exhort Aparna to suspend her social outreach activities till the end of her probation, and to focus on research and teaching instead"
+          ],
+          [
+            "Suggest Aparna to start looking for a new job in the time available to her"
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The Dean and the academic council oversee faculty confirmation. Aparna and the other newly recruited faculty are assessed under the revised rules. Students depend on the quality of teaching, and the institute wants to improve its research.",
+          "EXPLANATION OF PARENT CASELET",
+          "A2Z now requires both strong teaching and quality research to confirm new faculty. Aparna has spent much of her probation on social outreach. Her teaching has suffered, and she has little research to show since joining the college.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The Dean has a year before Aparna’s confirmation is due. He wants to make the research requirement clear to new faculty while giving Aparna a fair chance to meet it.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "B extends probation before Aparna has had the remaining year to improve. C adds tougher requirements and a longer extension. D tells her to stop outreach entirely. E suggests leaving before she has had a clear chance to address the appraisal findings.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "A recognises the outreach work and tells Aparna exactly what she needs to improve for confirmation. It gives her the rest of her probation to act on that feedback and makes clear that both research and teaching still count."
+        ]
+      },
+      {
+        "number": 17,
+        "body": [
+          "One year on, Aparna continues with her social work. Gradually, she gets closer to the end of her probation and she has not much to show against her teaching and research contributions. However, her social work has been widely appreciated by the local media. The Chief Minister of the state wants Aparna to take a larger role in social outreach and assist the government.",
+          "The Dean is afraid that not confirming Aparna might prompt her to leave the institution, sending a wrong signal to the outside world. However, he also wants to send a message to the newly joined faculty members that teaching and research contributions are essential for confirmation.",
+          "Which of the following actions by the Dean is the MOST sustainable given the circumstances?"
+        ],
+        "options": [
+          [
+            "Confirm Aparna, but freeze her increments and promotions until her research contributions are as per the expected standards"
+          ],
+          [
+            "Offer Aparna a five-year contractual position after which she has to leave irrespective of her contributions"
+          ],
+          [
+            "Declare that Aparna’s extraordinary achievement deserves to be treated exceptionally, and confirm her"
+          ],
+          [
+            "Extend Aparna’s probation by three years, and tell her that she would have to leave if her research and teaching do not improve in that period"
+          ],
+          [
+            "Offer to create a non-teaching position of outreach officer for Aparna, but terminate her from the teaching position"
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The Dean and the academic council oversee faculty confirmation. Aparna and the other newly recruited faculty are assessed under the revised rules. Students depend on the quality of teaching, and the institute wants to improve its research.",
+          "EXPLANATION OF PARENT CASELET",
+          "A2Z now requires both strong teaching and quality research to confirm new faculty. Aparna has spent much of her probation on social outreach. Her teaching has suffered, and she has little research to show since joining the college.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Aparna is close to the end of probation and has strong public recognition for outreach. The Dean wants to keep her if possible while applying the teaching and research requirements consistently.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A and C give her confirmation before she meets the required standards. B commits to ending the appointment even if she improves. E retains her outreach work but ends the teaching appointment without a further opportunity to meet its requirements.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "D keeps Aparna at the college on probation and gives her three years to improve her teaching and research. It states what she must do to stay, so the Dean can give her time without waiving the confirmation criteria."
+        ]
+      },
+      {
+        "number": 18,
+        "body": [
+          "A few months later, Aparna, during an interview with the local media, inadvertently expresses her fear that she might be let go by A2Z because she has not met its teaching and research requirements. Consequently, the academic council urges the Dean to review the faculty confirmation policy.",
+          "The Dean, however, believes that any change in the policy will be a setback to the institute’s aspirations of becoming a global leader in research.",
+          "Which of the following actions by the Dean will be the MOST appropriate, given the circumstances?"
+        ],
+        "options": [
+          [
+            "Give an interview to a local newspaper and share Aparna’s lack of research and poor teaching feedback"
+          ],
+          [
+            "Confirm Aparna, but ask her to issue a public statement, acknowledging the importance A2Z gives to research contributions"
+          ],
+          [
+            "Convey to Aparna that the institute is eager to retain her; however, emphasize that she should focus on research to get confirmed"
+          ],
+          [
+            "Tell Aparna that she is being let go for insulting the college on a public platform"
+          ],
+          [
+            "Confirm Aparna, but make it clear that her future promotions will be tied to her research contribution and teaching feedback"
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "The Dean and the academic council oversee faculty confirmation. Aparna and the other newly recruited faculty are assessed under the revised rules. Students depend on the quality of teaching, and the institute wants to improve its research.",
+          "EXPLANATION OF PARENT CASELET",
+          "A2Z now requires both strong teaching and quality research to confirm new faculty. Aparna has spent much of her probation on social outreach. Her teaching has suffered, and she has little research to show since joining the college.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Aparna has publicly expressed concern about losing her job. The academic council wants a review, but the Dean believes weakening the research requirement would harm the institute’s goal.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A publicly discusses Aparna’s performance and risks making the dispute worse. B confirms her before she meets the criteria, and a public statement cannot make up for that. D treats her interview as grounds for dismissal. E moves the requirements to future promotions after confirming her.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "C tells Aparna the institute wants to retain her and gives her a clear direction for improving her chances of confirmation. It addresses her concern while keeping the existing standards in place."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2022-dm-7",
+    "year": 2022,
+    "title": "Set 7. Sundaresan’s Sustainability Assignment",
+    "passage": [
+      "Read the following scenario and answer the THREE questions that follow.",
+      "Comprehension:",
+      "Sundaresan was a professor of Corporate Responsibility at a premium management institution. As a requirement of his course, students had to synthesize sustainability challenges, faced by thermal power companies and submit an assignment on them. Though it was an individual assignment, some students sought permission from Sundaresan to work on the assignment as a team. Sundaresan knew that collaboration fosters peer learning, and therefore, allowed them to work in teams. However, he mandated that a team should not exceed three members. While 15 students elected to work individually, other 15 formed teams of three each, and another 10 formed teams of two members each."
+    ],
+    "questions": [
+      {
+        "number": 19,
+        "body": [
+          "As assignment deadline came closer, Sundaresan was approached by Abbas Warram, who chose to work in a team of three members. He informed Sundaresan that Venkamma, his team member, distressed by the death of her grandmother, could not work on her bit of the assignment. Abbas requested for a deadline extension so that she could finish her part of the assignment. By then, many students who were working alone had already submitted their assignments.",
+          "Which of the following actions by Sundaresan is the MOST appropriate, given the circumstances?"
+        ],
+        "options": [
+          [
+            "Give extra time to Venkamma to work individually and ask the other two to stick to the original deadline as a team"
+          ],
+          [
+            "Extend the deadline for the team while imposing a one-grade penalty for the deadline extension"
+          ],
+          [
+            "Warn Abbas that such issues should not be flagged to the professor and should be handled within the team"
+          ],
+          [
+            "Give the students a deadline extension, but add an extra assignment for the team as a new requirement"
+          ],
+          [
+            "Disband the team and ask each student to work individually"
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Sundaresan sets and grades the assignment. Students could work alone or in teams of up to three. His decisions affect both individual submissions and the members of each team.",
+          "EXPLANATION OF PARENT CASELET",
+          "Sundaresan designed the assignment for individuals but allowed teams to encourage students to learn from one another. Students chose their preferred format for the same assignment.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Abbas asks for an extension because Venkamma could not finish her part after a bereavement. Sundaresan must decide how to handle a difficulty within a team when many individual submissions are already in.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A separates Venkamma’s work from a submission the students chose to complete together. B gives extra time with a grade penalty. D adds a new assignment as a condition of the extension. E takes away the format the students had already chosen.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "Under the supplied key, C puts responsibility for handling the difficulty with the team. It keeps the existing submission terms in place for students who have already submitted. The option takes a strict approach to team responsibility despite the genuine reason for the request."
+        ]
+      },
+      {
+        "number": 20,
+        "body": [
+          "When Sundaresan was about to grade the assignments, he received a request from the class representative regarding the students who worked individually. The request was to give those students additional marks because they handled the entire workload. This would improve their course grade significantly.",
+          "Which of the following is the MOST appropriate action by Sundaresan to mark the assignments?"
+        ],
+        "options": [
+          [
+            "Reduce marks for those who worked in teams by 10%"
+          ],
+          [
+            "Divide the total marks awarded to a team by the number of team members"
+          ],
+          [
+            "Give 10% extra marks to all those who worked individually"
+          ],
+          [
+            "Convert the assignment into a non-graded assignment because both the individuals and the teams worked on the same assignment"
+          ],
+          [
+            "Treat both individual work and team work equally"
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Sundaresan sets and grades the assignment. Students could work alone or in teams of up to three. His decisions affect both individual submissions and the members of each team.",
+          "EXPLANATION OF PARENT CASELET",
+          "Sundaresan designed the assignment for individuals but allowed teams to encourage students to learn from one another. Students chose their preferred format for the same assignment.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "The class representative asks for extra marks for students who completed the assignment alone. Everyone had been allowed to choose whether to work alone or with others.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A penalises an approved choice. B makes each student’s mark depend on team size. C rewards individual work after students chose their format without being told that it would earn extra marks. D removes the grade even though the issue is how to award it fairly.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "E applies the same marking standards to both formats. That respects the choice students were originally given and lets Sundaresan evaluate the work that was submitted."
+        ]
+      },
+      {
+        "number": 21,
+        "body": [
+          "Sundaresan was going through the submitted assignments. Team 9, with three members, had impressive exhibits and charts. Later, he discovered that Team 13, with three members, also had the same exhibits and charts. He realized that one of the teams had copied from the other. Hence, he informed both the teams that he would award an F-grade (fail grade) to both the teams for copying.",
+          "Later that evening, Aashi from Team 9 called and admitted to sharing exhibits and charts with Aanvi of Team13. Further, she mentioned that Aanvi could not put enough efforts since she lost significant amount of time due to COVID-19. Therefore, Aanvi requested for help. However, Aanvi assured Aashi that she would not reproduce the shared content. Aashi requested Sundaresan to punish her and Aanvi and spare others as they were not involved.",
+          "Which of the following actions by Sundaresan is the MOST appropriate?"
+        ],
+        "options": [
+          [
+            "Ask both the teams to work on an extra assignment to avoid an F-grade."
+          ],
+          [
+            "Award an F-grade to both Aashi and Aanvi, and spare others"
+          ],
+          [
+            "Spare both the teams as such a confession is rare"
+          ],
+          [
+            "Punish Aanvi with an F-grade and spare others"
+          ],
+          [
+            "Punish both the teams by giving F-grades"
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "DEFINING STAKEHOLDERS IN PARENT CASELET",
+          "Sundaresan sets and grades the assignment. Students could work alone or in teams of up to three. His decisions affect both individual submissions and the members of each team.",
+          "EXPLANATION OF PARENT CASELET",
+          "Sundaresan designed the assignment for individuals but allowed teams to encourage students to learn from one another. Students chose their preferred format for the same assignment.",
+          "SUB CASELET and QUESTION EXPLANATION",
+          "Two teams submitted the same exhibits and charts. Aashi admits sharing them and asks Sundaresan to hold her and Aanvi responsible while sparing their teammates.",
+          "ELIMINATION OF WRONG OPTIONS",
+          "A substitutes extra work for the penalty on the submitted assignments. B holds both named students responsible but treats the breach as an individual matter. C treats the confession as grounds to waive the penalty. D punishes only the person who obtained the material.",
+          "JUSTIFICATION OF CORRECT ANSWER",
+          "E applies the penalty to the two teams because both assignments were submitted as team work. The reasoning is that each team shares responsibility for what it submits, even if members had different roles in the copying."
+        ]
+      }
+    ]
+  }
+]
