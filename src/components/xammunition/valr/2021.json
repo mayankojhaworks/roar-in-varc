@@ -1,0 +1,1102 @@
+[
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 1,
+        "body": [
+          "Read the following statement:",
+          "",
+          "While start-ups have_______________reach,________they introduce_____________products, they open-up______________markets.",
+          "",
+          "Fill in the blanks meaningfully, in the above statement, from the following options."
+        ],
+        "options": [
+          [
+            "Limited, when, innovative, new"
+          ],
+          [
+            "Limited, since, new, innovative"
+          ],
+          [
+            "Restricted, while, innovative, new"
+          ],
+          [
+            "Restricted, when, new, innovative"
+          ],
+          [
+            "Limited, if, new, innovative"
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "Start with the opening “While”. Here it means “although”: the reach of a start-up may be limited, yet its products can create opportunities beyond that reach. The second clause needs to tell us when this happens. Option 1 gives a complete sequence: a firm begins with limited reach, introduces an innovative product, and thereby opens a new market. The innovation describes the product; the newness describes the market that comes into existence.",
+          "",
+          "Option 3 is the closest lexical match, but its second “while” introduces another simultaneous or concessive relationship just where the sentence needs the occasion for the result. Options 2, 4 and 5 all attach “innovative” to markets. One can speak of an innovative market in another setting, but “open up new markets” gives the precise business outcome described here. “Restricted” on its own would be possible; the four words must work together.",
+          "",
+          "A useful check is to read the completed sentence as an account of one business event. A young company may reach relatively few buyers today. When it introduces a product that creates a use or audience others have missed, a new market opens. That explains why the first “While” is there: limited present reach need not prevent market creation. Option 2's “since” invites a causal reading that makes the relationship between limited reach and new products much less clear. Option 5 is grammatical with “if”, but the pairing “new products … innovative markets” puts the distinctive quality on the less natural noun. The answer depends on the joint fit of connector, adjective and noun."
+        ]
+      }
+    ],
+    "category": "Fill in the Blanks",
+    "id": "2021-valr-1",
+    "year": 2021,
+    "section": "VALR",
+    "title": "Question 1"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 2,
+        "body": [
+          "Read the following statements and answer the question that follows.",
+          "",
+          "1. Behavioral models in finance most often critique the efficient market hypothesis, which states that if investors behave rationally then prices should reflect all available information about the financial asset in consideration.",
+          "2. A number of behavioral models, including feedback models where investors bid up the price, have been used to explain this phenomenon.",
+          "3. But asset price bubbles and crashes belie this conclusion.",
+          "4. Finance is one of the fields where behavioral models have been used extensively, enough for behavioral finance.",
+          "5. This idea of “irrational exuberance” is now widely accepted and used in financial analysis, especially while analyzing asset price bubbles.",
+          "",
+          "Arrange the above five statements in a logical sequence."
+        ],
+        "options": [
+          [
+            "4, 5, 1, 3, 2"
+          ],
+          [
+            "4, 1, 3, 2, 5"
+          ],
+          [
+            "1, 4, 2, 3, 5"
+          ],
+          [
+            "1, 3, 2, 5, 4"
+          ],
+          [
+            "4, 3, 1, 5, 2"
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "Look for the sentence that can support the references in the others. Sentence 4 introduces the field of behavioural finance. Sentence 1 then identifies the particular hypothesis the models challenge: rational investors should produce prices that reflect available information. Sentence 3 begins with “But” and names bubbles and crashes as the apparent challenge to “this conclusion”. Without sentence 1, that reference has no clear content.",
+          "",
+          "Sentence 2 offers a mechanism for “this phenomenon”: investors can bid prices up in a feedback process. Sentence 5 can then identify this behaviour as irrational exuberance and comment on its use in analysis. The internal chain 1–3–2–5 is strong enough to leave only options 2 and 4. Option 4 tacks the broad introduction to behavioural finance onto the end, after the paragraph has already reached its specific conclusion. Placing 4 first gives the paragraph a natural progression from field to hypothesis, objection, explanation and application.",
+          "",
+          "Test the pronouns by replacing them with their referents. Sentence 3 then reads, in effect, “bubbles and crashes contradict the prediction that prices reflect available information”. Sentence 2 becomes “feedback models explain how such bubbles can arise”. Sentence 5 identifies the bidding-up behaviour as an instance of irrational exuberance. Option 1 puts sentence 5 before readers have encountered either the troublesome price movements or the feedback account. Option 5 puts “But … this conclusion” straight after a statement about the popularity of a field. Bubbles cannot contradict the fact that people study behavioural finance. Option 3 separates sentence 1 from its qualification in sentence 3 and asks sentence 2 to explain a phenomenon the reader has yet to encounter. These links establish 1–3–2."
+        ]
+      }
+    ],
+    "category": "Para Jumble",
+    "id": "2021-valr-2",
+    "year": 2021,
+    "section": "VALR",
+    "title": "Question 2"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 3,
+        "body": [
+          "Read the following statements and answer the question that follows.",
+          "",
+          "1. Some countries are, at least, trying to curb emissions.",
+          "2. Morocco is building a colossal solar-power plant in the desert.",
+          "3. States in the Middle East and North Africa can do little on their own to mitigate climate change.",
+          "4. Saudi Arabia is not going to stop exporting oil, but it plans to build a solar plant that will be about 200 times the size of the biggest such facility operating today.",
+          "5. Politics often gets in the way of problem solving.",
+          "",
+          "Arrange the above five statements in a logical sequence."
+        ],
+        "options": [
+          [
+            "3,5,1,2,4"
+          ],
+          [
+            "4,2,1,5,3"
+          ],
+          [
+            "5,3,1,4,2"
+          ],
+          [
+            "5,1,3,4,2"
+          ],
+          [
+            "3,1,5,2,4"
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "Sentence 3 establishes both the region and the problem: countries there have limited power to tackle climate change individually. Sentence 5 adds a political obstacle. Now “at least” in sentence 1 earns its place. Despite the obstacles, some countries are taking steps to limit emissions. Sentences 2 and 4 supply examples of those steps. Morocco provides a straightforward instance; Saudi Arabia supplies the more qualified example of pursuing solar power while continuing to export oil.",
+          "",
+          "Option 3 is plausible because it also keeps sentence 1 beside the examples. It begins, however, with a completely general observation about politics and gives the more elaborate, qualified example before the simpler one. Option 2 begins with the Saudi example before introducing the region or the problem. Option 4 also puts that example before Morocco and delays the regional constraint until after announcing progress. Option 5 puts sentence 5 between the general claim about countries taking action and the examples promised by that claim. Option 1 best preserves both the concessive turn and the movement from claim to illustrations.",
+          "",
+          "The paragraph operates at three levels: the region, the difficulty of taking action, and particular national responses. Sentence 5 belongs with the difficulty, because it helps account for the modest claim in sentence 1 that some states are “at least” trying. Move sentence 5 between Morocco and that claim, as option 5 does, and the examples cease to follow naturally from their introduction. Unlike a para-jumble with an explicit date or pronoun, the last two sentences have no binding grammatical order. The stronger evidence is the placement of 3, 5 and 1; Morocco followed by the Saudi qualification gives the chosen paragraph a coherent ending."
+        ]
+      }
+    ],
+    "category": "Para Jumble",
+    "id": "2021-valr-3",
+    "year": 2021,
+    "section": "VALR",
+    "title": "Question 3"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 4,
+        "body": [
+          "Which of the following sentences uses a WRONG tag-question?"
+        ],
+        "options": [
+          [
+            "You like to play, don’t you?"
+          ],
+          [
+            "Nobody has called for you, have they?"
+          ],
+          [
+            "He has few reasons for saying no to the match, has he?"
+          ],
+          [
+            "Moreover, he plays well, isn’t it?"
+          ],
+          [
+            "There’s little point in doing anything about the match, is there?"
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "In “he plays well”, the verb is in the affirmative simple present. There is no auxiliary to reuse, so the ordinary confirming tag takes “does”. The subject remains “he”, and the positive statement calls for a negative tag: “Moreover, he plays well, doesn’t he?” The printed “isn’t it?” changes both the auxiliary and the subject. “Moreover” is just a linking adverb and cannot license that change.",
+          "",
+          "Option 1 correctly uses do-support with “you like”. In option 2, “nobody” has negative force and the positive tag uses singular “they”. In option 5, “little” also carries negative force, and “is there?” echoes the existential construction. Option 3 can sound unusual: in contemporary speech many speakers would say “does he?” after “has few reasons”. A positive “has he?” can occur with possessive “have” in British usage; “few” supplies the negative force. Option 4 contains the decisive mismatch.",
+          "",
+          "Work out the tag before looking at the five options. Remove “Moreover” and turn the main clause into an ordinary yes–no question: “Does he play well?” That exposes both the auxiliary and the subject required in the tag. Then reverse polarity because the statement is positive. The same procedure explains the apparent exceptions: “nobody” already makes the statement negative, while “little point” means scarcely any point. Be careful with “few” as opposed to “a few”. “Few reasons” has negative force; “a few reasons” would be positive and would change the expected polarity. This distinction explains why simply looking for the word “not” is unreliable."
+        ]
+      }
+    ],
+    "category": "Grammar",
+    "id": "2021-valr-4",
+    "year": 2021,
+    "section": "VALR",
+    "title": "Question 4"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 5,
+        "body": [
+          "Read the following sentences and answer the question that follows.",
+          "",
+          "1. In my opinion, Tom Jones is a picaresque novel.",
+          "2. According to me, Tom Jones is a bildungsroman.",
+          "3. The books were distributed between Jessica, Neha and Swati.",
+          "4. The books were distributed among Jessica and Neha.",
+          "5. Life teaches us important lessons.",
+          "6. The life moves forward, teaches backward.",
+          "",
+          "Which of the above sentences are grammatically CORRECT?"
+        ],
+        "options": [
+          [
+            "1, 4, 5"
+          ],
+          [
+            "2, 3, 6"
+          ],
+          [
+            "1, 4, 6"
+          ],
+          [
+            "2, 4, 6"
+          ],
+          [
+            "1, 3, 5"
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "Sentence 1 gives the speaker’s own judgement idiomatically with “In my opinion”. Sentence 5 uses “Life” without an article to mean life in general. These are the two strongest starting points. Only options 1 and 5 include both, so the choice turns on “between” and “among”.",
+          "",
+          "“Between” can refer to more than two individually identified parties. Sentence 3 names three recipients, and the books can be apportioned between those named people. The rule that “between” must always mean exactly two is too crude. Sentence 4 uses “among” with a pair of named recipients, where “between Jessica and Neha” is the natural choice. Sentence 2's “According to me” is an awkward way to introduce one’s own literary judgement in formal English; sentence 6's “The life” calls for a particular life previously identified. The intended set is 1, 3 and 5.",
+          "",
+          "Consider “The prize money was divided between the three finalists.” The speaker can view the finalists as distinct recipients whose shares are being settled. “Food was distributed among the crowd” instead presents the recipients collectively. The number three makes the first construction possible with either preposition depending on the intended relationship; it does not make “between” erroneous. The names in sentence 3 support the individual-recipient reading. Sentence 2 also warrants care: “according to” works easily when citing an external source. When the speaker is simply giving a personal critical opinion, sentence 1 supplies the more idiomatic expression. That distinction suffices for the combinations offered."
+        ]
+      }
+    ],
+    "category": "Grammar",
+    "id": "2021-valr-5",
+    "year": 2021,
+    "section": "VALR",
+    "title": "Question 5"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 6,
+        "body": [
+          "Read the following sentences and answer the question that follows.",
+          "",
+          "1. We are going to a restaurant but we haven’t decided which one.",
+          "2. We went to the toilet behind a tree.",
+          "3. It was the November after we went to Indonesia.",
+          "4. My friend is travelling to UK.",
+          "5. She drinks medicine by a litre.",
+          "6. Would you rather go out or watch a TV.",
+          "",
+          "Which of the above sentences have INCORRECT usages of articles?"
+        ],
+        "options": [
+          [
+            "1, 2, 3"
+          ],
+          [
+            "2, 3, 4"
+          ],
+          [
+            "3, 4, 5"
+          ],
+          [
+            "4, 5, 6"
+          ],
+          [
+            "6, 1, 2"
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "Sentence 4 needs “the UK”: the conventional name expands to “the United Kingdom”. In sentence 5, a unit used after “by” to express the measure takes the definite article: “by the litre”, like “by the metre”. “A litre of medicine” would be grammatical in a differently constructed sentence. In sentence 6, “watch TV” means watch television programming. “A TV” denotes an individual set, an unlikely object of watching in the stated choice between two leisure activities.",
+          "",
+          "The first three sentences allow their articles. “A restaurant” can be indefinite precisely because the speakers have not decided which one. “The toilet” is an ordinary expression for using the toilet, and “a tree” introduces an unspecified tree. Month names usually have no article, but “the November after we went to Indonesia” selects a particular November from many. The requested set is therefore 4, 5 and 6.",
+          "",
+          "Read the question specifically for article use. The final punctuation of sentence 6 may also look odd, but punctuation is unnecessary to the decision. Contrast “We bought a TV” with “We stayed home to watch TV”: in the first, the unit being counted is a physical set; in the second, the activity is watching programmes. Likewise, “She bought a litre” counts a quantity while “sold by the litre” identifies the standard unit. These pairs explain why a phrase that is grammatical elsewhere can still be the wrong choice in this sentence. The alternatives containing sentence 3 miss the restrictive effect of “after we went to Indonesia”."
+        ]
+      }
+    ],
+    "category": "Grammar",
+    "id": "2021-valr-6",
+    "year": 2021,
+    "section": "VALR",
+    "title": "Question 6"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 7,
+        "body": [
+          "Read the following passage and answer the question that follows.",
+          "",
+          "Twitter is not on the masthead of a newspaper. But Twitter has become its ultimate editor. As the ethics and mores of that platform have become those of the paper, the paper itself has increasingly become a kind of performance space. Stories are chosen and told in a way to satisfy the narrowest of audiences, rather than to allow a curious public to read about the world and then draw their own conclusions.",
+          "",
+          "Based on the passage, the writer’s disappointment can be BEST summarised as:"
+        ],
+        "options": [
+          [
+            "Newspapers cave into the narratives shared on social-media platforms."
+          ],
+          [
+            "Newspapers create their own narratives to control the audience."
+          ],
+          [
+            "Newspapers get influenced by the followers on social-media platforms."
+          ],
+          [
+            "Newspapers are ready to compromise with their ethics."
+          ],
+          [
+            "Newspapers fear to speak outside the narrow confines of social media."
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "The masthead lists who formally runs a newspaper. Calling Twitter its “ultimate editor” describes a different kind of power: the expectations of a narrow online audience come to govern both which stories are chosen and how they are told. The author objects because that process narrows what the wider public gets to see and judge for itself. Option 1 captures the newspaper yielding editorial judgement to narratives favoured on social media.",
+          "",
+          "Option 3 is close, but “get influenced” could mean something as modest as learning of a story through a follower. The passage describes something much stronger: the paper adopts the platform’s standards. Option 2 assigns the initiative to the newspaper as if it meant to control readers. Option 4 generalises the issue into an ethical compromise, and option 5 attributes the behaviour to fear. Neither explains the precise transfer of editorial influence as well as option 1.",
+          "",
+          "The word “editor” has a concrete implication beyond influence: an editor determines which events become stories and how those stories are framed. The final sentence supplies evidence of both decisions in “chosen and told”. This is why option 1 can account for the disappointment even if the newspaper continues to employ its own reporters and editors. Option 4 would also fit an entirely different problem, such as a paper concealing a sponsor’s conflict of interest. It identifies a possible ethical consequence, but does not distinguish the particular editorial failure described here. A good summary should identify what makes this complaint different from other complaints about newspapers."
+        ]
+      }
+    ],
+    "category": "Para Summary",
+    "id": "2021-valr-7",
+    "year": 2021,
+    "section": "VALR",
+    "title": "Question 7"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 8,
+        "body": [
+          "Read the following passage and answer the question that follows.",
+          "",
+          "The painting, which is in poor condition, suggests that a highly advanced artistic culture existed some 44,000 years ago, punctuated by folklore, religious myths and spiritual belief. The scene may be regarded not only as the earliest dated figurative art in the world but also as the oldest evidence for the communication of a narrative in Palaeolithic art.",
+          "",
+          "\"This is noteworthy, given that the ability to invent fictional stories may have been the last and most crucial stage in the evolutionary history of human language and the development of modern-like patterns of cognition” researchers said.",
+          "",
+          "Which of the following can be BEST concluded from the passage?"
+        ],
+        "options": [
+          [
+            "Palaeolithic people possessed advanced artistic culture, evidenced through paintings."
+          ],
+          [
+            "Advanced cognitive abilities of Palaeolithic people is substantiated by the painting."
+          ],
+          [
+            "The painting timestamps the beginning of the evolution of modern-like cognitive abilities."
+          ],
+          [
+            "Evolution of modern-day languages started with Palaeolithic era, evidenced through the painting."
+          ],
+          [
+            "The painting puts chronological context to the evolution of modern-like cognitive abilities."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "Separate the date of the evidence from the date an ability first evolved. A narrative painting from about 44,000 years ago is evidence that people could communicate a story in visual form by that time. The researchers connect inventing stories with the development of modern-like cognition. Taken together, these observations give that development a chronological reference point. This is what option 5 claims.",
+          "",
+          "An older painting might one day be found without making the present discovery any less informative. That simple possibility eliminates option 3, which makes this the beginning of the evolution, and undercuts option 4's claim about the origin of modern languages. Option 1 captures the artistic observation in the first paragraph. Option 2 captures the cognitive implication. Option 5 brings the dating evidence and the significance assigned to storytelling together, while respecting the researchers’ cautious language.",
+          "",
+          "Place two points on an imagined timeline: the first occasion on which anyone had the ability, and the surviving painting that displays it. The second point is dated. The first could coincide with it or could be much earlier. This is the precise difference between option 3's “timestamps the beginning” and option 5's “puts chronological context”. It also explains why the discovery is more informative than a general statement that the culture was artistically advanced. In the researchers’ reasoning, a picture that communicates a story is evidence relevant to a particular stage of cognition, and its age helps locate that evidence in time."
+        ]
+      }
+    ],
+    "category": "Critical Reasoning",
+    "id": "2021-valr-8",
+    "year": 2021,
+    "section": "VALR",
+    "title": "Question 8"
+  },
+  {
+    "passage": [],
+    "questions": [
+      {
+        "number": 9,
+        "body": [
+          "Read the following passage and answer the question that follows.",
+          "",
+          "We can think of the history of life on earth as a vast, long-term experiment in pure competition. Every living organism is competing with all other living organisms for resources (nutrients, sunlight, water, territory, etc.). Nature, or the natural world, is a laboratory of unfettered competition. It’s a dog-eat-dog, no-holds-barred, day-in and day-out struggle.",
+          "",
+          "There are no governmental regulators to protect the weak or favor the strong. All organisms are given a chance, but not necessarily an equal chance. As the climate and the environment change (and change they do), some organisms are favored over others at times, but these advantages are fleeting. What nature gives, nature can take away.",
+          "",
+          "Which of the following can be BEST concluded from the passage?"
+        ],
+        "options": [
+          [
+            "Competition is critical to ensure the survival of the fittest."
+          ],
+          [
+            "Without unforgiving competition, the planet will be inundated with the weak."
+          ],
+          [
+            "Nature gives a fair opportunity to every organism to survive."
+          ],
+          [
+            "Forgiveness is alien to the natural world."
+          ],
+          [
+            "Brutal competition is the only constant in the natural world."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "Read the two paragraphs together. The first describes competition for resources as continuous and unrestricted. The second introduces change: an organism favoured under one set of conditions can lose its advantage when those conditions shift. What persists through the change is the competitive struggle itself. Option 5 expresses that contrast. Its “only constant” should be read within the author's description of competition and changing advantage, rather than as a literal claim about every feature of nature.",
+          "",
+          "Option 1 sounds familiar, but it introduces a purpose for competition and the formula “survival of the fittest”. The passage is concerned with how fleeting any particular advantage can be. Option 3 misses the explicit qualification that opportunities need not be equal. Option 2 invents a hypothetical planet overrun by the weak. Option 4 treats a metaphor for harsh conditions as a claim about nature’s capacity to forgive.",
+          "",
+          "Imagine two organisms competing in a dry habitat. If later conditions favour the organism previously at a disadvantage, the identity of the likely winner changes while the contest for resources continues. That illustrates why the second paragraph adds something essential to the first: it separates the persistence of competition from the permanence of superiority. Option 1 says competition ensures a particular outcome, although the passage expressly denies fixed advantages. The distinction between “a chance” and “an equal chance” is equally important. Universal participation in a struggle, on the author’s account, provides no basis for option 3's claim of fairness."
+        ]
+      }
+    ],
+    "category": "Critical Reasoning",
+    "id": "2021-valr-9",
+    "year": 2021,
+    "section": "VALR",
+    "title": "Question 9"
+  },
+  {
+    "passage": [
+      "2021VALR-RC-Q.10-11",
+      "",
+      "Read the following excerpt and answer the two questions that follow.",
+      "",
+      "Para 1: We plan to right-size our manufacturing operations to align to the new strategy and take advantage of integration opportunities. We expect to focus phone production mainly in Hanoi, with some production to continue in Beijing and Dongguan. We plan to shift other Microsoft manufacturing and repair operations to Manaus and Reynosa respectively, and start a phased exit from Komaron, Hungary.",
+      "",
+      "Para 2: In short, we will focus on driving Lumia volume in the areas where we are already successful today in order to make the market for Windows Phone. With more speed, we will build on our success in the affordable smart phone space with new products offering more differentiation. We’ll focus on acquiring new customers in the markets where Microsoft’s services and products are most concentrated. And, we will continue building momentum around applications.",
+      "",
+      "Para 3: We plan that this would result in an estimated reduction of 12500 factory direct and professional employees over the next year. These decisions are difficult for the team, and we plan to support departing team members with severance benefits."
+    ],
+    "questions": [
+      {
+        "number": 10,
+        "body": [
+          "Which of the following can be BEST described as the core message of the excerpt?"
+        ],
+        "options": [
+          [
+            "Microsoft is shifting its base of production for Lumia along with the places it is interested in selling them."
+          ],
+          [
+            "Microsoft is reducing cost of operations and the number of staff involved in operations."
+          ],
+          [
+            "Microsoft is reducing its cost of operations and downsizing staff while staying optimistic about the future."
+          ],
+          [
+            "Microsoft is closing poorly performing factories and personnel though it thinks Lumia has a future."
+          ],
+          [
+            "Microsoft is reducing its cost of operations, marketing and human resources while staying the course on Lumia."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "Give each paragraph a brief job. The first announces consolidation and relocation of operations. The second gives the commercial direction management still sees for Lumia. The third spells out what the reorganisation will mean for people: an estimated 12,500 positions will go. Option 3 covers the operational contraction, the human consequence and management’s continued confidence in its plans. Cost reduction is inferred from consolidation and downsizing; the passage gives no specific savings figure.",
+          "",
+          "Option 2 is the strongest rival if one reads just paragraphs 1 and 3. It misses why the statement devotes so much space to customers, products and applications. Option 1 loses the workforce consequence. Option 4 says the factories perform poorly, an assessment the passage never supplies. Option 5 invents a reduction in marketing expenditure; concentrating on selected markets does not establish that the marketing budget has been cut.",
+          "",
+          "A useful test for a core message is whether a reader who saw only the proposed summary would anticipate the most consequential disclosure. Option 1 would prepare that reader for transfers between cities and would leave the loss of 12,500 jobs a surprise. Option 2 would prepare the reader for the job losses but would suggest that the remarks about Lumia’s future were incidental. Option 3 accounts for why a single announcement combines both subjects. “Staying optimistic” describes management’s presentation of the strategy; it does not ask the reader to predict that the strategy will actually succeed."
+        ]
+      },
+      {
+        "number": 11,
+        "body": [
+          "In conveying the core message, the Para 2:"
+        ],
+        "options": [
+          [
+            "Digresses from the line of thought"
+          ],
+          [
+            "Elaborates the core message"
+          ],
+          [
+            "Reassures a promising future"
+          ],
+          [
+            "Assuages panic"
+          ],
+          [
+            "Predicts a rosy picture"
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "Imagine removing paragraph 2. The statement would move directly from reorganising factories to eliminating jobs. Putting the paragraph back changes how employees and readers are invited to understand the announcement: management still sees demand, plans new products and wants more customers. Those concrete plans supply grounds for confidence in the company’s future. This is the reassurance described in option 3.",
+          "",
+          "Option 5 is close, but predicting a rosy outcome would involve a forecast of success. The paragraph mostly states intentions. Option 4 assumes the audience is in a panic and that the particular aim is to calm it; neither is established. The passage explicitly addresses departing employees and severance only in paragraph 3. Option 2 is too general to identify the paragraph’s distinctive contribution. Option 1 overlooks how its commercial plans connect the restructuring to a continuing business strategy.",
+          "",
+          "Keep the likely audience in mind. Someone reading a notice about factories moving and jobs disappearing might reasonably wonder whether the company is abandoning the product. Paragraph 2 answers that concern by explaining whom it wants to sell to and what it plans to develop. That is how reassurance works here: readers are given a business reason to believe that the product still has a place. “Assuages panic” names a possible emotional effect without evidence that panic existed or subsided. “Predicts a rosy picture” would be more apt if management had forecast specific favourable results rather than described where it intends to concentrate its efforts."
+        ]
+      }
+    ],
+    "category": "Reading Comprehension",
+    "id": "2021-valr-10",
+    "year": 2021,
+    "section": "VALR",
+    "title": "Passage 1"
+  },
+  {
+    "passage": [
+      "2021VALR-POEM-Q.12-13",
+      "",
+      "Read the following poem and answer the two questions that follow.",
+      "",
+      "Sit, drink your coffee here; your work can wait awhile.",
+      "You're twenty-six, and still have some of life ahead.",
+      "No need for wit; just talk vacuities, and I'll",
+      "Reciprocate in kind, or laugh at you instead.",
+      "",
+      "The world is too opaque, distressing and profound.",
+      "This twenty minutes' rendezvous will make my day:",
+      "To sit here in the sun, with grackles all around,",
+      "Staring with beady eyes, and you two feet away."
+    ],
+    "questions": [
+      {
+        "number": 12,
+        "body": [
+          "Which of the following BEST captures the essence of the poem?"
+        ],
+        "options": [
+          [
+            "Let’s eat, drink and be merry in the lap of nature."
+          ],
+          [
+            "Let’s be gibberish, not rational about life."
+          ],
+          [
+            "Let’s create our own meaning in life, no matter what."
+          ],
+          [
+            "Let’s enjoy a moment of peace in this busy life."
+          ],
+          [
+            "Let’s celebrate our existence, not our work."
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "The speaker asks someone to postpone work for the length of a coffee. The invitation has no demanding agenda: the two need not be witty or even discuss anything important. The second stanza explains why twenty minutes can matter. The larger world can be distressing and hard to understand, yet sitting in the sun with this person close by can still make the speaker’s day. Option 4 captures the scale of the wish: a brief, peaceful interval in a busy life.",
+          "",
+          "Option 5 turns that pause into a broad opposition between work and living. The speaker says work can wait “awhile”, which leaves room to return to it. Option 1 overstates the merriment and the role of nature. Option 2 mistakes permission to chat idly for a rejection of reason. Option 3 turns a specific invitation into an abstract philosophy of meaning.",
+          "",
+          "The two stanzas reduce the scale of attention. The second begins with the whole world, described as difficult to understand, then comes down to a twenty-minute meeting, sunlight and a person sitting two feet away. The distance and duration are deliberately ordinary. They explain why the poem can offer comfort without claiming to solve the difficulties it mentions. “Talk vacuities” serves the same purpose: the companion need not perform intellectual brilliance to be welcome. That makes option 2's general advice about irrational conversation a misreading of one local detail. The invitation is to be present together for a little while."
+        ]
+      },
+      {
+        "number": 13,
+        "body": [
+          "What does the poet BEST convey by mentioning grackles in these lines, “…with grackles all around, /Staring with beady eyes, and you two feet away.”?"
+        ],
+        "options": [
+          [
+            "Grackles, like humans, love to bask in the Sun."
+          ],
+          [
+            "We should not care about grackles, but us."
+          ],
+          [
+            "Grackles love to stare at us; however, they maintain a two-feet distance."
+          ],
+          [
+            "Over witty discussions, grackles are the pleasant birds to look at."
+          ],
+          [
+            "A small bird like grackle can give us lots of happiness."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "Read the entire sentence after the colon. The speaker pictures sunlight, birds all around and, at the very end, the companion “two feet away”. That last detail fulfils the personal invitation made at the beginning. The grackles are part of the surroundings; even their watchful eyes cannot take away the pleasure of having the other person close. Option 2 is awkwardly phrased, but its shift of attention from the birds to the two people fits the poem.",
+          "",
+          "The grammar helps eliminate option 3: “you”, the companion, is the one two feet away. Option 5 takes the speaker’s delight in the whole encounter and assigns it to a bird. Option 1 attributes to the grackles a love of sunbathing the poem never describes. Option 4 imagines an attractive birdwatching alternative to witty discussion, whereas the speaker has already said that wit is unnecessary.",
+          "",
+          "Try the two distance phrases separately. “Grackles all around” establishes the field of vision. “You two feet away” picks out a single person in it. The movement from many birds to one nearby companion supplies the emphasis. It also explains why option 2 should be read gently. The poem does not preach indifference to birds or claim that people ought to care only about themselves. The choice is about what matters most to this speaker in this particular scene. The bird-centred options would make substantially the same sense if the companion were absent, whereas the poem’s opening invitation and final image both depend on that companion."
+        ]
+      }
+    ],
+    "category": "Poetry",
+    "id": "2021-valr-12",
+    "year": 2021,
+    "section": "VALR",
+    "title": "Poem 2"
+  },
+  {
+    "passage": [
+      "2021VALR-RC-Q.14-15",
+      "",
+      "Read the following passage and answer the two questions that follow.",
+      "",
+      "We stand before this great world. The truth of our life depends upon our attitude of mind towards it - an attitude which is formed by our habit of dealing with it according to the special circumstance of our surroundings and our temperaments. It guides our attempts to establish relations with the universe either by conquest or by union, either through the cultivation of power or through that of sympathy. And thus, in our realization of the truth of existence, we put our emphasis either upon the principle of dualism or upon the principle of unity."
+    ],
+    "questions": [
+      {
+        "number": 14,
+        "body": [
+          "Which of the following statements can be BEST inferred from the passage?"
+        ],
+        "options": [
+          [
+            "War and conquest are a part of the truth of our life."
+          ],
+          [
+            "Conquest and union are two ways of realising the truth of our life."
+          ],
+          [
+            "Our habits and surroundings determine the truth of our life."
+          ],
+          [
+            "Principle of dualism is inferior to the principle of unity."
+          ],
+          [
+            "The truth of our life co-evolved with our quest for sympathetic supremacy."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "The passage moves from attitude to two possible ways of relating to the world. Through the cultivation of power a person approaches it through conquest; through sympathy a person seeks union. The last sentence connects these contrasting orientations with how one realises the truth of existence. In the wording of this paper, option 2 best brings the paired alternatives and their consequence together.",
+          "",
+          "Option 3 is a serious rival. Habits and surroundings do matter, but the passage says they help form the attitude through which a person approaches the world. “Determine” compresses that chain and leaves out temperament and the mediating role of the mind. Option 1 picks one side and adds war. Option 4 ranks the two principles when the author has only distinguished them. Option 5's “sympathetic supremacy” mixes sympathy with the vocabulary of domination. Reference difference: 2IIM chooses option 2; Apti4All’s displayed key chooses option 3.",
+          "",
+          "Track the pairs across the passage. Conquest goes with cultivating power and a sense of separation; union goes with sympathy and perceived unity. The author describes two ways of establishing a relationship with the same world, then connects that relationship to a person’s understanding of existence. This gives option 2 support in the middle and final sentences together. Option 3 works by moving backwards to an earlier cause. Two people can share surroundings and nevertheless approach them differently because their habits and temperaments differ. The wording that habits and surroundings “determine” the result leaves too little room for that intervening attitude. MBA Karo’s key also selects the conquest-and-union wording.",
+          "",
+          "Key comparison (paper numbering): 2IIM selects option 2. Apti4All and the Cracku solved-paper PDF select option 3. Cracku’s online explanation uses a differently worded conquest-and-union option. The question above preserves XLRI’s wording."
+        ]
+      },
+      {
+        "number": 15,
+        "body": [
+          "According to the passage, our emphasis on dualism or on unity is BEST guided by:"
+        ],
+        "options": [
+          [
+            "Our attitude of mind, formed by our habits"
+          ],
+          [
+            "Our deals with the universe, based on special circumstances"
+          ],
+          [
+            "How powerful or sympathetic our surroundings and temperament are"
+          ],
+          [
+            "Our desire to achieve versus our focus on contentment"
+          ],
+          [
+            "How we deal with our surroundings and our temperaments"
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "Trace the antecedent of “It guides”: grammatically, “it” refers to the attitude of mind discussed in the first half of the passage. That attitude has been shaped by a person's habitual dealings with the world, under particular surroundings and with a particular temperament. The question is whether to identify the guide itself or to emphasise the process that formed it. The two closest options divide precisely there.",
+          "",
+          "For an exam-key selection, option 5 follows 2IIM and the reading that emphasises the person's way of engaging with the world under those conditions. “How we deal” preserves the active relationship; option 3 wrongly attributes power or sympathy to the surroundings themselves. Options 2 and 4 omit or substitute important links. There is a genuine textual case for option 1, which Apti4All selects: it names the immediate guide more literally. Option 5 also speaks of dealing with our temperaments, while the passage more precisely says we deal with the world according to our temperaments. This is a close interpretive choice.",
+          "",
+          "The distinction becomes clearer with an example. Two people encounter the same difficult surroundings. One habitually responds by trying to master them; the other seeks cooperation. Those different ways of engaging with the world can lead them towards different views of their relation to it. This supports the contextual reading behind option 5, which MBA Karo also selects. If the question instead asked only “What does ‘It’ refer to?”, the answer would unambiguously be the attitude of mind. The actual stem asks what “best” guides the final emphasis. Giving option 5 for scoring should not obscure why option 1 has the cleaner grammatical link.",
+          "",
+          "Key comparison (paper numbering): 2IIM selects option 5. Apti4All and the Cracku solved-paper PDF select option 1."
+        ]
+      }
+    ],
+    "category": "Reading Comprehension",
+    "id": "2021-valr-14",
+    "year": 2021,
+    "section": "VALR",
+    "title": "Passage 3"
+  },
+  {
+    "passage": [
+      "2021VALR-RC-Q.16-17",
+      "",
+      "Read the following passage and answer the two questions that follow.",
+      "",
+      "And that has to do with the question of uncertainty and doubt. A scientist is never certain. We all know that. We know that all our statements are approximate statements with different degrees of certainty; that when a statement is made, the question is not whether it is true or false but rather how likely it is to be true or false. We must discuss each question within the uncertainties that are allowed. And as evidence grows it increases the probability perhaps that some idea is right or decreases it. But it never makes absolutely certain one way or the other. Now, we have found that this is of paramount importance in order to progress. We absolutely must leave room for doubt or there is no progress and there is no learning. There is no learning without having to pose a question. And a question requires doubt. People search for certainty. But there is no certainty. People are terrified- how can you live and not know? It is not odd at all. You only think you know as a matter of fact. And most of your actions are based on incomplete knowledge and you really don’t know what it is all about or what the purpose of the world is or know a great deal of other things. It is possible to live and not know."
+    ],
+    "questions": [
+      {
+        "number": 16,
+        "body": [
+          "What does the author BEST mean when he says, “We must discuss each question within the uncertainties that are allowed?”"
+        ],
+        "options": [
+          [
+            "The question decides the amount of uncertainties that are allowed."
+          ],
+          [
+            "There is a finite set of uncertainties for any question."
+          ],
+          [
+            "The uncertainties should be relevant to the question."
+          ],
+          [
+            "The uncertainties are limited by the nature of the answers sought."
+          ],
+          [
+            "We must be prepared to accept errors in the answers we seek."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "Read the sentence between its neighbours. Before it, scientific statements have different degrees of certainty. After it, added evidence can raise or lower confidence without making an answer absolutely certain. Discussing a question within its allowed uncertainty therefore means allowing for the possibility that the answer one currently favours could be wrong. Option 5 captures that intellectual readiness. It does not ask a scientist to accept a known mistake or disregard evidence.",
+          "",
+          "Option 3 says uncertainties ought to be relevant. That is sensible, but it does not explain why the author immediately discusses changing probabilities. Options 1 and 4 assign the permissible uncertainty to the question or the kind of answer sought; the passage instead talks about the state of the evidence. Option 2 assumes one can enumerate a finite set. Nothing in the passage supplies that restriction.",
+          "",
+          "Suppose the available observations support one explanation strongly while leaving a small possibility that it is mistaken. A scientist can rationally prefer that explanation now and rationally change position when new evidence arrives. The first judgement need not have been careless for the later revision to be justified. This is the distinction between accepting the possibility of error, as option 5 intends, and accepting an error already known to be false. It also explains the importance of the next sentence: evidence alters the degree of confidence. A rule merely about keeping remarks relevant, as in option 3, has no particular connection to that change."
+        ]
+      },
+      {
+        "number": 17,
+        "body": [
+          "Which of the following BEST describes the essence of the passage?"
+        ],
+        "options": [
+          [
+            "Reasonable discomfort with certainty is the path for progress."
+          ],
+          [
+            "Science can never give a conclusive answer to a question."
+          ],
+          [
+            "Doubting the established world order is the purpose of science."
+          ],
+          [
+            "Progress involves questioning accepted truths."
+          ],
+          [
+            "Reasonable scepticism is the characteristic of a scientific mind."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "The scientist in the opening makes judgements of varying confidence, then adjusts them as evidence changes. The author explains why this disposition is productive: doubt allows a question to be asked, and a question opens the possibility of learning. Even ordinary life requires acting without complete knowledge. Option 5 names the disposition holding these observations together. “Reasonable” matters because changing one's confidence in light of evidence is different from doubting everything indiscriminately.",
+          "",
+          "Option 1 is genuinely close and is Apti4All’s choice. It picks up the explicit connection with progress, but “discomfort with certainty” makes the case sound partly emotional. The passage asks people to live with uncertainty and treat conclusions as revisable. Option 5, selected by 2IIM, captures that scientific habit more precisely. Option 4 limits enquiry to already accepted truths; new questions also require doubt. Option 2 gives only a limitation of science, and option 3 gives science a purpose the author never claims.",
+          "",
+          "Use the end of the passage to test the alternatives. Someone who can live and act without complete knowledge is comfortable enough with uncertainty to keep asking questions. Such a person need not feel uneasy whenever strong evidence supports a conclusion. The attitude involves proportioning confidence to evidence and leaving room for revision. That is what “reasonable” contributes to “scepticism” in option 5. Option 1 makes an important supporting point about progress, but its description of discomfort risks confusing an intellectual method with a feeling. MBA Karo explicitly identifies the scientific disposition as the main theme and the possibility of progress as a consequence.",
+          "",
+          "Key comparison (paper numbering): 2IIM selects option 5. Apti4All and the Cracku solved-paper PDF select option 1."
+        ]
+      }
+    ],
+    "category": "Reading Comprehension",
+    "id": "2021-valr-16",
+    "year": 2021,
+    "section": "VALR",
+    "title": "Passage 4"
+  },
+  {
+    "passage": [
+      "2021VALR-RC-Q.18-20",
+      "",
+      "Read the following passage and answer the three questions that follow.",
+      "",
+      "Considering the multitude of situations in which we humans use numerical information, life without numbers is inconceivable. But what was the benefit of numerical competence for our ancestors, before they became Homo sapiens? Why would animals crunch numbers in the first place? It turns out that processing numbers offers a significant benefit for survival, which is why this behavioural trait is present in many animal populations.",
+      "",
+      "Several studies examining animals in their ecological environments suggest that representing number enhances an animal’s ability to exploit food sources, hunt prey, avoid predation, navigate in its habitat, and persist in social interactions. Before numerically competent animals evolved on the planet, single-celled microscopic bacteria — the oldest living organisms on earth — already exploited quantitative information. The way bacteria make a living is through their consumption of nutrients from their environment. Mostly, they grow and divide themselves to multiply. However, in recent years, microbiologists have discovered they also have a social life and are able to sense the presence or absence of other bacteria; in other words, they can sense the number of bacteria. Take, for example, the marine bacterium Vibrio fischeri. It has a special property that allows it to produce light through a process called bioluminescence, similar to how fireflies give off light. If these bacteria are in dilute water solutions (where they are alone), they make no light. But when they grow to a certain cell number of bacteria, all of them produce light simultaneously. Therefore, Vibrio fischeri can distinguish when they are alone and when they are together.",
+      "",
+      "Somehow they have to communicate cell number, and it turns out they do this using a chemical language. They secrete communication molecules, and the concentration of these molecules in the water increases in proportion to the cell number. And when this molecule hits a certain amount, called a quorum, it tells the other bacteria how many neighbours there are, and all bacteria glow. This behaviour is called “quorum sensing”: The bacteria vote with signalling molecules, the vote gets counted, and if a certain threshold (the quorum) is reached, every bacterium responds. This behavior is not just an anomaly of Vibrio fischeri; all bacteria use this sort of quorum sensing to communicate their cell number in an indirect way via signalling molecules."
+    ],
+    "questions": [
+      {
+        "number": 18,
+        "body": [
+          "Which of the following statements CANNOT be inferred from the passage?"
+        ],
+        "options": [
+          [
+            "Ancestors of Homo sapiens used numerical competence."
+          ],
+          [
+            "Ancestors of Homo sapiens hunted in groups."
+          ],
+          [
+            "Ancestors of Homo sapiens interacted solely using numbers."
+          ],
+          [
+            "Ancestors of Homo sapiens exploited resources in groups."
+          ],
+          [
+            "Ancestors of Homo sapiens sensed numbers."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "The word that makes option 3 untenable is “solely”. The passage suggests that a sensitivity to number helps organisms assess resources, dangers and social situations. An ability that helps with interaction need not be the only means by which interaction happens. Even the example in the passage involves signals carrying information about numbers; it does not imply that every social message consists of numbers.",
+          "",
+          "Options 1 and 5 fit the opening discussion of the survival value of numerical competence for human ancestors. Options 2 and 4 are weaker inferences: the text links number with hunting, food and social behaviour, but it does not give a specific account of ancestral group hunting or group foraging. In a strict proof question, those would need further evidence. In this best-choice question, option 3 makes the greatest unsupported leap, from using numerical information to total exclusivity.",
+          "",
+          "Think about the strength of the word doing the work in each option. Using numerical information is a modest claim about a capacity. Interacting “solely” through numbers claims that all other means were excluded in every interaction. Evidence that a group sizes up its resources would be compatible with its members also using sounds, gestures or other signals. That logical compatibility is enough to defeat the exclusive claim; no separate account of ancestral communication is required. The text is less explicit about the group behaviour in options 2 and 4 than an ideal question would be, but neither of those choices makes the same sweeping exclusion."
+        ]
+      },
+      {
+        "number": 19,
+        "body": [
+          "Based on the passage, which of the following statements BEST defines “quorum sensing” in bacteria?"
+        ],
+        "options": [
+          [
+            "Bacteria chat only when they are in groups."
+          ],
+          [
+            "Bacteria respond when they discern enough numbers around them."
+          ],
+          [
+            "Bacteria communicate only in numerical terms with others."
+          ],
+          [
+            "Bacteria do not communicate beyond certain numbers."
+          ],
+          [
+            "Bacteria multiply only till they reach their required numbers."
+          ]
+        ],
+        "answer": "B",
+        "solution": [
+          "In the author’s example, an isolated bacterium does not produce light, whereas a sufficiently numerous group responds together. The relevant distinction is between sensing that others exist and sensing that enough others are present for a response. Option 2 captures the second idea, including the threshold implied by “quorum”. Exact conscious counting is unnecessary to the definition in the passage.",
+          "",
+          "Option 1 substitutes an informal description of communication and adds “only”. Option 3 claims all bacterial communication deals exclusively with numbers, far beyond the example. Option 4 says communication stops beyond a threshold, whereas reaching a threshold is associated with a response. Option 5 confuses that response with a limit to multiplication. The passage mentions multiplication as background, not as the behaviour that defines quorum sensing.",
+          "",
+          "Separate the cue from the response in the passage’s example. Information about nearby numbers supplies the cue; the coordinated change in behaviour is the response. A definition of quorum sensing needs to connect the two. Option 2 does this with “when” and “enough”. It does not require each organism to know that exactly a particular number of others are present. Nor does a group’s reaching the relevant level mean that communication or multiplication must then cease. Those are extra stopping rules introduced by options 4 and 5. The distinction between a threshold that triggers an action and a limit that ends an activity settles the choice."
+        ]
+      },
+      {
+        "number": 20,
+        "body": [
+          "Which of the following statements is NOT based on the premises of the passage?"
+        ],
+        "options": [
+          [
+            "No one can whistle a symphony; it takes a whole orchestra to play it."
+          ],
+          [
+            "To de-escalate a border tension, countries carry out mirror deployment."
+          ],
+          [
+            "Teams fear a red card as it would present an advantage for the opponents."
+          ],
+          [
+            "Politicians rally with numbers to woo their undecided voters."
+          ],
+          [
+            "People protest in large numbers because it helps them get their voices heard."
+          ]
+        ],
+        "answer": "A",
+        "solution": [
+          "Distinguish the advantage of registering numbers from the advantage of having different skills. A team that loses a player can find itself numerically disadvantaged. A rally can signal strength through turnout, and a sizeable protest can attract attention that a lone protester cannot. Mirror deployment can likewise make sense as a response to the numbers on the other side. Options 2–5 each allow an analogy in which numbers, or a perceived numerical balance, change a decision or its effect.",
+          "",
+          "Option 1 plainly involves many people, which makes it tempting to retain. But the ordinary point of the orchestra image is cooperation among complementary parts. Adding more people who all whistle the same tune would not reproduce the effect of the different orchestral parts. Group size appears in the image without providing its central explanation. That makes option 1 the weakest analogy to the passage’s premise.",
+          "",
+          "Ask what would happen if headcount stayed the same while the relevant feature changed. Replace the members of an orchestra with an equal number of people all whistling one part. The musical capacity changes dramatically, although the number does not. That shows why complementary roles carry the point of option 1. Now consider the red-card example: even with the same players and skills otherwise available, removing one player alters the numerical relation between teams. Option 2 is a closer distractor because military deployments also involve equipment and position. Yet the word “mirror” expressly permits a response to the scale of an opposing deployment, making the numerical analogy available."
+        ]
+      }
+    ],
+    "category": "Reading Comprehension",
+    "id": "2021-valr-18",
+    "year": 2021,
+    "section": "VALR",
+    "title": "Passage 5"
+  },
+  {
+    "passage": [
+      "2021VALR-RC-Q.21-23",
+      "",
+      "Read the following passage and answer the three questions that follow.",
+      "",
+      "Multitasking has been found to increase the production of the stress hormone cortisol as well as the fight-or-flight hormone adrenaline, which can overstimulate your brain and cause mental fog or scrambled thinking. Multitasking creates a dopamine addiction feedback loop, effectively rewarding the brain for losing focus and for constantly searching for external stimulation. To make matters worse, the prefrontal cortex has a novelty bias, meaning that its attention can be easily hijacked by something new—the proverbial shiny objects we use to entice infants, puppies, and kittens. The irony here for those of us who are trying to focus amid competing activities is clear: The very brain region we need to rely on for staying on task is easily distracted. We answer the phone, look up something on the Internet, check our email, send an SMS, and each of these things tweaks the novelty-seeking, reward-seeking centers of the brain, causing a burst of endogenous opioids (no wonder it feels so good!), all to the detriment of our staying on task. It is the ultimate empty-caloried brain candy. Instead of reaping the big rewards that come from sustained, focused effort, we instead reap empty rewards from completing a thousand little sugarcoated tasks.",
+      "",
+      "In the old days, if the phone rang and we were busy, we either didn’t answer or we turned the ringer off. When all phones were wired to a wall, there was no expectation of being able to reach us at all times—one might have gone out for a walk or be between places, and so if someone couldn’t reach you (or you didn’t feel like being reached), that was considered normal. Now more people have cell phones than have toilets. This has created an implicit expectation that you should be able to reach someone when it is convenient for you, regardless of whether it is convenient for them. This expectation is so ingrained that people in meetings routinely answer their cell phones to say, “I’m sorry, I can’t talk now, I’m in a meeting.” Just a decade or two ago, those same people would have let a landline on their desk go unanswered during a meeting, so different were the expectations for reachability."
+    ],
+    "questions": [
+      {
+        "number": 21,
+        "body": [
+          "According to the passage, why do people in meetings routinely answer their cell phones to say, “I’m sorry, I can’t talk now, I’m in a meeting.”?"
+        ],
+        "options": [
+          [
+            "Because, people don’t mind if somebody takes a brief phone call."
+          ],
+          [
+            "Because, in meetings, cell phones allow people to multitask."
+          ],
+          [
+            "Because, it is convenient for people to send a message."
+          ],
+          [
+            "Because, if you carry a cell phone, you have to reply."
+          ],
+          [
+            "Because, it conveys that the receiver is a busy person."
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "The author deliberately chooses a call whose sole purpose is to say that the recipient cannot talk. If exchanging information were the only aim, the person could simply leave the call unanswered. The paradox makes sense once the social expectation is supplied: someone carrying a phone is assumed to be reachable and feels pressure to acknowledge the call. The contrast with the unanswered landline confirms this reading. Option 4's “have to” expresses a perceived obligation, not a technical requirement.",
+          "",
+          "Option 2 explains why answering during a meeting is possible, but the passage asks why it has become customary. Option 3 moves to sending messages. Options 1 and 5 invent motives involving other people’s tolerance or the recipient’s desire to appear busy. The stated reason is the change in expectations about availability.",
+          "",
+          "The puzzling detail is that the receiver interrupts a meeting to announce that the meeting cannot be interrupted. On a purely practical account, letting the phone ring would convey unavailability just as effectively. Answering supplies something else: acknowledgment to a caller who expects access whenever a mobile phone is within reach. This links the apparently irrational act to the change in social expectations described immediately before it. Option 5 takes the content of the reply (“I’m in a meeting”) as evidence of an intention to look important. The passage explains why even a person with no wish to impress anyone might make exactly that reply."
+        ]
+      },
+      {
+        "number": 22,
+        "body": [
+          "What does the author BEST intend to convey when he says, “Now more people have cell phones than have toilets?”"
+        ],
+        "options": [
+          [
+            "The usage of toilets is limited, while cell phones are used all the time."
+          ],
+          [
+            "The number of cell phone users has increased over time."
+          ],
+          [
+            "Everybody wants to stay connected, using cell phones."
+          ],
+          [
+            "Cell phones have become a bigger necessity."
+          ],
+          [
+            "The need to be connected is more pronounced now."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "The comparison with toilets is deliberately striking. Its immediate role is to establish how pervasive mobile phones have become. The following sentence supplies the larger purpose: people have come to expect to reach one another whenever the caller finds it convenient. Option 3, the 2IIM choice, links that comparison to the theme of constant connection. Its “everybody wants” is rhetorical and stronger than the passage strictly supports, particularly from the recipient’s point of view.",
+          "",
+          "Apti4All’s displayed key selects option 2. Increasing use is consistent with the landline comparison, but a comparison between phones and toilets at one point in time is not itself a count of how many users were added. Option 5 also captures the broader social pressure, though it leaves out the specific means of connection highlighted by the sentence. Option 4 would turn prevalence into proof that phones are a greater necessity than sanitation. Option 1 compares frequency of use, which the sentence does not measure.",
+          "",
+          "Distinguish a statement, its rhetorical purpose and what it can prove. The comparison states the relative prevalence of two things. In context it invites readers to picture the extraordinary spread of phones before the writer describes a new norm of reachability. It does not demonstrate that each owner wants contact at every moment. The meeting example actually shows a tension between the caller wanting access and the recipient wanting uninterrupted time. MBA Karo nevertheless selects option 3 as the closest expression of the collective desire for connection. Option 2 reports adoption more cautiously, but does little to explain the comparison's role in the argument about social behaviour.",
+          "",
+          "Key comparison (paper numbering): 2IIM selects option 3. Apti4All and the Cracku solved-paper PDF select option 2."
+        ]
+      },
+      {
+        "number": 23,
+        "body": [
+          "Which of the following can be BEST inferred from the passage?"
+        ],
+        "options": [
+          [
+            "Multitasking takes you all over, single-tasking helps you achieve some goals."
+          ],
+          [
+            "Multitasking helps you complete thousands of tasks, single-tasking makes you do one."
+          ],
+          [
+            "Multitasking gives you happiness, single-tasking gives you satisfaction."
+          ],
+          [
+            "Multitasking helps you move towards different goals, single-tasking helps you achieve the one."
+          ],
+          [
+            "Multitasking gives you a feeling of achieving many things, single-tasking enables actually achieving something."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "The first paragraph describes two different measures of achievement. A person can finish a message, check an email and answer a call, receiving a small reward each time. On the narrow measure of items completed, the person really has been busy. Yet these rewards can draw attention away from work that needs sustained thought and offers a more substantial result. Option 5 captures the gap between feeling highly productive and making meaningful progress on a demanding task.",
+          "",
+          "Option 2 counts completed tasks, the very measure the author calls into question. Option 4 assumes that each interruption advances a different goal, which need not be true. Option 3 relabels the contrast as happiness versus satisfaction without textual support. Option 1 gestures towards distraction, but says less precisely why multitasking remains so attractive. Option 5 describes the lure as well as its cost.",
+          "",
+          "Suppose two hours of work yield a long list of answered messages and one unfinished task that required concentration. The messages really were answered; the author does not need to deny that. The mistake would be to use the length of the list as a measure of progress on the demanding task. The reward of checking off each item makes that mistaken impression especially persuasive. Option 5 captures both the psychological attraction and the opportunity cost. Option 2, by treating the number of completions as the whole comparison, silently adopts the measure the passage invites us to question."
+        ]
+      }
+    ],
+    "category": "Reading Comprehension",
+    "id": "2021-valr-21",
+    "year": 2021,
+    "section": "VALR",
+    "title": "Passage 6"
+  },
+  {
+    "passage": [
+      "2021VALR-RC-Q.24-26",
+      "",
+      "Read the following passage and answer the three questions that follow.",
+      "",
+      "Most of recorded human history is one big data gap. Starting with the theory of Man the Hunter, the chroniclers of the past have left little space for women’s role in the evolution of humanity, whether cultural or biological. Instead, the lives of men have been taken to represent those of humans overall. When it comes to the lives of the other half of humanity, there is often nothing but silence.",
+      "",
+      "And these silences are everywhere. Our entire culture is riddled with them. Films, news, literature, science, city planning, economics. The stories we tell ourselves about our past, present and future. They are all marked—disfigured—by a female-shaped ‘absent presence’. This is the gender data gap.",
+      "",
+      "The gender data gap isn’t just about silence. These silences, these gaps, have consequences. They impact on women’s lives every day. The impact can be relatively minor. Shivering in offices set to a male temperature norm, for example, or struggling to reach a top shelf set at a male height norm. Irritating, certainly. Unjust, undoubtedly.",
+      "",
+      "But not life-threatening. Not like crashing in a car whose safety measures don’t account for women’s measurements. Not like having your heart attack go undiagnosed because your symptoms are deemed ‘atypical’. For these women, the consequences of living in a world built around male data can be deadly.",
+      "",
+      "One of the most important things to say about the gender data gap is that it is not generally malicious, or even deliberate. Quite the opposite. It is simply the product of a way of thinking that has been around for millennia and is therefore a kind of not thinking. A double not thinking, even: men go without saying, and women don’t get said at all. Because when we say human, on the whole, we mean man.",
+      "",
+      "This is not a new observation. Simone de Beauvoir made it most famously when in 1949 she wrote, ‘humanity is male and man defines woman not in herself, but as relative to him; she is not regarded as an autonomous being. […] He is the Subject, he is the Absolute—she is the Other.’ What is new is the context in which women continue to be ‘the Other’. And that context is a world increasingly reliant on and in thrall to data. Big Data. Which in turn is panned for Big Truths by Big Algorithms, using Big Computers. But when your big data is corrupted by big silences, the truths you get are half-truths, at best. And often, for women, they aren’t true at all. As computer scientists themselves say: ‘Garbage in, garbage out.’"
+    ],
+    "questions": [
+      {
+        "number": 24,
+        "body": [
+          "Based on the passage, which of the following statements BEST explains “absent presence”?"
+        ],
+        "options": [
+          [
+            "By its sheer absence, it is present."
+          ],
+          [
+            "The absence is female-shaped, making it present."
+          ],
+          [
+            "The absence makes the case for the need for presence."
+          ],
+          [
+            "The presence is felt due to the specificity of the absence."
+          ],
+          [
+            "Because of the absence, one can recognise its presence."
+          ]
+        ],
+        "answer": "D",
+        "solution": [
+          "The omission has a recognisable shape: across many records and designs, it is women’s experiences and measurements that repeatedly disappear. A top shelf is present, yet the height chosen for it can reveal whose reach the designer treated as normal. In this sense, the missing perspective becomes perceptible through a specific pattern and its effects. Option 4 explains how absence can create a felt presence.",
+          "",
+          "Option 2 is close because it repeats the image of something female-shaped, but it mostly restates that image. Option 1, selected by Apti4All’s displayed key, makes absence by itself sufficient. An unidentified gap would tell us far less. Option 5 similarly leaves unspecified what makes the missing group recognisable, and option 3 changes the question into an argument for representation. The selected answer follows 2IIM and explains what the image adds to the bare fact of omission.",
+          "",
+          "A missing entry in a record can be an isolated oversight. Repeated omissions of the same group across records, products and designs create a pattern whose content can be identified. That is the force of “female-shaped”. The people omitted from representation are real and affected by decisions; what is missing is their experience in the information on which those decisions rest. Option 4 captures why that absence is perceptible. Option 1's “sheer absence” would apply equally to any unspecified omission and therefore does less explanatory work. MBA Karo also selects the option about specificity. Option 3 instead answers what society ought to do once it recognises the omission.",
+          "",
+          "Key comparison (paper numbering): 2IIM selects option 4. Apti4All and the Cracku solved-paper PDF select option 1."
+        ]
+      },
+      {
+        "number": 25,
+        "body": [
+          "Based on the passage, which of the following options BEST describes “double not thinking”?"
+        ],
+        "options": [
+          [
+            "Over millennia, men and women have been conditioned to treat women as unequal."
+          ],
+          [
+            "Men’s rejection of women as humans and women’s acceptance of it is the double not thinking."
+          ],
+          [
+            "Men not thinking and women not being allowed to think is due to double not thinking."
+          ],
+          [
+            "Men, over millennia, always confused human with being only male."
+          ],
+          [
+            "Whenever humans are mentioned, it is men; further, women are not mentioned."
+          ]
+        ],
+        "answer": "E",
+        "solution": [
+          "The author unpacks the phrase immediately. The first unexamined assumption is that the male case represents the ordinary human case. The second omission follows easily: once that case is treated as covering everyone, nobody need stop to ask what has been left out about women. A general word such as “human” can therefore look inclusive while the information behind it represents one group. Option 5 expresses both parts.",
+          "",
+          "Option 4 captures the first assumption but misses the second silence. Option 1 describes a broad background of inequality; it does not identify the two omissions. Option 2 attributes conscious rejection to men and acceptance to women, although the author specifically allows the bias to be inadvertent. Option 3 confuses what a society fails to consider with whether individual women are allowed to think.",
+          "",
+          "Consider a report based on male measurements that carries the heading “human measurements”. A reader may fail to ask two questions: “Why is the male sample being treated as universal?” and “Where are the observations about women?” The unasked questions are connected. If readers see the first category as covering everyone, the need to ask the second question can disappear. This is what makes the omission a double habit of thought rather than two unrelated acts. Option 2 adds conscious rejection and acquiescence; neither is necessary for the mistaken heading, and neither is required by the passage."
+        ]
+      },
+      {
+        "number": 26,
+        "body": [
+          "Which of the following statements can be BEST concluded from the passage?"
+        ],
+        "options": [
+          [
+            "Women have never been treated as distinct identities which causes the gender data gap."
+          ],
+          [
+            "The gender data gap is amplified by data-based decision making."
+          ],
+          [
+            "Emphasis on data-based decision making, can be devastating to women, given the gender data gap."
+          ],
+          [
+            "The need of the hour is to revisit the past, and reduce the gender data gap at the earliest."
+          ],
+          [
+            "Over millennia, men ignored women, which resulted in the gender data gap and deadly consequences."
+          ]
+        ],
+        "answer": "C",
+        "solution": [
+          "Follow the argument from evidence to consequence. If records omit women, a model built from those records can treat male experience as the general case. A decision-maker may then apply that model to women as well. The examples range from uncomfortable office settings to safety and diagnostic decisions where a mistaken default can have serious consequences. Option 3 preserves the condition (“given the gender data gap”), the people affected, and the author’s carefully limited claim that the consequences “can be” devastating.",
+          "",
+          "Option 2 is close but locates the main effect in the size of the data gap. Even if no further information went missing, using an already biased dataset in more consequential decisions could magnify the harm. Option 1 makes an absolute historical claim. Option 4 offers a recommendation instead of the conclusion, and option 5 assigns agency to men in a way that obscures the author’s explanation of how an unexamined default can persist.",
+          "",
+          "Compare two hypothetical uses of the same incomplete records. In the first, the records sit unused. In the second, an institution treats them as representative and uses them to set a standard that will affect everyone. The missing observations are identical in both cases; the risk created by acting on the gap is greater in the second. This explains the advantage of option 3 over option 2 without claiming that every data-based decision harms women. Option 3 ties its conclusion to the gap and says harm is possible. The range of consequences in the passage, from inconvenience to potentially dangerous design decisions, supports exactly that degree of caution."
+        ]
+      }
+    ],
+    "category": "Reading Comprehension",
+    "id": "2021-valr-24",
+    "year": 2021,
+    "section": "VALR",
+    "title": "Passage 7"
+  }
+]

@@ -1,10 +1,14 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { useLocalStorage } from '../../hooks/useLocalStorage'
-const paperFiles = import.meta.glob('./dm/*.json', { eager: true, import: 'default' })
-const papers = Object.fromEntries(Object.values(paperFiles).map((paper) => [paper[0].year, paper]))
-const years = Object.keys(papers).map(Number).sort((a, b) => b - a)
-const sets = Object.fromEntries(Object.values(papers).flat().map((set) => [set.id, set]))
+const sections = { VALR: 'VALR', DM: 'Decision Making' }
+const papers = { DM: {}, VALR: {} }
+function addPapers(section, files) {
+  for (const paper of Object.values(files)) papers[section][paper[0].year] = paper
+}
+addPapers('DM', import.meta.glob('./dm/*.json', { eager: true, import: 'default' }))
+addPapers('VALR', import.meta.glob('./valr/*.json', { eager: true, import: 'default' }))
+const sets = Object.fromEntries(Object.values(papers).flatMap((years) => Object.values(years).flat().map((set) => [set.id, set])))
 const letters = 'ABCDE'
 
 function clock(seconds) {
@@ -13,9 +17,17 @@ function clock(seconds) {
 }
 
 function questionList(ids) {
-  return ids.flatMap((id) => sets[id].questions.map((question) => ({
-    ...question, id: id + '-' + question.number, set: sets[id],
-  })))
+  return ids.flatMap((reference) => {
+    const [id, number] = reference.split('#')
+    const set = sets[id]
+    const selected = number ? set.questions.filter((question) => question.number === Number(number)) : set.questions
+    return selected.map((question) => ({ ...question, id: id + '-' + question.number, set }))
+  })
+}
+
+function sessionLabel(questions) {
+  const types = new Set(questions.map((question) => question.set.section ?? 'DM'))
+  return types.size > 1 ? 'VALR and Decision Making' : sections[[...types][0]]
 }
 
 function scoreQuestions(questions, answers) {
@@ -28,7 +40,8 @@ function scoreQuestions(questions, answers) {
   return { correct, wrong, skipped: questions.length - correct - wrong, score: correct - 0.25 * wrong }
 }
 
-function Paragraphs({ lines }) {
+function Paragraphs({ lines, verse = false }) {
+  if (verse) return <div className="xam-valr-poem">{lines.join('\n')}</div>
   const blocks = []
   let rows = []
   const flush = () => {
@@ -42,7 +55,7 @@ function Paragraphs({ lines }) {
       rows.push(line.split(' | '))
     } else {
       flush()
-      blocks.push({ line })
+      if (line.trim()) blocks.push({ line })
     }
   }
   flush()
@@ -93,7 +106,7 @@ function Exam({ run, questions, seconds, onChoose, onJump, onFlag, onExit, onSub
   }, [run.index])
 
   return createPortal(
-    <section className="xam-dm-exam" aria-label="Decision Making session">
+    <section className="xam-dm-exam" aria-label={sessionLabel(questions) + ' session'}>
       <header className="xam-dm-toolbar">
         <span>{run.limit ? 'Time left' : 'Elapsed'} · {clock(run.limit ? Math.ceil(run.limit - seconds) : seconds)}</span>
         <div>
@@ -110,10 +123,10 @@ function Exam({ run, questions, seconds, onChoose, onJump, onFlag, onExit, onSub
             onClick={() => jump(i)}>{i + 1}</button>
         ))}
       </nav>
-      <div className="xam-dm-content" ref={content}>
-        <section className="xam-dm-reading" tabIndex={0} key={question.set.id} aria-label="Caselet">
-          <Paragraphs lines={question.set.passage} />
-        </section>
+      <div className={'xam-dm-content' + (question.set.passage.length ? '' : ' xam-xat-standalone')} ref={content}>
+        {question.set.passage.length > 0 && <section className="xam-dm-reading" tabIndex={0} key={question.set.id} aria-label={question.set.section === 'VALR' ? 'Passage' : 'Caselet'}>
+          <Paragraphs lines={question.set.passage} verse={question.set.category === 'Poetry'} />
+        </section>}
         <section className="xam-dm-question" key={question.id} aria-labelledby="xam-dm-number">
           <h2 id="xam-dm-number" tabIndex={-1} ref={stem}>Question {run.index + 1} of {questions.length}</h2>
           <Paragraphs lines={question.body} />
@@ -149,7 +162,7 @@ function Exam({ run, questions, seconds, onChoose, onJump, onFlag, onExit, onSub
   )
 }
 
-export function DmReview({ session, onBack }) {
+export function XatReview({ session, onBack }) {
   const questions = questionList(session.ids)
   const [index, setIndex] = useState(0)
   const question = questions[index]
@@ -157,7 +170,7 @@ export function DmReview({ session, onBack }) {
   return (
     <section className="xam-panel xam-dm-review">
       <div className="xam-heading">
-        <div><h2>Decision Making results</h2><p>{session.expired ? 'Time limit reached' : 'Session complete'} · {clock(session.elapsed)} elapsed</p></div>
+        <div><h2>{sessionLabel(questions)} results</h2><p>{session.expired ? 'Time limit reached' : 'Session complete'} · {clock(session.elapsed)} elapsed</p></div>
         <button type="button" onClick={onBack}>Back</button>
       </div>
       <dl className="xam-metrics">
@@ -172,7 +185,10 @@ export function DmReview({ session, onBack }) {
           {questions.map((item, i) => <option value={i} key={item.id}>{i + 1} · {item.set.year} Q{item.number}</option>)}
         </select></label>
       </div>
-      <details><summary>Read caselet</summary><Paragraphs lines={question.set.passage} /></details>
+      {question.set.passage.length > 0 && <details key={question.set.id}>
+        <summary>{question.set.section === 'VALR' ? 'Read passage' : 'Read caselet'}</summary>
+        <Paragraphs lines={question.set.passage} verse={question.set.category === 'Poetry'} />
+      </details>}
       <div className="xam-dm-review-body"><Paragraphs lines={question.body} /></div>
       <ol type="A" className="xam-dm-review-options">
         {question.options.map((option, i) => (
@@ -187,8 +203,15 @@ export function DmReview({ session, onBack }) {
   )
 }
 
-export default function DmPractice({ onComplete }) {
-  const [year, setYear] = useState(years[0])
+export default function XatPractice({ onComplete }) {
+  const [section, setSection] = useState('VALR')
+  const [paperYear, setPaperYear] = useState({})
+  const [category, setCategory] = useState('')
+  const years = Object.keys(papers[section]).map(Number).sort((a, b) => b - a)
+  const year = paperYear[section] ?? years[0]
+  const paper = papers[section][year]
+  const categories = [...new Set(paper.map((set) => set.category).filter(Boolean))].sort()
+  const filtered = category ? paper.filter((set) => set.category === category) : paper
   const [selected, setSelected] = useState([])
   const [minutes, setMinutes] = useState(0)
   const [saved, setSaved] = useLocalStorage('roar-xammunition-dm-draft-v1', null)
@@ -247,6 +270,7 @@ export default function DmPractice({ onComplete }) {
     const final = account(saved, Date.now())
     const completed = {
       ids: final.ids, answers: final.answers, times: final.times, elapsed: final.elapsed,
+      label: sessionLabel(questions),
       expired: expired || Boolean(final.limit && final.elapsed >= final.limit),
       completedAt: new Date().toISOString(), ...scoreQuestions(questions, final.answers),
     }
@@ -279,7 +303,7 @@ export default function DmPractice({ onComplete }) {
     onFlag={(id) => setSaved((run) => ({ ...run, flags: { ...run.flags, [id]: !run.flags[id] } }))}
     onJump={jump} onExit={exit} onSubmit={() => finish()} />
 
-  if (review) return <DmReview session={review} onBack={() => setReview(null)} />
+  if (review) return <XatReview session={review} onBack={() => setReview(null)} />
 
   function toggle(id) {
     setSelected((ids) => ids.includes(id) ? ids.filter((value) => value !== id) : [...ids, id])
@@ -288,7 +312,7 @@ export default function DmPractice({ onComplete }) {
   return (
     <section className="xam-panel" aria-labelledby="xam-dm-title">
       <div className="xam-heading">
-        <div><h2 id="xam-dm-title">XAT Decision Making</h2><p>Choose a full paper or combine caselets across years.</p></div>
+        <div><h2 id="xam-dm-title">XAT previous-year questions</h2><p>Choose a full paper or build a practice session across years.</p></div>
       </div>
       {saved && <div className="xam-dm-draft">
         <strong>Session in progress · {Object.keys(saved.answers).length} answered</strong>
@@ -296,28 +320,48 @@ export default function DmPractice({ onComplete }) {
         <button type="button" onClick={() => setSaved(null)}>Discard session</button>
       </div>}
       <div className="xam-dm-settings">
-        <label>Paper <select value={year} onChange={(event) => setYear(Number(event.target.value))}>
+        <label>Section <select value={section} onChange={(event) => { setSection(event.target.value); setCategory('') }}>
+          {Object.entries(sections).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
+        </select></label>
+        <label>Paper <select value={year} onChange={(event) => {
+          setPaperYear((previous) => ({ ...previous, [section]: Number(event.target.value) }))
+          setCategory('')
+        }}>
           {years.map((value) => <option key={value}>{value}</option>)}
         </select></label>
         <label>Timer <select value={minutes} onChange={(event) => setMinutes(Number(event.target.value))}>
           <option value="0">Count up</option>
           {[5, 10, 20, 30, 45, 60].map((value) => <option key={value} value={value}>{value} minutes</option>)}
         </select></label>
-        <button type="button" disabled={Boolean(saved)} onClick={() => start(papers[year].map(({ id }) => id))}>Start {year} paper</button>
+        {section === 'VALR' && <label>Question type <select value={category} onChange={(event) => setCategory(event.target.value)}>
+          <option value="">All types</option>
+          {categories.map((type) => <option key={type}>{type}</option>)}
+        </select></label>}
+        <button type="button" disabled={Boolean(saved)} onClick={() => start(paper.map(({ id }) => id))}>Start {year} paper</button>
       </div>
       <ul className="xam-dm-sets">
-        {papers[year].map((set) => (
-          <li key={set.id}>
-            <label><input type="checkbox" checked={selected.includes(set.id)} onChange={() => toggle(set.id)} />
-              <span><strong>{set.title}</strong><span className="xam-dm-line">Q{set.questions[0].number}–{set.questions.at(-1).number} · {set.questions.length} questions</span></span>
-            </label>
-            <button type="button" disabled={Boolean(saved)} onClick={() => start([set.id])}>Practise</button>
-          </li>
-        ))}
+        {filtered.map((set) => {
+          const first = set.questions[0].number
+          const last = set.questions.at(-1).number
+          return (
+            <li key={set.id} className="xam-xat-set">
+              <label><input type="checkbox" checked={selected.includes(set.id)} onChange={() => toggle(set.id)} />
+                <span><strong>{set.title}</strong><span className="xam-dm-line">{set.category ? set.category + ' · ' : ''}{first === last ? 'Q' + first : 'Q' + first + '–' + last + ' · ' + set.questions.length + ' questions'}</span></span>
+              </label>
+              <div className="xam-xat-set-actions">
+                {section === 'VALR' && first !== last && <details>
+                  <summary>Choose a question</summary>
+                  {set.questions.map(({ number }) => <button key={number} type="button" disabled={Boolean(saved)} onClick={() => start([set.id + '#' + number])}>Practise Q{number}</button>)}
+                </details>}
+                <button type="button" disabled={Boolean(saved)} onClick={() => start([set.id])}>Practise</button>
+              </div>
+            </li>
+          )
+        })}
       </ul>
       <div className="xam-pagination">
         <span>{selected.length} selected · {questionList(selected).length} questions</span>
-        <button type="button" disabled={Boolean(saved) || !selected.length} onClick={() => start(selected)}>Start selected caselets</button>
+        <button type="button" disabled={Boolean(saved) || !selected.length} onClick={() => start(selected)}>Start selected items</button>
       </div>
     </section>
   )

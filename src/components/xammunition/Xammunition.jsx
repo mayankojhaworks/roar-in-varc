@@ -7,8 +7,8 @@ import { dailyQuestions, examCountdown, formatDay, indiaDate, OUTCOMES, parseCrL
 import './xammunition.css'
 import './dm-practice.css'
 
-const DmPractice = lazy(() => import('./DmPractice'))
-const DmReview = lazy(() => import('./DmPractice').then((module) => ({ default: module.DmReview })))
+const XatPractice = lazy(() => import('./XatPractice'))
+const XatReview = lazy(() => import('./XatPractice').then((module) => ({ default: module.XatReview })))
 const crPool = parseCrLinks(crSource)
 const RC_PAGE_SIZE = 20
 const tabs = [
@@ -123,13 +123,13 @@ function SessionHistory({ records, onSelect, exams, onReview }) {
       <div className="xam-heading">
         <div>
           <h2 id="xam-history-title">Session history</h2>
-          <p>Review your XAT Decision Making sessions and daily GMAT Club CR records.</p>
+          <p>Review your XAT practice sessions and daily GMAT Club CR records.</p>
         </div>
       </div>
       {exams.length > 0 && <ul className="xam-days">
         {exams.map((session, i) => (
           <li key={i}>
-            <div><strong>Decision Making · {formatDay(indiaDate(Date.parse(session.completedAt)))}</strong>
+            <div><strong>{session.label ?? 'Decision Making'} · {formatDay(indiaDate(Date.parse(session.completedAt)))}</strong>
               <p>{session.score} / {session.correct + session.wrong + session.skipped} · {session.correct} correct · {session.wrong} wrong</p>
             </div>
             <button type="button" onClick={() => onReview(session)}>Review session</button>
@@ -148,7 +148,7 @@ function SessionHistory({ records, onSelect, exams, onReview }) {
             )
           })}
         </ul>
-      ) : !exams.length && <p className="xam-empty">Complete a Decision Making session or mark a CR question to start your history.</p>}
+      ) : !exams.length && <p className="xam-empty">Complete an XAT session or mark a CR question to start your history.</p>}
     </section>
   )
 }
@@ -205,11 +205,11 @@ export default function Xammunition() {
           }}>{label}</button>)}
         </nav>
         <Suspense fallback={<p className="xam-panel" role="status">Loading practice…</p>}>
-        {tab === 'xat' && <DmPractice onComplete={(session) => setExams((previous) => [session, ...previous])} />}
+        {tab === 'xat' && <XatPractice onComplete={(session) => setExams((previous) => [session, ...previous])} />}
         {tab === 'rc' && <RcDirectory />}
         {tab === 'cr' && <CrPractice day={day} today={today} responses={records[day] ?? {}} onMark={mark} onToday={() => setSelectedDay(null)} />}
         {tab === 'history' && (examReview
-          ? <DmReview session={examReview} onBack={() => setExamReview(null)} />
+          ? <XatReview session={examReview} onBack={() => setExamReview(null)} />
           : <SessionHistory records={records} exams={exams} onReview={setExamReview}
               onSelect={(date) => { setSelectedDay(date); setTab('cr') }} />)}
         </Suspense>
