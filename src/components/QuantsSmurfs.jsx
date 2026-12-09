@@ -87,7 +87,7 @@ export default function QuantsSmurfs({ onBack }) {
 
   return (
     <section
-      aria-label="Quants Smurfs — CAT Quant PYQ practice"
+      aria-label="Quants Smurfs — CAT and XAT PYQ practice"
       className={viewportFallback ? 'quants-smurfs-shell full-viewport' : 'quants-smurfs-shell'}
     >
       <style>{`
@@ -116,7 +116,7 @@ export default function QuantsSmurfs({ onBack }) {
         <button type="button" className="quants-smurfs-back" onClick={returnToRoar} aria-label="Return to ROAR in VARC">
           ← Return to ROAR
         </button>
-        <span>QUANTS SMURFS · CAT 2021–2025</span>
+        <span>QUANTS SMURFS · CAT & XAT</span>
       </div>
       <iframe
         ref={frameRef}
