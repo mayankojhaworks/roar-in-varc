@@ -49,6 +49,25 @@
 .calculator-keys .calculator-clear:hover { background: #ae291a; }
 .calculator-keys .calculator-equals:hover { background: #0d633c; }
 .calculator-wide { grid-column: span 2; }
+/* Session preview */
+.summarycard{padding:18px}
+.previewhead{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.previewhead h2{margin:0}
+.summarycard .summary-stat{font-size:36px;white-space:nowrap;line-height:1}
+.summarycard .summary-stat small{font-size:13px}
+.summarycard .summarypillrow{margin:9px 0 11px}
+.previewfacts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:0 0 12px;column-gap:12px}
+.previewfacts>div{border-top:1px solid var(--line);padding:5px 0}
+.previewfacts dt{color:var(--muted);font-size:12px}
+.previewfacts dd{margin:0;color:var(--ink);font-size:13px;font-weight:760;overflow-wrap:anywhere}
+.previewempty{margin:7px 0 0;color:var(--muted);font-size:12px}
+@media(min-width:901px){
+  .embedded .summarycard{top:12px}
+  .embedded .page:has(.setupgrid)>.headerrow{margin-bottom:18px}
+}
+@media(max-width:480px){
+  .summarycard .summary-stat{font-size:30px}
+}
 /* Exam bank selection */
 body[data-exam="xat"]{--olive:#7559a2;--olive-deep:#583982;--olive-tint:#efe8f8}
 body[data-exam="both"]{--olive:#3e7d87;--olive-deep:#245e69;--olive-tint:#e3f1f3}
@@ -19227,8 +19246,8 @@ let freeFilters=full?`<div class="helpernote">Full paper mode uses all questions
 `${settingsRow('Topics',`<div class="chipsbox">${topTopics.map(x=>`<button class="chip ${c.topics.includes(x.name)?'on':''}" data-action="toggle-chip" data-kind="topics" data-value="${esc(x.name)}">${esc(x.name)}<span class="ct">${x.n}</span></button>`).join('')}<button class="chip ${!c.topics.length?'on':''}" data-action="set-all" data-kind="topics">All</button></div>`,'Choose one or more')}${settingsRow('Subtopics',groupSection,'Grouped for useful filtering')}${settingsRow('Question type',`<div class="chiprow">${[['all','MCQ + TITA'],['MCQ','MCQ only'],['TITA','TITA only']].map(([v,l])=>`<button class="chip ${c.qtype===v?'on':''}" data-action="qtype" data-value="${v}">${l}</button>`).join('')}</div>`)}`;
 let summaryString=c.targetId?`One specific PYQ selected from the library`:c.mode==='full'?'Original paper · answer review at the end':c.mode==='mixed'?'Interleaved topic mix':MODES[c.mode][0];
 let cap=avail.length;let totalSelected=full?cap:Math.min(Math.max(1,c.count),cap);let limit=c.duration==='none'?'No overall limit':c.duration+' minutes';
-return `<div class="headerrow"><div><div class="eyebrow">YOUR WORKSPACE</div><h1 class="title">Build your practice session.</h1><p class="subtitle">Choose exactly what you want to practise. <strong>The timer and questions appear only after you press Start.</strong></p></div><div class="head-extra"><span class="badge">${icon('book')} ${selectedBank.length} ${esc(EXAMS[c.exam])} PYQs</span><span class="badge">${yearsLabel(c.exam)}</span><button type="button" class="linkbtn history-launch setup-history-launch" data-action="open-history">Session history ${icon('arrow')}</button></div></div>${resumer}
-<div class="setupgrid"><div class="card configcard">
+return `<div class="headerrow"><div><div class="eyebrow">YOUR WORKSPACE</div><h1 class="title">Build your practice session.</h1><p class="subtitle">Choose exactly what you want to practise. <strong>The timer and questions appear only after you press Start.</strong></p></div><div class="head-extra"><span class="badge">${icon('book')} ${selectedBank.length} ${esc(EXAMS[c.exam])} PYQs</span><span class="badge">${yearsLabel(c.exam)}</span><button type="button" class="linkbtn history-launch setup-history-launch" data-action="open-history">Session history ${icon('arrow')}</button></div></div>
+<div class="setupgrid"><div class="setup-options">${resumer}<div class="card configcard">
 ${c.targetId?`<div class="setupfocus"><strong>Selected from library:</strong> ${esc(c.targetId)} <button class="linkbtn" data-action="clear-target">Remove single-question selection</button></div>`:''}
 ${settingsRow('Session type',`<div class="modegrid">${modes}</div>`,'Select one')}
 ${full&&c.exam==='both'?settingsRow('Full paper exam',`<div class="chiprow">${['cat','xat'].map(value=>`<button type="button" class="chip ${exam===value?'on':''}" data-action="full-exam" data-value="${value}" aria-pressed="${exam===value}">${EXAMS[value]}</button>`).join('')}</div>`):''}
@@ -19239,7 +19258,18 @@ ${freeFilters}
 ${settingsRow('Number of questions',countWidgets,full?`All ${avail.length}`:'Choose any number up to the eligible pool')}
 <div class="fieldrow setting"><div class="field"><label class="fieldlabel" for="sessionDuration">Overall timer</label><select class="select" id="sessionDuration"><option value="none" ${c.duration==='none'?'selected':''}>No overall limit</option>${[15,20,40,60,90].map(n=>`<option value="${n}" ${c.duration===String(n)?'selected':''}>${n} minutes</option>`).join('')}</select></div><div class="field"><label class="fieldlabel" for="orderSelect">Question order</label><select class="select" id="orderSelect" ${full?'disabled':''}><option value="random" ${c.order==='random'?'selected':''}>Shuffled</option><option value="paper" ${c.order==='paper'?'selected':''}>Year, slot & paper order</option></select></div></div>
 <p class="helptext">The per-question 200-second warning always stays on. In full paper mode, answers and explanations are shown after the session ends.</p>
-</div><aside class="card summarycard"><div class="eyebrow">READY WHEN YOU ARE</div><div class="sectiontitle">Session preview</div><div style="margin-top:17px" class="summary-stat">${totalSelected}<small> questions</small></div><div class="summarypillrow"><span class="pill">${esc(sessionTitle(c))}</span><span class="pill">${esc(c.qtype==='all'?'MCQ + TITA':c.qtype)}</span></div><div class="ministat"><span>Available in selection</span><strong>${cap} PYQs</strong></div><div class="ministat"><span>Selected years</span><strong>${c.years.length?c.years.join(', '):yearsLabel(exam)}</strong></div>${usesSlots?`<div class="ministat"><span>Selected CAT slots</span><strong>${c.slots.length?c.slots.map(x=>'S'+x).join(' · '):'All three'}</strong></div>`:''}<div class="ministat"><span>Overall timer</span><strong>${esc(limit)}</strong></div><div class="ministat"><span>Time-on-question reminder</span><strong>After 3 min 20 sec</strong></div><div style="height:15px"></div><button class="btn primary lg wide" data-action="start" ${!cap?'disabled':''}>${icon('play')} Start ${totalSelected||''} question${totalSelected!==1?'s':''} ${icon('arrow')}</button><p class="helptext" style="text-align:center;margin-top:12px">The question clock starts when you click this button. Not before.</p>${!cap?`<div class="helpernote" style="margin-top:16px">No questions match these filters${['incorrect','bookmarked'].includes(c.mode)?'. Complete some practice first or choose a different session type.':'. Broaden your selection to start.'}</div>`:''}<div class="divider"></div><div class="statusline"><span class="checkdot"></span>${BANK.length} question records</div></aside></div>`
+</div></div><aside class="card summarycard" aria-labelledby="sessionPreviewTitle">
+<div class="previewhead"><h2 id="sessionPreviewTitle" class="sectiontitle">Session preview</h2><div class="summary-stat">${totalSelected}<small> questions</small></div></div>
+<div class="summarypillrow"><span class="pill">${esc(sessionTitle(c))}</span><span class="pill">${esc(c.qtype==='all'?(exam==='xat'?'MCQ':'MCQ + TITA'):c.qtype)}</span></div>
+<dl class="previewfacts">
+<div><dt>Available</dt><dd>${cap} PYQs</dd></div>
+<div><dt>Overall timer</dt><dd>${esc(limit)}</dd></div>
+<div><dt>Years</dt><dd>${c.years.length?c.years.join(', '):yearsLabel(exam)}</dd></div>
+${usesSlots?`<div><dt>CAT slots</dt><dd>${c.slots.length?c.slots.map(x=>'S'+x).join(' · '):'All three'}</dd></div>`:''}
+</dl>
+<button class="btn primary wide" data-action="start" ${!cap?'disabled':''}>${icon('play')} Start ${totalSelected||''} question${totalSelected!==1?'s':''} ${icon('arrow')}</button>
+${!cap?`<p class="previewempty">No questions match. Change the filters or session type.</p>`:''}
+</aside></div>`
 }
 function subitemsHTML(items=groupNames()){let query=UI.subSearch.trim().toLowerCase();let filtered=items.filter(([name])=>name.toLowerCase().includes(query));if(!filtered.length)return '<div class="setup-empty">No matching subtopics.</div>';return filtered.map(([name,n])=>`<button class="subitem ${P.config.groups.includes(name)?'active':''}" data-action="group" data-value="${attr(name)}"><span class="checkboxmark">${P.config.groups.includes(name)?'✓':''}</span><span style="flex:1">${esc(name)}</span><span class="subcount">${n}</span></button>`).join('')}
 function session(){return P.active}
