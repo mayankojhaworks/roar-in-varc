@@ -26,6 +26,16 @@
   background: var(--xam-white);
   border-bottom: 1px solid var(--xam-line);
 }
+.xam-workspace-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-inline-start: auto;
+}
+.xam-fullscreen-error {
+  flex-basis: 100%;
+  text-align: end;
+}
 .xam-workspace-bar button {
   padding: 7px 13px;
   border: 1px solid var(--xam-line);
