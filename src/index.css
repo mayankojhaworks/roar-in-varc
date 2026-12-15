@@ -102,3 +102,42 @@
 :root[data-theme="dark"] .music-player-card div {
   border-color: #444 !important;
 }
+.fullscreen-control {
+  position: relative;
+  display: inline-flex;
+  vertical-align: middle;
+  flex: none;
+}
+
+.fullscreen-control .fullscreen-toggle {
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  color: inherit;
+  background: transparent;
+}
+
+.fullscreen-control .fullscreen-toggle:hover { background: #8882; }
+.fullscreen-toggle:focus-visible { outline: 2px solid var(--highlight-blue); outline-offset: 2px; }
+
+.fullscreen-error {
+  position: absolute;
+  z-index: 10;
+  top: calc(100% + 4px);
+  inset-inline-end: 0;
+  width: 150px;
+  padding: 5px 7px;
+  border: 1px solid var(--main-charcoal);
+  border-radius: 6px;
+  background: var(--base-cream);
+  color: var(--main-charcoal);
+}
+
+.header-display-controls .fullscreen-error {
+  top: auto;
+  bottom: calc(100% + 4px);
+}

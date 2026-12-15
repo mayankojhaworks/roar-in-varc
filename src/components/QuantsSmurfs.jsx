@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import ThemeToggle from './ThemeToggle'
+import FullscreenToggle from './FullscreenToggle'
 
 function usesViewportPractice({ userAgent, platform, maxTouchPoints }) {
   // iPadOS can identify itself as a Mac when it requests desktop sites.
@@ -8,6 +9,7 @@ function usesViewportPractice({ userAgent, platform, maxTouchPoints }) {
 
 export default function QuantsSmurfs({ onBack, isDark, onToggleTheme }) {
   const frameRef = useRef(null)
+  const cleanupPractice = useRef(null)
   const [viewportFallback, setViewportFallback] = useState(false)
 
   const syncFrameTheme = useCallback(() => {
@@ -18,8 +20,10 @@ export default function QuantsSmurfs({ onBack, isDark, onToggleTheme }) {
   }, [isDark])
 
   useEffect(syncFrameTheme, [syncFrameTheme])
+  useEffect(() => () => cleanupPractice.current?.(), [])
 
   const handleLoad = useCallback(() => {
+    cleanupPractice.current?.()
     const frame = frameRef.current
     const win = frame?.contentWindow
     const doc = frame?.contentDocument
@@ -30,18 +34,20 @@ export default function QuantsSmurfs({ onBack, isDark, onToggleTheme }) {
 
     const practiceIsRunning = () => main.classList.contains('practicepage') && win.session?.()?.state === 'running'
     const prefersViewport = usesViewportPractice(win.navigator)
-    let nativeFullscreen = false
+    const workspaceIsFullscreen = () => document.fullscreenElement === document.documentElement
+    let fullscreenOwner = null
     let starting = false
 
     const leavePracticeView = () => {
-      nativeFullscreen = false
+      fullscreenOwner = null
       if (doc.fullscreenElement) doc.exitFullscreen().catch(() => {})
       setViewportFallback(false)
     }
 
     const onFullscreenChange = () => {
-      if (!nativeFullscreen || doc.fullscreenElement) return
-      nativeFullscreen = false
+      if (!fullscreenOwner) return
+      if (fullscreenOwner === 'practice' ? doc.fullscreenElement : workspaceIsFullscreen()) return
+      fullscreenOwner = null
       if (practiceIsRunning()) {
         win.markPaused?.('Fullscreen exited. Your work is saved. Resume when ready.')
       }
@@ -58,7 +64,7 @@ export default function QuantsSmurfs({ onBack, isDark, onToggleTheme }) {
       if (starting) return
       starting = true
       try {
-        if (!prefersViewport && !doc.fullscreenElement && doc.documentElement.requestFullscreen) {
+        if (!prefersViewport && !workspaceIsFullscreen() && !doc.fullscreenElement && doc.documentElement.requestFullscreen) {
           try {
             await doc.documentElement.requestFullscreen({ navigationUI: 'hide' })
           } catch {
@@ -66,8 +72,8 @@ export default function QuantsSmurfs({ onBack, isDark, onToggleTheme }) {
           }
         }
         if (frameRef.current !== frame || frame.contentDocument !== doc) return
-        nativeFullscreen = Boolean(doc.fullscreenElement)
-        setViewportFallback(!nativeFullscreen)
+        fullscreenOwner = doc.fullscreenElement ? 'practice' : workspaceIsFullscreen() ? 'workspace' : null
+        setViewportFallback(!fullscreenOwner)
         win.doAction?.(action, control)
       } finally {
         if (frameRef.current === frame && frame.contentDocument === doc && !practiceIsRunning()) {
@@ -84,7 +90,13 @@ export default function QuantsSmurfs({ onBack, isDark, onToggleTheme }) {
 
     doc.addEventListener('click', handlePracticeControl, true)
     doc.addEventListener('fullscreenchange', onFullscreenChange)
-    // The iframe is recreated when navigating away; all listeners die with it.
+    document.addEventListener('fullscreenchange', onFullscreenChange)
+    cleanupPractice.current = () => {
+      watchPractice.disconnect()
+      doc.removeEventListener('click', handlePracticeControl, true)
+      doc.removeEventListener('fullscreenchange', onFullscreenChange)
+      document.removeEventListener('fullscreenchange', onFullscreenChange)
+    }
   }, [])
 
   const returnToRoar = () => {
@@ -115,6 +127,7 @@ export default function QuantsSmurfs({ onBack, isDark, onToggleTheme }) {
           background: #fffefa; border-bottom: 1px solid #e2e8db;
           color: #3a4d31; font: 600 13px/1.3 system-ui,sans-serif;
         }
+        .quants-smurfs-actions { display: flex; align-items: center; gap: 8px; }
         .quants-smurfs-back {
           border-radius: 999px; border: 1px solid #dbe3d3; padding: 7px 13px;
           background: #f2f6ed; color: #496a3d; cursor: pointer; font-weight: 700;
@@ -132,7 +145,10 @@ export default function QuantsSmurfs({ onBack, isDark, onToggleTheme }) {
           ← Return to ROAR
         </button>
         <span>QUANTS SMURFS · CAT & XAT</span>
-        <ThemeToggle isDark={isDark} onToggle={onToggleTheme} />
+        <div className="quants-smurfs-actions">
+          <FullscreenToggle />
+          <ThemeToggle isDark={isDark} onToggle={onToggleTheme} />
+        </div>
       </div>
       <iframe
         ref={frameRef}
