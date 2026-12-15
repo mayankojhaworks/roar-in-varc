@@ -1,6 +1,6 @@
-import { useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
-import { useLocalStorage } from '../../hooks/useLocalStorage'
+import { createDraft, elapsedAt, openVisit, recordFlag, recordResponse, recordTime } from './sessionRecording'
 const sections = { VALR: 'VALR', DM: 'Decision Making' }
 const papers = { DM: {}, VALR: {} }
 function addPapers(section, files) {
@@ -111,7 +111,7 @@ function renderPassageLine(line, key) {
   return <p key={key}>{line}</p>
 }
 
-function Exam({ run, questions, seconds, onChoose, onJump, onFlag, onExit, onSubmit }) {
+function Exam({ run, questions, seconds, storageError, onChoose, onJump, onFlag, onExit, onSubmit }) {
   const confirm = useRef(null)
   const content = useRef(null)
   const stem = useRef(null)
@@ -149,6 +149,7 @@ function Exam({ run, questions, seconds, onChoose, onJump, onFlag, onExit, onSub
     <section className="xam-dm-exam" aria-label={sessionLabel(questions) + ' session'}>
       <header className="xam-dm-toolbar">
         <span>{run.limit ? 'Time left' : 'Elapsed'} · {clock(run.limit ? Math.ceil(run.limit - seconds) : seconds)}</span>
+        {storageError && <span role="status">Browser storage is unavailable. Keep this page open to retain this attempt.</span>}
         <div>
           <button type="button" onClick={onExit}>Save &amp; exit</button>
           <button type="button" className="xam-dm-primary" onClick={() => confirm.current.showModal()}>Submit session</button>
@@ -202,11 +203,15 @@ function Exam({ run, questions, seconds, onChoose, onJump, onFlag, onExit, onSub
   )
 }
 
-export function XatReview({ session, onBack }) {
+export function XatReview({ session, onBack, onReveal }) {
   const questions = questionList(session.ids)
   const [index, setIndex] = useState(0)
   const question = questions[index]
-  const { correct, wrong, skipped, score } = scoreQuestions(questions, session.answers)
+  const answer = session.questions?.[question.id]?.answer ?? question.answer
+  const { correct, wrong, skipped, score } = session
+  useEffect(() => {
+    onReveal(session.sessionId, question.id)
+  }, [onReveal, session.sessionId, question.id])
   return (
     <section className="xam-panel xam-dm-review">
       <div className="xam-heading">
@@ -232,18 +237,18 @@ export function XatReview({ session, onBack }) {
       <div className="xam-dm-review-body"><Paragraphs lines={question.body} /></div>
       <ol type="A" className="xam-dm-review-options">
         {question.options.map((option, i) => (
-          <li key={letters[i]} data-review={letters[i] === question.answer ? 'correct' : letters[i] === session.answers[question.id] ? 'wrong' : undefined}>
+          <li key={letters[i]} data-review={letters[i] === answer ? 'correct' : letters[i] === session.answers[question.id] ? 'wrong' : undefined}>
             <Paragraphs lines={option} />
           </li>
         ))}
       </ol>
-      <p className="xam-dm-answer"><strong>Correct answer {question.answer}</strong> · Your answer {session.answers[question.id] ?? '—'} · Time {clock(session.times?.[question.id] ?? 0)}</p>
+      <p className="xam-dm-answer"><strong>Correct answer {answer}</strong> · Your answer {session.answers[question.id] ?? '—'} · Time {clock(session.times?.[question.id] ?? 0)}</p>
       <div className="xam-dm-review-body"><Paragraphs lines={question.solution} /></div>
     </section>
   )
 }
 
-export default function XatPractice({ onComplete }) {
+export default function XatPractice({ saved, update, onReveal, storageError }) {
   const [section, setSection] = useState('VALR')
   const [yearsBySection, setYearsBySection] = useState({})
   const [category, setCategory] = useState('')
@@ -260,96 +265,126 @@ export default function XatPractice({ onComplete }) {
   }))
   const [selected, setSelected] = useState([])
   const [minutes, setMinutes] = useState(0)
-  const [saved, setSaved] = useLocalStorage('roar-xammunition-dm-draft-v1', null)
-  const [active, setActive] = useState(false)
+  const [runToken, setRunToken] = useState(null)
+  const active = Boolean(runToken && saved?.runToken === runToken)
   const [now, setNow] = useState(0)
   const [review, setReview] = useState(null)
-  const segmentStart = useRef(0)
   const ownsFullscreen = useRef(false)
   const questions = saved ? questionList(saved.ids) : []
-  const seconds = saved ? saved.elapsed + (active ? Math.max(0, now - segmentStart.current) / 1000 : 0) : 0
+  const seconds = active ? elapsedAt(saved, now) : saved?.elapsed ?? 0
 
-  function leaveFullscreen() {
+  const leaveFullscreen = useCallback(() => {
     if (ownsFullscreen.current && document.fullscreenElement === document.documentElement) {
       document.exitFullscreen().catch(() => {})
     }
     ownsFullscreen.current = false
-  }
+  }, [])
 
-  function enter() {
-    const start = Date.now()
-    segmentStart.current = start
-    setNow(start)
-    setActive(true)
+  function enter(ids, type) {
+    const now = Date.now()
+    const token = crypto.randomUUID()
+    const changed = update((data) => {
+      if (ids ? data.draft : !data.draft || data.draft.sessionId !== saved?.sessionId) return data
+      const list = questionList(ids ?? data.draft.ids)
+      const metadata = Object.fromEntries(list.map(({ id, number, set, answer }) => [id, {
+        setId: set.id, number, year: set.year, section: set.section ?? 'DM',
+        category: set.category ?? null, answer,
+      }]))
+      const draft = ids ? createDraft(ids, metadata, type, minutes * 60, now) : {
+        ...data.draft, questions: data.draft.questions ?? metadata,
+      }
+      return { ...data, draft: openVisit({ ...draft, runToken: token }, draft.index, list[draft.index].id, now) }
+    })
+    if (!changed) return
+    setNow(now)
+    setRunToken(token)
     if (!document.fullscreenElement && document.documentElement.requestFullscreen) {
       document.documentElement.requestFullscreen().then(() => { ownsFullscreen.current = true }).catch(() => {})
     }
   }
 
-  function start(ids) {
-    setSaved({ ids, index: 0, answers: {}, flags: {}, times: {}, elapsed: 0, limit: minutes * 60 })
-    enter()
+  function updateActive(change) {
+    return update((data) => {
+      if (data.draft?.runToken !== runToken) return data
+      return change(data)
+    })
   }
 
-  function account(run, end) {
-    const id = questions[run.index].id
-    const measured = Math.max(0, end - segmentStart.current) / 1000
-    const extra = run.limit ? Math.min(measured, Math.max(0, run.limit - run.elapsed)) : measured
-    return { ...run, elapsed: run.elapsed + extra, times: { ...run.times, [id]: (run.times[id] ?? 0) + extra } }
+  function changeDraft(change) {
+    updateActive((data) => ({ ...data, draft: change(data.draft) }))
   }
 
   function jump(index) {
-    const current = Date.now()
-    const recorded = account(saved, current)
-    segmentStart.current = current
-    setNow(current)
-    setSaved({ ...recorded, index })
+    if (index === saved.index) return
+    const now = Date.now()
+    changeDraft((draft) => openVisit(recordTime(draft, now), index, questions[index].id, now))
+    setNow(now)
+  }
+
+  function discard() {
+    update((data) => data.draft?.sessionId === saved.sessionId ? { ...data, draft: null } : data)
   }
 
   function exit() {
-    setSaved(account(saved, Date.now()))
-    setActive(false)
+    changeDraft((draft) => ({ ...recordTime(draft, Date.now()), runToken: null }))
+    setRunToken(null)
     leaveFullscreen()
   }
 
   function finish(expired = false) {
-    const final = account(saved, Date.now())
-    const completed = {
-      ids: final.ids, answers: final.answers, times: final.times, elapsed: final.elapsed,
-      label: sessionLabel(questions), timing: sessionTiming(questions, final),
-      expired: expired || Boolean(final.limit && final.elapsed >= final.limit),
-      completedAt: new Date().toISOString(), ...scoreQuestions(questions, final.answers),
-    }
-    setSaved(null)
-    setActive(false)
-    setReview(completed)
-    onComplete(completed)
+    let completed
+    updateActive((data) => {
+      const now = Date.now()
+      const { runToken: _token, visitClockAt: _clock, index: _index, ...final } = recordTime(data.draft, now)
+      const scoredQuestions = questions.map((question) => ({
+        ...question, answer: final.questions[question.id]?.answer ?? question.answer,
+      }))
+      completed = {
+        ...final, attemptType: 'session', label: sessionLabel(questions), timing: sessionTiming(questions, final),
+        marking: { correct: 1, wrong: -0.25, skipped: 0 },
+        expired: expired || Boolean(final.limit && final.elapsed >= final.limit),
+        completedAt: new Date(now).toISOString(), ...scoreQuestions(scoredQuestions, final.answers),
+      }
+      return { ...data, draft: null, exams: [completed, ...data.exams] }
+    })
+    setRunToken(null)
+    if (completed) setReview(completed)
     leaveFullscreen()
   }
 
   useEffect(() => {
     if (!active) return
     const timer = window.setInterval(() => setNow(Date.now()), 250)
-    return () => window.clearInterval(timer)
-  }, [active])
+    function checkpoint() {
+      update((data) => data.draft?.runToken === runToken
+        ? { ...data, draft: recordTime(data.draft, Date.now()) }
+        : data)
+    }
+    const autosave = window.setInterval(checkpoint, 5000)
+    window.addEventListener('pagehide', checkpoint)
+    return () => {
+      window.clearInterval(timer)
+      window.clearInterval(autosave)
+      window.removeEventListener('pagehide', checkpoint)
+    }
+  }, [active, runToken, update])
 
   useEffect(() => {
-    if (active && saved?.limit && seconds >= saved.limit) finish(true)
-    // The current render provides the active question and response state.
+    if (!active) leaveFullscreen()
+  }, [active, leaveFullscreen])
+
+  useEffect(() => {
+    if (active && saved.limit && seconds >= saved.limit) finish(true)
+    // Read the current run and responses when time expires.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [active, saved?.limit, seconds])
 
-  if (active && saved) return <Exam run={saved} questions={questions} seconds={seconds}
-    onChoose={(id, value) => setSaved((run) => {
-      const answers = { ...run.answers }
-      if (value) answers[id] = value
-      else delete answers[id]
-      return { ...run, answers }
-    })}
-    onFlag={(id) => setSaved((run) => ({ ...run, flags: { ...run.flags, [id]: !run.flags[id] } }))}
+  if (active) return <Exam run={saved} questions={questions} seconds={seconds} storageError={storageError}
+    onChoose={(id, value) => changeDraft((draft) => recordResponse(draft, id, value, Date.now()))}
+    onFlag={(id) => changeDraft((draft) => recordFlag(draft, id, Date.now()))}
     onJump={jump} onExit={exit} onSubmit={() => finish()} />
 
-  if (review) return <XatReview session={review} onBack={() => setReview(null)} />
+  if (review) return <XatReview session={review} onReveal={onReveal} onBack={() => setReview(null)} />
 
   function toggle(id) {
     setSelected((ids) => ids.includes(id) ? ids.filter((value) => value !== id) : [...ids, id])
@@ -390,8 +425,8 @@ export default function XatPractice({ onComplete }) {
       </div>
       {saved && <div className="xam-dm-draft">
         <strong>Session in progress · {Object.keys(saved.answers).length} answered</strong>
-        <button type="button" onClick={enter}>Resume session</button>
-        <button type="button" onClick={() => setSaved(null)}>Discard session</button>
+        <button type="button" onClick={() => enter()}>Resume session</button>
+        <button type="button" onClick={discard}>Discard session</button>
       </div>}
       <div className="xam-dm-settings">
         <div className="xam-xat-sections" role="group" aria-label="XAT section">
@@ -419,7 +454,7 @@ export default function XatPractice({ onComplete }) {
       <div className="xam-xat-selection">
         <span role="status">{selected.length} {selected.length === 1 ? 'item' : 'items'} selected · {selectedQuestions} {selectedQuestions === 1 ? 'question' : 'questions'}</span>
         {selected.length > 0 && <button type="button" className="xam-xat-clear" onClick={() => setSelected([])}>Clear selection</button>}
-        <button type="button" className="xam-xat-start" disabled={Boolean(saved) || !selected.length} onClick={() => start(selected)}>Start selected test</button>
+        <button type="button" className="xam-xat-start" disabled={Boolean(saved) || !selected.length} onClick={() => enter(selected, 'custom')}>Start selected test</button>
       </div>
       {!columns.length && <p className="xam-empty">Select at least one year to see its questions.</p>}
       <div className="xam-xat-columns" data-multiple={columns.length > 1} role="region" aria-label="Practice questions by year" tabIndex={columns.length > 1 ? 0 : undefined}>
@@ -427,7 +462,7 @@ export default function XatPractice({ onComplete }) {
           <section className="xam-xat-year" key={columnYear} aria-labelledby={'xam-xat-year-' + columnYear}>
             <div className="xam-xat-year-heading">
               <h3 id={'xam-xat-year-' + columnYear}>{columnYear}</h3>
-              <button type="button" disabled={Boolean(saved)} onClick={() => start(paper.map(({ id }) => id))}>Start full {columnYear} paper</button>
+              <button type="button" disabled={Boolean(saved)} onClick={() => enter(paper.map(({ id }) => id), 'full-paper')}>Start full {columnYear} paper</button>
             </div>
             {items.length ? (
               <ul className="xam-dm-sets">
@@ -442,9 +477,9 @@ export default function XatPractice({ onComplete }) {
                       <div className="xam-xat-set-actions">
                         {section === 'VALR' && first !== last && <details>
                           <summary>Choose a question</summary>
-                          {set.questions.map(({ number }) => <button key={number} type="button" disabled={Boolean(saved)} onClick={() => start([set.id + '#' + number])}>Practise Q{number}</button>)}
+                          {set.questions.map(({ number }) => <button key={number} type="button" disabled={Boolean(saved)} onClick={() => enter([set.id + '#' + number], 'single-question')}>Practise Q{number}</button>)}
                         </details>}
-                        <button type="button" disabled={Boolean(saved)} onClick={() => start([set.id])}>Practise</button>
+                        <button type="button" disabled={Boolean(saved)} onClick={() => enter([set.id], 'single-set')}>Practise</button>
                       </div>
                     </li>
                   )

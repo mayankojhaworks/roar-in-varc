@@ -146,7 +146,10 @@ function Workspace({ uid, isDark, onToggleTheme }) {
         </div>
       )}
 
-      {activeTab === 'xammunition' && <Xammunition isDark={isDark} onToggleTheme={onToggleTheme} onBack={() => setActiveTab('crucible')} />}
+      {activeTab === 'xammunition' && (uid === undefined
+        ? <p role="status">Loading your Xammunition profile…</p>
+        : <Xammunition scope={uid === null ? 'guest' : 'user:' + uid} isDark={isDark}
+            onToggleTheme={onToggleTheme} onBack={() => setActiveTab('crucible')} />)}
     </AppShell>
   )
 }
