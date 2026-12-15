@@ -1,9 +1,10 @@
-import { useState, useEffect, useMemo } from 'react'
+import { useState, useEffect } from 'react'
 import { onAuthStateChanged, getRedirectResult } from 'firebase/auth'
 import { doc, getDoc, setDoc } from 'firebase/firestore'
 
 import { auth, db } from './firebase'
 import { useLocalStorage } from './hooks/useLocalStorage'
+import { buildMissionCalendar } from './utils/missionCalendar'
 
 import AppShell from './components/AppShell'
 import FocusBeats from './components/FocusBeats'
@@ -16,33 +17,16 @@ import Xammunition from './components/xammunition/Xammunition'
 
 import missionPlanRaw from './data/generated/missionPlan.json'
 
+const missionPlan = buildMissionCalendar(missionPlanRaw)
+
 export default function App() {
   const [activeTab, setActiveTab] = useState('crucible')
 
   // THE SWITCHBOARD: Controls the Test Launcher
   const [pendingTestLaunch, setPendingTestLaunch] = useState(null)
 
-  const [missionState, setMissionState] = useLocalStorage('roar-in-varc-missions', {})
+  const [missionState, setMissionState] = useLocalStorage('roar-in-varc-missions-cat-2027', {})
   const [warRoomRecords, setWarRoomRecords] = useLocalStorage('roar-in-varc-war-room', [])
-
-  const missionPlan = useMemo(() => {
-    // UPDATED START DATE: April 7, 2026
-    const START_DATE = new Date(2026, 3, 7)
-
-    return missionPlanRaw.map((mission) => {
-      const d = new Date(START_DATE)
-      d.setDate(d.getDate() + (mission.dayNumber - 1))
-
-      const year = d.getFullYear()
-      const month = String(d.getMonth() + 1).padStart(2, '0')
-      const day = String(d.getDate()).padStart(2, '0')
-
-      return {
-        ...mission,
-        date: `${year}-${month}-${day}T00:00:00`,
-      }
-    })
-  }, [])
 
   useEffect(() => {
     getRedirectResult(auth)
@@ -72,7 +56,7 @@ export default function App() {
       if (snap.exists()) {
         const data = snap.data()
 
-        if (data.missionState) setMissionState(data.missionState)
+        if (data.cat2027MissionState) setMissionState(data.cat2027MissionState)
         if (data.warRoomRecords) setWarRoomRecords(data.warRoomRecords)
       }
     } catch (error) {
@@ -87,7 +71,7 @@ export default function App() {
       await setDoc(
         doc(db, 'users', auth.currentUser.uid),
         {
-          missionState: newMissions,
+          cat2027MissionState: newMissions,
           warRoomRecords: newRecords,
           lastUpdated: new Date().toISOString(),
         },

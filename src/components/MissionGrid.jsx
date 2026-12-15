@@ -5,6 +5,8 @@ import { auth, db, storage } from '../firebase'
 import { doc, getDoc, setDoc, updateDoc, deleteField } from 'firebase/firestore'
 import { onAuthStateChanged } from 'firebase/auth'
 import pyqData from '../data/pyqDataV4.json'
+import { CAT_2027_PLAN_START_DATE, CAT_2027_TARGET_DATE } from '../utils/constants'
+import { getCalendarDaysBetween, getIndiaDateKey } from '../utils/missionCalendar'
 
 const WEEKDAY_LABELS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
 
@@ -21,16 +23,6 @@ rawRcQuestions.forEach(q => {
   }
   passageMap.get(q.passage).questions.push(q)
 })
-
-// --- FOOLPROOF TIME MATH ---
-const getZeroedTime = (dateParam) => {
-  const d = dateParam ? new Date(dateParam) : new Date();
-  return new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
-};
-
-const isSameDayInline = (d1, d2) => {
-  return getZeroedTime(d1) === getZeroedTime(d2);
-};
 
 function toDateOnly(dateValue) {
   const date = new Date(dateValue)
@@ -65,20 +57,16 @@ function formatWeekRange(startDate) {
   return `${startDate.getDate()} ${startMonth} ${startDate.getFullYear()} - ${endDate.getDate()} ${endMonth} ${endDate.getFullYear()}`
 }
 
-function getMissionStatus(missionDateStr, completed) {
+function getMissionStatus(dayKey, completed, todayKey) {
   if (completed) return 'completed'
-  const todayTime = getZeroedTime()
-  const missionTime = getZeroedTime(missionDateStr)
-
-  if (missionTime < todayTime) return 'missed'
-  if (missionTime > todayTime) return 'upcoming' 
-  return 'active' 
+  if (dayKey < todayKey) return 'missed'
+  if (dayKey > todayKey) return 'upcoming'
+  return 'active'
 }
 
-function getDefaultSelectedDay(missions) {
-  const todayTime = getZeroedTime()
-  const found = missions.find((m) => getZeroedTime(m.date) === todayTime)
-  return found ? found.dayNumber : missions[0]?.dayNumber ?? 1
+function getDefaultSelectedDay(missions, todayKey) {
+  const found = missions.find((mission) => getDateKey(mission.date) === todayKey)
+  return found?.dayNumber ?? missions[0]?.dayNumber ?? 1
 }
 
 const cleanQuestionText = (text) => {
@@ -90,11 +78,9 @@ const cleanQuestionText = (text) => {
 };
 
 export default function MissionGrid({ missions, missionState, onMissionUpdate, pendingTestLaunch, setPendingTestLaunch }) {
-  const [selectedDay, setSelectedDay] = useState(() => getDefaultSelectedDay(missions))
-  const [selectedWeekKey, setSelectedWeekKey] = useState(() => {
-     const weekStart = getWeekStart(new Date());
-     return getDateKey(weekStart);
-  })
+  const todayKey = getIndiaDateKey()
+  const [selectedDay, setSelectedDay] = useState(() => getDefaultSelectedDay(missions, todayKey))
+  const [selectedWeekKey, setSelectedWeekKey] = useState(() => getDateKey(getWeekStart(`${todayKey}T00:00:00`)))
   
   const [showStatsInfo, setShowStatsInfo] = useState(false)
   
@@ -129,7 +115,7 @@ export default function MissionGrid({ missions, missionState, onMissionUpdate, p
 // Handle the Admin Image Upload via Cloudinary (STABLE & CLEAN)
   const handleImageUpload = async (e, crIndex) => {
     const file = e.target.files[0];
-    const currentDay = selectedMission?.dayNumber;
+    const currentDay = selectedMission?.contentDayNumber;
     
     if (!file || !currentDay) {
       alert("Error: No file selected or Day not found.");
@@ -164,7 +150,7 @@ export default function MissionGrid({ missions, missionState, onMissionUpdate, p
       // 4. Update the local screen memory
       setGlobalSolutions(updatedData);
       
-      window.alert(`✅ Solution for CR ${crIndex + 1} (Day ${currentDay}) saved successfully!`);
+      window.alert(`✅ Solution for CR ${crIndex + 1} (Day ${selectedMission.dayNumber}) saved successfully!`);
       
     } catch (error) {
       console.error("Upload failed:", error);
@@ -177,7 +163,7 @@ export default function MissionGrid({ missions, missionState, onMissionUpdate, p
 
   // Handle the Admin Image Deletion
   const handleImageDelete = async (crIndex) => {
-    const currentDay = selectedMission?.dayNumber;
+    const currentDay = selectedMission?.contentDayNumber;
     if (!currentDay) return;
 
     // Safety confirmation
@@ -209,9 +195,9 @@ export default function MissionGrid({ missions, missionState, onMissionUpdate, p
   const enrichedMissions = useMemo(() => {
     return missions.map((mission) => {
       const saved = missionState[mission.dayNumber] || {}
-      return { ...mission, status: getMissionStatus(mission.date, Boolean(saved.completed)) }
+      return { ...mission, status: getMissionStatus(getDateKey(mission.date), Boolean(saved.completed), todayKey) }
     })
-  }, [missions, missionState])
+  }, [missions, missionState, todayKey])
 
   const weeks = useMemo(() => {
     const weekMap = new Map()
@@ -230,13 +216,12 @@ export default function MissionGrid({ missions, missionState, onMissionUpdate, p
   }, [enrichedMissions])
 
   const currentRealWeekIndex = useMemo(() => {
-      const todayTime = getZeroedTime();
       let idx = 0; 
       weeks.forEach((w, i) => {
-          if (getZeroedTime(w.startDate) <= todayTime) idx = i;
+          if (w.key <= todayKey) idx = i;
       });
       return idx;
-  }, [weeks]);
+  }, [weeks, todayKey]);
 
   const validWeekIndex = Math.max(0, weeks.findIndex((w) => w.key === selectedWeekKey));
   const activeWeekIndex = Math.min(validWeekIndex, currentRealWeekIndex);
@@ -254,40 +239,44 @@ export default function MissionGrid({ missions, missionState, onMissionUpdate, p
     const availableDayNumbers = selectedWeek.slots.filter(Boolean).map((mission) => mission.dayNumber)
     if (availableDayNumbers.includes(selectedDay)) return
     
-    const fallbackMission = selectedWeek.slots.find((mission) => mission && isSameDayInline(mission.date, new Date())) || selectedWeek.slots.find(Boolean)
+    const fallbackMission = selectedWeek.slots.find((mission) => mission && getDateKey(mission.date) === todayKey) || selectedWeek.slots.find(Boolean)
     if (fallbackMission) setSelectedDay(fallbackMission.dayNumber)
-  }, [selectedWeek, selectedDay])
+  }, [selectedWeek, selectedDay, todayKey])
 
   // --- INITIALIZE MISSION FIRST ---
   const selectedMission = selectedWeek?.slots.find((mission) => mission?.dayNumber === selectedDay) || selectedWeek?.slots.find(Boolean) || enrichedMissions[0]
   const selectedMissionState = missionState[selectedMission?.dayNumber] || { completed: false, crRemarks1: '', crRemarks2: '', vaRemarks1: '', vaRemarks2: '', rcRemarks1: '', rcRemarks2: '', pyqAnswers: {}, pyqTimers: {} }
 
-  // --- THEN FETCH SOLUTIONS ---
+  const contentDayNumber = selectedMission?.contentDayNumber
   useEffect(() => {
-    if (!selectedMission) return;
-    const fetchSolutions = async () => {
-      const docRef = doc(db, "global_solutions", `day_${selectedMission.dayNumber}`);
-      const snap = await getDoc(docRef);
-      if (snap.exists()) {
-        setGlobalSolutions(snap.data());
-      } else {
-        setGlobalSolutions({});
-      }
-      setOpenSolution(null); 
-    };
-    fetchSolutions();
-  }, [selectedMission?.dayNumber]);
+    if (!contentDayNumber) return
+    let cancelled = false
+    setOpenSolution(null)
+    setGlobalSolutions({})
 
-  // --- STATS LOGIC ---
-  const today = new Date();
-  const targetDate = new Date(2026, 10, 29); 
-  const planStartDate = new Date(2026, 3, 7); 
-  const msPerDay = 1000 * 60 * 60 * 24;
-  const totalDays = Math.round((targetDate - planStartDate) / msPerDay);
-  const daysLeft = Math.max(0, Math.round((targetDate - today) / msPerDay));
+    getDoc(doc(db, 'global_solutions', `day_${contentDayNumber}`))
+      .then((snap) => {
+        if (!cancelled) setGlobalSolutions(snap.data() ?? {})
+      })
+      .catch((error) => {
+        console.error('Could not load CR solutions:', error)
+      })
+
+    return () => { cancelled = true }
+  }, [contentDayNumber, selectedMission?.dayNumber])
+
+  const totalDays = missions.length
+  const daysLeft = Math.max(0, getCalendarDaysBetween(todayKey, CAT_2027_TARGET_DATE))
   const completedCount = enrichedMissions.filter((mission) => mission.status === 'completed').length;
   const missedCount = enrichedMissions.filter((mission) => mission.status === 'missed').length;
-  const pendingCount = totalDays - completedCount; 
+  const pendingCount = totalDays - completedCount
+  const timelineFormatter = new Intl.DateTimeFormat('en-IN', {
+    day: 'numeric', month: 'short', year: 'numeric',
+  })
+  const timeline = timelineFormatter.formatRange(
+    toDateOnly(`${CAT_2027_PLAN_START_DATE}T00:00:00`),
+    toDateOnly(`${CAT_2027_TARGET_DATE}T00:00:00`),
+  )
 
   const updateField = (field, value) => {
     if (!selectedMission) return
@@ -599,8 +588,8 @@ export default function MissionGrid({ missions, missionState, onMissionUpdate, p
             {showStatsInfo && (
                 <div className="info-panel-overlay" onClick={() => setShowStatsInfo(false)}>
                     <div style={{ fontSize: '0.8rem', lineHeight: '1.5', color: 'var(--main-charcoal)', textAlign: 'left', fontFamily: 'var(--font-sans)' }}>
-                        <div style={{ marginBottom: '6px' }}><strong style={{ color: 'var(--highlight-blue)' }}>🗓 Timeline:</strong> Apr 7 - Nov 29, 2026.</div>
-                        <div style={{ marginBottom: '6px' }}><strong style={{ color: 'var(--highlight-blue)' }}>⏳ Days Left:</strong> Days until the exam.</div>
+                        <div style={{ marginBottom: '6px' }}><strong style={{ color: 'var(--highlight-blue)' }}>🗓 Timeline:</strong> {timeline} (tentative exam date).</div>
+                        <div style={{ marginBottom: '6px' }}><strong style={{ color: 'var(--highlight-blue)' }}>⏳ Days Left:</strong> Days until the tentative CAT 2027 date.</div>
                         <div style={{ marginBottom: '6px' }}><strong style={{ color: 'var(--highlight-blue)' }}>🎯 Pending:</strong> {totalDays} days minus completions.</div>
                         <div><strong style={{ color: 'var(--highlight-red)' }}>⚠️ Missed:</strong> Past days not marked ✓ DONE.</div>
                     </div>
@@ -640,7 +629,7 @@ export default function MissionGrid({ missions, missionState, onMissionUpdate, p
                     if (!mission) return <div key={`empty-${index}`} className="day-box pending" style={{border: '1px dashed rgba(0,0,0,0.1)'}}><div className="day-name">{WEEKDAY_LABELS[index]}</div><div className="day-num">{addDays(selectedWeek.startDate, index).getDate()}</div><div className="day-indicator" style={{ opacity: 0.4 }}>-</div></div>
                     const isSelected = selectedDay === mission.dayNumber
                     let statusClass = isSelected ? 'active' : (mission.status === 'completed' ? 'completed' : (mission.status === 'missed' ? 'missed-alert' : (mission.status === 'upcoming' ? 'upcoming' : 'pending')))
-                    let indicatorLabel = (mission.status === 'active' || isSameDayInline(mission.date, new Date())) ? 'Today' : (mission.status === 'upcoming' ? 'Upcoming' : mission.status)
+                    let indicatorLabel = (mission.status === 'active' || getDateKey(mission.date) === todayKey) ? 'Today' : (mission.status === 'upcoming' ? 'Upcoming' : mission.status)
                     return (
                         <div key={mission.dayNumber} className={`day-box ${statusClass}`} onClick={() => setSelectedDay(mission.dayNumber)}>
                             <div className="day-name">{WEEKDAY_LABELS[index]}</div>
