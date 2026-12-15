@@ -1092,13 +1092,15 @@ button.ra-word-chip {
   }
 
   .ra-workspace {
-    grid-template-columns: 1fr;
+    display: grid;
+    flex: 0 0 auto;
+    grid-template-columns: minmax(0, 1fr);
     overflow: visible;
   }
 
   .reading-amigo .ra-coach-panel,
   .reading-amigo .ra-reader-panel {
-    min-height: 430px;
+    min-height: 0;
   }
 }
 
@@ -1122,7 +1124,7 @@ button.ra-word-chip {
   }
 
   .ra-coach-card {
-    min-height: 360px;
+    min-height: 260px;
     padding: 28px 22px;
   }
 
@@ -1158,10 +1160,14 @@ button.ra-word-chip {
   }
 
   .ra-focus-mode {
-    padding: 10px;
+    padding: max(8px, env(safe-area-inset-top)) max(8px, env(safe-area-inset-right))
+      max(8px, env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left));
   }
 
   .ra-focus-bar {
+    position: relative;
+    flex-shrink: 0;
+    padding: 8px;
     align-items: flex-start;
     flex-direction: column;
     gap: 10px;
@@ -1169,11 +1175,15 @@ button.ra-word-chip {
 
   .ra-focus-actions {
     width: 100%;
+    flex-wrap: wrap;
   }
 
   .ra-focus-actions .ra-btn {
-    flex: 1;
+    flex: 1 1 auto;
   }
+
+  .ra-reader-window.focus-window { height: auto; padding-top: 0; }
+  .ra-textarea { font-size: 16px; }
 }
 .ra-definition-bubble {
   position: absolute;

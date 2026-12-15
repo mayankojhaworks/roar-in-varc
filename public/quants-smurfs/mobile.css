@@ -1,0 +1,15 @@
+@media (max-width: 810px) {
+  .setupgrid, .twocol { grid-template-columns: minmax(0, 1fr); }
+  .setup-options, .configcard, .summarycard { min-width: 0; }
+}
+
+@media (max-width: 520px) {
+  .modegrid, .previewfacts, .metricrow { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .modechoice, .previewfacts > div { min-width: 0; overflow-wrap: anywhere; }
+  .configcard, .summarycard { padding: clamp(10px, 4vw, 20px); }
+  .sessiontop, .sessionright, .qfooter { flex-wrap: wrap; }
+  .qfooterleft, .qfooterright { min-width: 0; flex-wrap: wrap; }
+  .qbody, .choice-value { min-width: 0; overflow-wrap: anywhere; }
+  .qbody img { max-width: 100%; height: auto; }
+  .fieldinput, .select, .countbig input { max-width: 100%; font-size: 16px; }
+}

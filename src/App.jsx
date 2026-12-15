@@ -153,47 +153,20 @@ export default function App() {
   return (
     <AppShell activeTab={activeTab} onTabChange={setActiveTab} isDark={isDark} onToggleTheme={toggleTheme}>
       <style>{`
-        .tab-wrapper {
-          height: calc(100dvh - 220px);
-          display: flex;
-          flex-direction: column;
-        }
-
-        .tab-scroll-area {
-          flex: 1;
-          overflow-y: auto;
-          padding-bottom: 20px;
-        }
-
-        .tab-relative {
-          position: relative;
-          height: calc(100dvh - 220px);
+        .tab-wrapper, .tab-relative, .smurfs-tab-host {
+          height: 100%;
           width: 100%;
+          min-height: 0;
+          min-width: 0;
         }
 
-        .smurfs-tab-host { height: 100%; width: 100%; min-height: 0; overflow: hidden; }
+        .tab-wrapper { display: flex; flex-direction: column; }
+        .tab-scroll-area { flex: 1; min-height: 0; overflow-y: auto; padding-bottom: 20px; }
+        .tab-relative { position: relative; }
+        .smurfs-tab-host, .reading-amigo-host { overflow: hidden; }
 
-        .reading-amigo-host {
-          overflow: hidden;
-        }
-
-        @media (max-width: 768px) {
-          .tab-wrapper,
-          .tab-relative {
-            height: calc(100dvh - 280px) !important;
-          }
-
-          .tab-relative > div {
-            overflow-y: auto !important;
-          }
-
-          .tab-scroll-area {
-            padding-bottom: 40px !important;
-          }
-
-          .reading-amigo-host {
-            overflow: hidden !important;
-          }
+        @media (max-width: 900px) {
+          .tab-scroll-area { padding-bottom: 32px; }
         }
       `}</style>
 

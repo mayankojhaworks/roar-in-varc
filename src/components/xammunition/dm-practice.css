@@ -108,7 +108,7 @@
 .xam-dm-review-options [data-review=wrong] { background: #f8e0d9; }
 
 @media (max-width: 720px) {
-  .xam-dm-content { display: block; overflow: auto; }
+  .xam-dm-content { display: block; overflow: auto; min-width: 0; }
   .xam-dm-reading { border-right: 0; border-bottom: 1px solid var(--exam-line); }
   .xam-dm-reading, .xam-dm-question { overflow: visible; }
 }
@@ -122,6 +122,7 @@
 .xam-xat-set-actions details button { margin: 5px 4px 0 0; }
 @media (max-width: 480px) {
   .xam-dm-sets .xam-xat-set { align-items: start; flex-direction: column; }
+  .xam-xat-columns[data-multiple=true] { grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: minmax(0, 1fr); }
   .xam-xat-set-actions { margin-left: 0; }
 }
 .xam-dm-content[data-reflow=true] p { white-space: normal; }

@@ -19,19 +19,7 @@ export default function GlobalHeader({ activeTab, onTabChange, isDark, onToggleT
   }, [])
 
   return (
-    <header className="island sketch-border top-nav no-hover-lift" style={{ 
-      position: 'relative', 
-      flexShrink: 0, 
-      display: 'flex', 
-      flexDirection: 'column', 
-      alignItems: 'center', 
-      padding: '20px 25px', 
-      borderRadius: '30px', 
-      gap: '12px', 
-      overflow: 'hidden',
-      background: 'var(--bg-cream)' 
-    }}>
-      
+    <header className="island sketch-border top-nav no-hover-lift">
       {/* --- Branding Section --- */}
       <div style={{ position: 'relative', zIndex: 2, textAlign: 'center' }}>
         <div className="brand-title" style={{ fontSize: '1.4rem', fontWeight: 700, letterSpacing: '-0.5px', margin: 0 }}>
@@ -46,13 +34,13 @@ export default function GlobalHeader({ activeTab, onTabChange, isDark, onToggleT
       <SectionTabs activeTab={activeTab} onChange={onTabChange} />
 
       {/* Controls & Sync Area */}
-      <div className="header-controls" style={{ position: 'relative', zIndex: 2, display: 'flex', gap: '20px', alignItems: 'center' }}>
+      <div className="header-controls">
         <ThemeToggle isDark={isDark} onToggle={onToggleTheme} />
         <a href={HEADER_CTA_HREF} target="_blank" rel="noreferrer" className="linkedin-btn">
           Connect on LinkedIn
         </a>
         
-        <div className="sync-area" style={{ borderLeft: '1.5px dashed rgba(0,0,0,0.1)', paddingLeft: '20px', display: 'flex', alignItems: 'center' }}>
+        <div className="sync-area">
             {user ? (
                 <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
                     <div style={{ textAlign: 'right' }}>
@@ -75,6 +63,16 @@ export default function GlobalHeader({ activeTab, onTabChange, isDark, onToggleT
       <AuthModal isOpen={isAuthModalOpen} onClose={() => setIsAuthModalOpen(false)} />
 
       <style>{`
+        .top-nav {
+          padding: 20px 25px;
+          border-radius: 30px;
+          gap: 12px;
+          align-items: center;
+        }
+
+        .header-controls { position: relative; z-index: 2; display: flex; gap: 20px; align-items: center; }
+        .sync-area { border-left: 1.5px dashed #8884; padding-left: 20px; display: flex; align-items: center; }
+
         .linkedin-btn { 
           padding: 6px 18px; font-size: 0.85rem; border-radius: 20px; 
           border: 1.5px solid var(--highlight-blue); color: var(--highlight-blue);
@@ -96,10 +94,18 @@ export default function GlobalHeader({ activeTab, onTabChange, isDark, onToggleT
           padding: 0;
         }
 
-        @media (max-width: 768px) {
-            .brand-tagline { font-size: 0.7rem !important; }
-            .header-controls { flex-wrap: wrap; justify-content: center; gap: 15px; }
-            .sync-area { border-left: none; padding-left: 0; width: 100%; justify-content: center; }
+        @media (max-width: 900px) {
+          .top-nav { padding: 8px 10px; border-radius: 16px; gap: 6px; }
+          .brand-title { font-size: 1.15rem !important; }
+          .brand-tagline { font-size: .6rem !important; margin-top: 2px !important; }
+          .header-controls { gap: 8px; justify-content: center; flex-wrap: wrap; width: 100%; }
+          .sync-area { border-left: 0; padding-left: 0; }
+          .linkedin-btn { padding: 4px 7px; }
+          .linkedin-btn, .sync-text-link { font-size: .77rem; }
+        }
+
+        @media (max-height: 460px) and (max-width: 900px) {
+          .brand-tagline { display: none; }
         }
       `}</style>
     </header>
