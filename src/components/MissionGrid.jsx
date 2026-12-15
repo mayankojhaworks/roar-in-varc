@@ -474,7 +474,7 @@ export default function MissionGrid({ missions, missionState, onMissionUpdate, p
         .week-nav-btn:hover:not(:disabled) { opacity: 0.7; }
         .week-nav-btn:disabled { opacity: 0.2; cursor: not-allowed; color: var(--main-charcoal); }
 
-        .days-row { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; flex-grow: 1;}
+        .days-row { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px; flex-grow: 1;}
         .day-box {
             background: var(--base-cream); border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center;
             box-shadow: inset 2px 2px 5px var(--shadow-light), inset -2px -2px 5px var(--shadow-dark); border: 2px solid transparent; position: relative; padding: 5px 0;
@@ -526,7 +526,7 @@ export default function MissionGrid({ missions, missionState, onMissionUpdate, p
 
         /* MODAL STYLES */
         .pyq-modal-overlay {
-            position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(0,0,0,0.6); backdrop-filter: blur(5px); display: flex; justify-content: center; align-items: center; z-index: 9999;
+            position: fixed; inset: 0; background: rgba(0,0,0,0.6); backdrop-filter: blur(5px); display: flex; justify-content: center; align-items: center; z-index: 9999;
         }
         .pyq-modal-content {
             background: var(--base-cream); border-radius: 16px; padding: 25px 35px; position: relative;
@@ -536,7 +536,15 @@ export default function MissionGrid({ missions, missionState, onMissionUpdate, p
         .pyq-modal-content.rc-mode { width: 95%; max-width: 1200px; height: 90vh; }
         .pyq-modal-content.va-mode { width: 95%; max-width: 800px; max-height: 85vh; }
         
-        .pyq-body { display: flex; gap: 30px; overflow: hidden; flex: 1; margin-top: 15px; min-height: 0; }
+        .pyq-modal-header {
+            position: relative; display: flex; justify-content: space-between; align-items: center;
+            gap: 8px; border-bottom: 2px dashed var(--main-charcoal); padding: 0 40px 10px 0;
+        }
+        .pyq-modal-header h2 { min-width: 0; overflow-wrap: anywhere; }
+        .pyq-modal-header .pyq-close-btn { position: absolute; top: 0; right: 0; }
+        .pyq-body { display: flex; flex-direction: column; gap: 30px; overflow: hidden; flex: 1; margin-top: 15px; min-height: 0; }
+        .rc-mode .pyq-body { flex-direction: row; }
+        .pyq-controls { display: flex; gap: 10px; margin-top: auto; padding-top: 20px; border-top: 2px dashed #8884; }
         .pyq-passage-pane { flex: 1; overflow-y: auto; padding-right: 20px; border-right: 2px dashed rgba(0,0,0,0.2); }
         .pyq-question-pane { flex: 1; overflow-y: auto; padding-right: 10px; display: flex; flex-direction: column; }
         
@@ -560,25 +568,46 @@ export default function MissionGrid({ missions, missionState, onMissionUpdate, p
         .secondary-btn:hover:not(:disabled) { background: var(--hover-peach); color: white; border-style: solid; border-color: transparent; }
         .secondary-btn:disabled { opacity: 0.3; cursor: not-allowed; }
 
-        @media (max-width: 768px) {
+        @media (max-width: 900px) {
             .dashboard-grid {
-                grid-template-columns: 1fr !important;
-                grid-template-areas: "stats" "calendar" "reading" "practice" !important;
+                grid-template-columns: minmax(0, 1fr);
+                grid-template-rows: auto;
+                grid-template-areas: "stats" "calendar" "reading" "practice";
                 min-height: auto;
+                gap: 10px;
             }
-            .practice-cards-wrapper { grid-template-columns: 1fr !important; }
-            .task-card { grid-column: span 1 !important; }
-            .days-row { gap: 4px; }
-            .day-box { min-height: 70px !important; padding-bottom: 18px !important; }
-            .day-box .day-name { font-size: 0.55rem; margin-top: 4px; }
-            .day-box .day-num { font-size: 1.1rem; margin-top: -2px; }
-            .day-indicator { font-size: 0.55rem !important; bottom: 4px !important; line-height: 1; }
-            
-            .pyq-modal-content { padding: 15px 20px !important; height: 95vh !important; max-height: 95vh !important; }
-            .pyq-body { flex-direction: column !important; overflow-y: auto !important; }
-            .pyq-passage-pane { border-right: none !important; border-bottom: 2px dashed rgba(0,0,0,0.2); padding-right: 0 !important; padding-bottom: 15px; max-height: 35vh; }
-            .pyq-question-pane { width: 100% !important; padding-top: 15px; }
-            .pyq-close-btn { top: 10px !important; right: 10px !important; }
+            .stats-container { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+            .stat-card { min-width: 0; }
+            .info-panel-overlay { overflow-y: auto; justify-content: flex-start; padding: 9px 24px 9px 9px; }
+            .calendar-container { padding-inline: 8px; }
+            .week-header { gap: 6px; text-align: center; }
+            .week-nav-btn { flex: 0 0 auto; font-size: .8rem; }
+            .days-row { gap: 3px; }
+            .day-box { min-height: 60px; padding-bottom: 16px; }
+            .day-box .day-name { font-size: .55rem; }
+            .day-box .day-num { font-size: 1.1rem; }
+            .day-indicator { max-width: 100%; font-size: .55rem; line-height: 1; text-align: center; overflow-wrap: anywhere; }
+            .reading-container, .practice-container { overflow: visible; padding-right: 15px; overflow-wrap: anywhere; }
+            .practice-cards-wrapper { grid-template-columns: minmax(0, 1fr); }
+            .task-card { grid-column: span 1 !important; min-width: 0; }
+            .panel-title { flex-wrap: wrap; gap: 6px; }
+
+            .pyq-modal-content.rc-mode, .pyq-modal-content.va-mode {
+                padding: 12px;
+                max-height: calc(100dvh - 16px);
+                height: auto;
+                overflow-y: auto;
+            }
+            .pyq-modal-header {
+                position: sticky; z-index: 2; top: -12px; padding-block: 8px;
+                background: var(--base-cream);
+            }
+            .pyq-modal-header .pyq-close-btn { top: 4px; }
+            .pyq-body, .rc-mode .pyq-body { flex: 0 0 auto; flex-direction: column; gap: 12px; overflow: visible; }
+            .pyq-controls { flex-wrap: wrap; }
+            .pyq-controls .done-btn { flex-basis: 100% !important; }
+            .pyq-passage-pane, .pyq-question-pane { flex: 0 0 auto; overflow: visible; overflow-wrap: anywhere; width: 100%; padding: 0; }
+            .pyq-passage-pane { padding-bottom: 10px; border-right: 0; border-bottom: 2px dashed #8885; }
         }
       `}</style>
 
@@ -776,14 +805,14 @@ export default function MissionGrid({ missions, missionState, onMissionUpdate, p
       {activePyq && (
         <div className="pyq-modal-overlay" onClick={closePyqModal}>
             <div className={`island sketch-border pyq-modal-content ${activePyq.type === 'RC' ? 'rc-mode' : 'va-mode'}`} onClick={(e) => e.stopPropagation()}>
-                <button className="pyq-close-btn" onClick={closePyqModal} style={{ position: 'absolute', top: '20px', right: '20px', zIndex: 100 }}>X</button>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: '2px dashed var(--main-charcoal)', paddingBottom: '10px', paddingRight: '40px' }}>
+                <div className="pyq-modal-header">
+                    <button type="button" className="pyq-close-btn" onClick={closePyqModal} aria-label="Close test">X</button>
                     <h2 style={{ margin: 0, color: 'var(--highlight-blue)' }}>{activePyq.type === 'RC' ? `RC Passage (${currentQIndex + 1} of ${questionsCount})` : currentQuestion.id}</h2>
                     <div style={{ fontSize: '1.4rem', fontWeight: 'bold', fontFamily: 'var(--font-sketch)', color: timeLeft <= 60 && !isSubmitted ? 'var(--highlight-red)' : 'var(--main-charcoal)', animation: timeLeft <= 60 && !isSubmitted ? 'pulse 1s infinite' : 'none' }}>{isSubmitted ? '🏁' : '⏱'} {formatTime(timeLeft)}</div>
                 </div>
-                <div className="pyq-body" style={{ flexDirection: activePyq.type === 'RC' ? 'row' : 'column' }}>
+                <div className="pyq-body">
                     {activePyq.type === 'RC' && (<div className="pyq-passage-pane"><div style={{ lineHeight: '1.8', fontSize: '0.95rem', whiteSpace: 'pre-wrap', color: 'var(--main-charcoal)' }}>{activePyq.data.passage}</div></div>)}
-                    <div className="pyq-question-pane" style={{ width: activePyq.type === 'RC' ? '50%' : '100%' }}>
+                    <div className="pyq-question-pane">
                         
                         <div style={{ fontSize: '1.1rem', fontWeight: 'bold', marginBottom: '20px' }}>
                             {cleanQuestionText(currentQuestion.question).split(/(?=\b[1-9]\.\s)/).map((sentence, index) => (
@@ -809,7 +838,7 @@ export default function MissionGrid({ missions, missionState, onMissionUpdate, p
                                 {isSubmitted && ( <p style={{ color: checkIsCorrect(currentQuestion, userAnswers[currentQIndex]) ? 'var(--highlight-green)' : 'var(--highlight-red)', fontWeight: 'bold', marginTop: '10px' }}>Correct Answer: {currentQuestion.correctAnswer}</p> )}
                             </div>
                         )}
-                        <div style={{ display: 'flex', gap: '10px', marginTop: 'auto', paddingTop: '20px', borderTop: '2px dashed rgba(0,0,0,0.1)' }}>
+                        <div className="pyq-controls">
                             {activePyq.type === 'RC' && ( <> <button className="secondary-btn" onClick={() => setCurrentQIndex(p => p - 1)} disabled={currentQIndex === 0}>&larr; Prev</button> <button className="secondary-btn" onClick={() => setCurrentQIndex(p => p + 1)} disabled={currentQIndex === questionsCount - 1}>Next &rarr;</button> </> )}
                             <button className={`done-btn ${isSubmitted ? 'completed' : ''}`} style={{ flex: 1, padding: '12px', fontSize: '1rem', borderStyle: isSubmitted ? 'solid' : 'dashed' }} onClick={handlePyqSubmit} disabled={isSubmitted} > {isSubmitted ? 'TEST COMPLETED' : (activePyq.type === 'RC' ? 'SUBMIT FULL SET' : 'SUBMIT ANSWER')} </button>
                         </div>

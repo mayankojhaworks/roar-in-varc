@@ -90,62 +90,40 @@ export default function AppShell({ activeTab, onTabChange, isDark, onToggleTheme
         ::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.15); border-radius: 10px; }
         ::-webkit-scrollbar-thumb:hover { background: var(--hover-peach); }
 
-        /* THE FIX: Mobile-Only UI Enhancements */
-        @media (max-width: 768px) {
-            .nav-links-container {
-                display: flex !important;
-                flex-wrap: nowrap !important; /* Forces a single row */
-                gap: 5px !important;
-                width: 100% !important;
-                padding-bottom: 5px !important;
-                border-bottom: 2px dashed rgba(0,0,0,0.1) !important;
-                margin-bottom: 10px !important;
-            }
+        .roar-shell {
+          height: 100vh;
+          height: 100dvh;
+          width: 100%;
+          padding: 15px;
+          box-sizing: border-box;
+        }
 
-            .top-nav .nav-links-container button {
-                /* Forcing the strict desktop font explicitly */
-                font-family: 'Architects Daughter', cursive, var(--font-sketch) !important;
-                font-size: 0.65rem !important; /* Shrunk slightly to fit beautifully in 1 row */
-                
-                /* Clean, solid pill-shaped buttons instead of dashes */
-                border: 1px solid rgba(0,0,0,0.15) !important;
-                border-radius: 20px !important;
-                padding: 6px 2px !important;
-                background: white !important;
-                
-                /* Layout */
-                flex: 1 1 25% !important; 
-                text-align: center !important;
-                white-space: nowrap !important;
-                color: rgba(51, 51, 51, 0.8) !important;
-                box-shadow: 2px 2px 0px rgba(0,0,0,0.05) !important;
-                transition: all 0.2s !important;
-            }
+        .roar-layout {
+          max-width: 1500px;
+          width: 100%;
+          height: 100%;
+          margin-inline: auto;
+          display: flex;
+          flex-direction: column;
+          gap: 15px;
+          transition: gap 2s ease;
+        }
 
-            :root[data-theme="dark"] .top-nav .nav-links-container button {
-                background: #202020 !important;
-                color: var(--main-charcoal) !important;
-                border-color: #424242 !important;
-            }
+        .roar-layout.is-workspace { gap: 0; }
+        .roar-main { flex: 1; min-height: 0; min-width: 0; overflow: hidden; position: relative; }
 
-            .top-nav .nav-links-container button.active-nav-btn {
-                border: 1.5px solid var(--main-charcoal) !important;
-                background: var(--hover-peach) !important;
-                color: white !important;
-                font-weight: bold !important;
-                box-shadow: 2px 2px 0px var(--main-charcoal) !important;
-                transform: scale(1.02);
-            }
-
-            :root[data-theme="dark"] .top-nav .nav-links-container button.active-nav-btn {
-                background: var(--hover-peach) !important;
-                color: #24201e !important;
-            }
+        @media (max-width: 900px) {
+          .roar-shell {
+            padding: max(8px, env(safe-area-inset-top)) max(8px, env(safe-area-inset-right))
+              max(8px, env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left));
+          }
+          .roar-layout { gap: 8px; transition: none; }
+          .roar-layout.is-workspace > .roar-header-curtain { display: none; }
         }
       `}</style>
 
-      <div style={{ height: '100vh', width: '100vw', display: 'flex', flexDirection: 'column', padding: '15px', boxSizing: 'border-box' }}>
-        <div style={{ maxWidth: '1500px', width: '100%', margin: '0 auto', display: 'flex', flexDirection: 'column', height: '100%', gap: hideHeader ? '0px' : '15px', transition: 'gap 2s ease' }}>
+      <div className="roar-shell">
+        <div className={hideHeader ? "roar-layout is-workspace" : "roar-layout"}>
           
           <div className={`roar-header-curtain${hideHeader ? ' is-hidden' : ''}`} aria-hidden={hideHeader} inert={hideHeader}>
             <div className="roar-header-inner">
@@ -153,7 +131,7 @@ export default function AppShell({ activeTab, onTabChange, isDark, onToggleTheme
             </div>
           </div>
 
-          <main style={{ flex: 1, minHeight: 0, overflow: 'hidden', position: 'relative' }}>
+          <main className="roar-main">
             {children}
           </main>
 

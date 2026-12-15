@@ -12,29 +12,15 @@ export default function SectionTabs({ activeTab, onChange }) {
   return (
     <nav
       aria-label="Primary"
-      className="nav-links-container" /* THE FIX: Applied mobile container class */
-      style={{
-        display: 'flex',
-        flexWrap: 'wrap',
-        gap: '20px',
-        alignItems: 'center',
-        justifyContent: 'center'
-      }}
+      className="nav-links-container"
     >
       <style>{`
-        @media (max-width: 768px) {
-          .top-nav .nav-links-container {
-            justify-content: flex-start !important;
-            overflow-x: auto !important;
-            overflow-y: hidden !important;
-            -webkit-overflow-scrolling: touch;
-          }
-          .top-nav .nav-links-container button.nav-tab-link {
-            flex: 0 0 auto !important;
-            min-width: max-content;
-            padding: 7px 11px !important;
-            font-size: .72rem !important;
-          }
+        .nav-links-container {
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          justify-content: center;
+          gap: 20px;
         }
 
         .nav-tab-link {
@@ -49,6 +35,44 @@ export default function SectionTabs({ activeTab, onChange }) {
           color: var(--main-charcoal);
           border-bottom: 2px solid var(--hover-peach);
         }
+
+        @media (max-width: 900px) {
+          .top-nav .nav-links-container {
+            width: 100%;
+            gap: 5px;
+          }
+
+          .top-nav .nav-tab-link {
+            flex: 1 1 28%;
+            min-width: 0;
+            min-height: 34px;
+            padding: 4px 5px;
+            font-size: .8rem;
+            line-height: 1.15;
+            text-align: center;
+            overflow-wrap: anywhere;
+            border: 1px solid #d6cfc3;
+            border-radius: 12px;
+            color: #403930;
+            background: #fffefa;
+          }
+
+          .top-nav .nav-tab-link.active {
+            background: var(--hover-peach);
+            border-color: var(--hover-peach);
+            color: #24201e;
+          }
+
+          :root[data-theme="dark"] .top-nav .nav-tab-link:not(.active) {
+            background: #202020;
+            border-color: #424242;
+            color: var(--main-charcoal);
+          }
+        }
+
+        @media (min-width: 580px) and (max-width: 900px) {
+          .top-nav .nav-tab-link { flex-basis: 16%; }
+        }
       `}</style>
       
       {tabs.filter((tab) => !tab.hidden).map((tab) => {
@@ -58,8 +82,8 @@ export default function SectionTabs({ activeTab, onChange }) {
           <button
             key={tab.key}
             type="button"
-            /* THE FIX: Added active-nav-btn for mobile targeting */
-            className={`nav-tab-link ${isActive ? 'active active-nav-btn' : ''}`}
+            className={`nav-tab-link ${isActive ? 'active' : ''}`}
+            aria-pressed={isActive}
             onClick={() => onChange(tab.key)}
           >
             {tab.label}

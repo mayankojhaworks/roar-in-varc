@@ -186,8 +186,8 @@ export default function Xammunition({ onBack, isDark, onToggleTheme }) {
             title={document.fullscreenEnabled ? undefined : 'Full screen is unavailable in this browser'}>
             {isFullscreen ? 'Exit Full Screen' : 'Full Screen'}
           </button>
-          <ThemeToggle isDark={isDark} onToggle={onToggleTheme} />
         </div>
+        <ThemeToggle isDark={isDark} onToggle={onToggleTheme} />
         {fullscreenError && <small className="xam-fullscreen-error" role="status">{fullscreenError}</small>}
       </div>
       <div className="xam-page">

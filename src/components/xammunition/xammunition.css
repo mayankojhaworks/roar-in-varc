@@ -211,11 +211,28 @@
 }
 
 @media (max-width: 640px) {
-  .xam-wrap { width: calc(100% - 20px); margin-top: 10px; }
+  .xam-workspace-bar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 4px 8px;
+    padding: 6px 8px;
+  }
+  .xam-workspace-bar button { padding: 5px 9px; font-size: .76rem; }
+  .xam-workspace-bar > button:first-child { justify-self: start; }
+  .xam-workspace-bar > .theme-btn { grid-column: 2; grid-row: 1; }
+  .xam-workspace-actions { grid-column: 1 / -1; margin-inline-start: 0; }
+  .xam-fullscreen-error { grid-column: 1 / -1; }
+  .xam-wrap { width: calc(100% - 16px); margin-top: 8px; }
+  .xam-panel { padding: 10px; }
+  .xam-outcomes { flex-wrap: wrap; }
   .xam-hero::after { background: linear-gradient(90deg, #15392ff5, #15392fa8); }
   .xam-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 10px; }
   .xam-nav button { text-align: left; }
   .xam-cr-list li { flex-direction: column; align-items: start; }
+}
+
+@media (max-width: 400px) {
+  .xam-rc-grid { grid-template-columns: minmax(0, 1fr); }
 }
 
 .xam-dialog {
