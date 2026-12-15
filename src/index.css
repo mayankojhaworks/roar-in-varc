@@ -5,6 +5,7 @@
 
 /* 1. THE FIX: We must target :root to forcefully override your original color variables */
 :root[data-theme="dark"] {
+  color-scheme: dark;
   --base-cream: #000000 !important;      /* True Pitch Black */
   --main-charcoal: #EDEDED !important;   /* Crisp Light Grey for Text */
   --shadow-light: rgba(255, 255, 255, 0.05) !important;
@@ -39,19 +40,10 @@
   color: var(--main-charcoal) !important;
 }
 
-/* 5. Force all generic text to respect the new light-grey variable */
-:root[data-theme="dark"] h1,
-:root[data-theme="dark"] h2,
-:root[data-theme="dark"] h3,
-:root[data-theme="dark"] h4,
-:root[data-theme="dark"] p {
-  color: var(--main-charcoal) !important;
-}
-
-/* 6. Inputs & Textareas */
-:root[data-theme="dark"] input,
-:root[data-theme="dark"] select,
-:root[data-theme="dark"] textarea {
+/* Workspaces with their own palettes manage their own text contrast. */
+:root[data-theme="dark"] :is(h1, h2, h3, h4, p, input, select, textarea):not(
+  :where(.reading-amigo *, .anti-brainrot *, .ab-entry *, .xam-workspace *, .xam-dm-exam *)
+) {
   color: var(--main-charcoal) !important;
 }
 

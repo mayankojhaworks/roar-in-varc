@@ -6,7 +6,7 @@ import AuthModal from './AuthModal'
 import ThemeToggle from './ThemeToggle' 
 import { HEADER_CTA_HREF } from '../utils/constants'
 
-export default function GlobalHeader({ activeTab, onTabChange }) {
+export default function GlobalHeader({ activeTab, onTabChange, isDark, onToggleTheme }) {
   const [user, setUser] = useState(null)
   const [isAuthModalOpen, setIsAuthModalOpen] = useState(false)
 
@@ -47,7 +47,7 @@ export default function GlobalHeader({ activeTab, onTabChange }) {
 
       {/* Controls & Sync Area */}
       <div className="header-controls" style={{ position: 'relative', zIndex: 2, display: 'flex', gap: '20px', alignItems: 'center' }}>
-        <ThemeToggle />
+        <ThemeToggle isDark={isDark} onToggle={onToggleTheme} />
         <a href={HEADER_CTA_HREF} target="_blank" rel="noreferrer" className="linkedin-btn">
           Connect on LinkedIn
         </a>

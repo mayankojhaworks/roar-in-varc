@@ -1,13 +1,23 @@
-import { useCallback, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
+import ThemeToggle from './ThemeToggle'
 
 function usesViewportPractice({ userAgent, platform, maxTouchPoints }) {
   // iPadOS can identify itself as a Mac when it requests desktop sites.
   return /iPad|iPhone|iPod/.test(userAgent) || (platform === 'MacIntel' && maxTouchPoints > 1)
 }
 
-export default function QuantsSmurfs({ onBack }) {
+export default function QuantsSmurfs({ onBack, isDark, onToggleTheme }) {
   const frameRef = useRef(null)
   const [viewportFallback, setViewportFallback] = useState(false)
+
+  const syncFrameTheme = useCallback(() => {
+    const root = frameRef.current?.contentDocument?.documentElement
+    if (!root) return
+    if (isDark) root.dataset.theme = 'dark'
+    else delete root.dataset.theme
+  }, [isDark])
+
+  useEffect(syncFrameTheme, [syncFrameTheme])
 
   const handleLoad = useCallback(() => {
     const frame = frameRef.current
@@ -111,12 +121,18 @@ export default function QuantsSmurfs({ onBack }) {
         }
         .quants-smurfs-back:hover { background: #e5f0df; }
         .quants-smurfs-shell > iframe { flex: 1; min-height: 0; width: 100%; display: block; border: 0; background: #f7f7f3; }
+        @media (max-width: 520px) { .quants-smurfs-bar > span { display: none; } }
+        :root[data-theme="dark"] :is(.quants-smurfs-shell, .quants-smurfs-shell > iframe) { background: #10140f; }
+        :root[data-theme="dark"] .quants-smurfs-bar { background: #191f17; color: #dce9d5; border-color: #384534; }
+        :root[data-theme="dark"] .quants-smurfs-back { background: #263522; color: #cbe3bf; border-color: #485d40; }
+        :root[data-theme="dark"] .quants-smurfs-back:hover { background: #34472d; }
       `}</style>
       <div className="quants-smurfs-bar">
         <button type="button" className="quants-smurfs-back" onClick={returnToRoar} aria-label="Return to ROAR in VARC">
           ← Return to ROAR
         </button>
         <span>QUANTS SMURFS · CAT & XAT</span>
+        <ThemeToggle isDark={isDark} onToggle={onToggleTheme} />
       </div>
       <iframe
         ref={frameRef}
@@ -125,7 +141,10 @@ export default function QuantsSmurfs({ onBack }) {
         loading="eager"
         allow="fullscreen; clipboard-write"
         allowFullScreen
-        onLoad={handleLoad}
+        onLoad={() => {
+          syncFrameTheme()
+          handleLoad()
+        }}
       />
     </section>
   )

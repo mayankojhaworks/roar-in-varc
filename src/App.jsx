@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useLayoutEffect } from 'react'
 import { onAuthStateChanged, getRedirectResult } from 'firebase/auth'
 import { doc, getDoc, setDoc } from 'firebase/firestore'
 
@@ -21,6 +21,36 @@ const missionPlan = buildMissionCalendar(missionPlanRaw)
 
 export default function App() {
   const [activeTab, setActiveTab] = useState('crucible')
+  const [isDark, setIsDark] = useState(() => {
+    try {
+      return localStorage.getItem('roar-theme') === 'dark'
+    } catch {
+      return false
+    }
+  })
+
+  useLayoutEffect(() => {
+    if (isDark) document.documentElement.dataset.theme = 'dark'
+    else delete document.documentElement.dataset.theme
+  }, [isDark])
+
+  useEffect(() => {
+    const syncTheme = (event) => {
+      if (event.key === 'roar-theme' || event.key === null) setIsDark(event.newValue === 'dark')
+    }
+    window.addEventListener('storage', syncTheme)
+    return () => window.removeEventListener('storage', syncTheme)
+  }, [])
+
+  const toggleTheme = () => {
+    const next = !isDark
+    setIsDark(next)
+    try {
+      localStorage.setItem('roar-theme', next ? 'dark' : 'light')
+    } catch {
+      // The current tab can still change theme when storage is unavailable.
+    }
+  }
 
   // THE SWITCHBOARD: Controls the Test Launcher
   const [pendingTestLaunch, setPendingTestLaunch] = useState(null)
@@ -121,7 +151,7 @@ export default function App() {
   }
 
   return (
-    <AppShell activeTab={activeTab} onTabChange={setActiveTab}>
+    <AppShell activeTab={activeTab} onTabChange={setActiveTab} isDark={isDark} onToggleTheme={toggleTheme}>
       <style>{`
         .tab-wrapper {
           height: calc(100dvh - 220px);
@@ -217,11 +247,11 @@ export default function App() {
       {/* TAB: QUANTS SMURFS — full-height independent practice workspace */}
       {activeTab === 'quants-smurfs' && (
         <div className="smurfs-tab-host">
-          <QuantsSmurfs onBack={() => setActiveTab('crucible')} />
+          <QuantsSmurfs isDark={isDark} onToggleTheme={toggleTheme} onBack={() => setActiveTab('crucible')} />
         </div>
       )}
 
-      {activeTab === 'xammunition' && <Xammunition onBack={() => setActiveTab('crucible')} />}
+      {activeTab === 'xammunition' && <Xammunition isDark={isDark} onToggleTheme={toggleTheme} onBack={() => setActiveTab('crucible')} />}
     </AppShell>
   )
 }

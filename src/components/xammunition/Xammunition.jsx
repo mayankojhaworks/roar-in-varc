@@ -3,6 +3,7 @@ import { useLocalStorage } from '../../hooks/useLocalStorage'
 import { HEADER_CTA_HREF } from '../../utils/constants'
 import crSource from '../../../content/raw/cr.txt?raw'
 import campusPhoto from './xlri-campus.webp'
+import ThemeToggle from '../ThemeToggle'
 import PreparationMirror from './PreparationMirror'
 import RcPractice from './RcPractice'
 import { dailyQuestions, examCountdown, formatDay, indiaDate, OUTCOMES, parseCrLinks, rcScore, scoreDay } from './practice'
@@ -108,7 +109,7 @@ function SessionHistory({ records, rcRecords, onSelect, onSelectRc, exams, onRev
   )
 }
 
-export default function Xammunition({ onBack }) {
+export default function Xammunition({ onBack, isDark, onToggleTheme }) {
   const [tab, setTab] = useState('rc')
   const [today, setToday] = useState(indiaDate)
   const [selectedDay, setSelectedDay] = useState(null)
@@ -185,6 +186,7 @@ export default function Xammunition({ onBack }) {
             title={document.fullscreenEnabled ? undefined : 'Full screen is unavailable in this browser'}>
             {isFullscreen ? 'Exit Full Screen' : 'Full Screen'}
           </button>
+          <ThemeToggle isDark={isDark} onToggle={onToggleTheme} />
         </div>
         {fullscreenError && <small className="xam-fullscreen-error" role="status">{fullscreenError}</small>}
       </div>

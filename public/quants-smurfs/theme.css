@@ -1,0 +1,90 @@
+:root { color-scheme: light; }
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #10140f;
+  --sheet: #191f17;
+  --white: #20281d;
+  --ink: #e8f1e3;
+  --muted: #b3c1ae;
+  --faint: #9eaf98;
+  --olive: #597548;
+  --olive-deep: #b7d6aa;
+  --olive-tint: #293a25;
+  --line: #374534;
+  --line-hard: #52634d;
+  --cream: #312c22;
+  --red: #f4a9a0;
+  --rose: #3e2522;
+  --red-border: #865751;
+  --shadow: 0 12px 35px #0004;
+}
+
+:root[data-theme="dark"] :is(.topbar, .modechoice, .iconbtn, .chip, .select, .fieldinput, .subchooser, .countbig input, .choice, .historyitem, .bankitem, .emptywrap) {
+  background: var(--white);
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+:root[data-theme="dark"] :is(.topnav, .version, .pill, .preset, .helpernote, .clockpill, .progressbar, .banknumber, .resultq, .pauseicon, .barrow .track, .choice-key, .pagehint kbd) {
+  background: var(--olive-tint);
+  color: var(--olive-deep);
+  border-color: var(--line);
+}
+
+:root[data-theme="dark"] :is(.btn, .subitem, .navsquare, .sessiontext, .fieldlabel, .ministat strong, .step) {
+  color: var(--ink);
+  border-color: var(--line-hard);
+}
+
+:root[data-theme="dark"] :is(.brandname span, .brandhint, .navbtn, .hint, .chip .ct, .subcount, .subbar, .ministat, .summary-stat small, .statusline, .sessionclock, .sessiontext small, .titahelp, .feedback p, .belowq, .pagehint, .metric .l, .historyitem small, .bankdetails span, .bankstat, .navlegend, .helptext, .setup-empty, .sessionresumer span, .infofooter) {
+  color: var(--muted);
+}
+
+:root[data-theme="dark"] :is(.badge, .linkbtn, .solution h3, .historyitem .score, .sessionresumer strong, .infofooter a, .navbtn.active) {
+  color: var(--olive-deep);
+}
+
+:root[data-theme="dark"] :is(.btn:hover, .iconbtn:hover, .iconbtn.active, .subitem:hover, .choice:hover:not(:disabled), .bankitem:hover) {
+  background: var(--olive-tint);
+  border-color: var(--line-hard);
+}
+
+:root[data-theme="dark"] :is(.btn.primary, .exam-switch button[aria-pressed="true"]) {
+  color: #fff;
+  background: var(--olive);
+}
+
+:root[data-theme="dark"] :is(.modechoice.on, .chip.on, .preset.on, .subitem.active, .choice.selected, .choice.correct, .feedback, .resultq.correct, .navsquare.done, .setupfocus, .sessionresumer) {
+  background: var(--olive-tint);
+  border-color: #66855c;
+  color: var(--olive-deep);
+}
+
+:root[data-theme="dark"] :is(.choice.selected, .choice.correct) .choice-key {
+  background: #384e31;
+  border-color: #66855c;
+  color: var(--olive-deep);
+}
+
+:root[data-theme="dark"] :is(.clockpill.over, .warning, .choice.wrong, .choice.wrong .choice-key, .feedback.bad, .resultq.wrong, .navsquare.bad) {
+  background: var(--rose);
+  border-color: var(--red-border);
+  color: var(--red);
+}
+
+:root[data-theme="dark"] :is(.btn.danger, .warning button, .feedback.bad h3) { color: var(--red); }
+:root[data-theme="dark"] :is(.questioncard, .qfooter, .choice-radio, .checkboxmark, .step) { border-color: var(--line); }
+:root[data-theme="dark"] .questioncard.over { border-color: var(--red-border); }
+:root[data-theme="dark"] .resultq.skipped { background: var(--cream); border-color: #605443; color: #e5ce9e; }
+:root[data-theme="dark"] :is(.shade, .modalwrap) { background: #000a; }
+
+:root[data-theme="dark"] .sessionright .calculator-launch { color: #efc082; }
+:root[data-theme="dark"] .calculator { background: #242c36; color: #e9eff8; border-color: #5a687b; }
+:root[data-theme="dark"] :is(.calculator-expression, .calculator-display, .calculator-keys button:not(.calculator-clear, .calculator-equals)) {
+  background: #18202a;
+  border-color: #506078;
+  color: #e9eff8;
+}
+:root[data-theme="dark"] .calculator-keys button:not(.calculator-clear, .calculator-equals):hover { background: #344155; }
+:root[data-theme="dark"] .calculator button:focus-visible { outline-color: #a6caff; }
