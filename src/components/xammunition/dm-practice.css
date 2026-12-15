@@ -9,14 +9,21 @@
   background: var(--xam-white); border: 1px solid var(--xam-line); border-radius: 8px;
   color: inherit; padding: 7px; margin-left: 5px; font: inherit;
 }
+.xam-xat-sections {
+  display: flex; flex-wrap: wrap; gap: 4px;
+  padding: 3px; border: 1px solid var(--xam-line); border-radius: 10px;
+}
+.xam-xat-sections button { border-color: transparent; }
+.xam-xat-sections button[aria-pressed=true],
+.xam-xat-years button[aria-pressed=true] {
+  background: var(--xam-active); color: var(--xam-green); border-color: #7a9785;
+}
 .xam-xat-years {
   display: flex; align-items: center; flex-wrap: wrap;
   gap: 6px; margin: 0 0 12px; font-size: .86rem;
 }
 .xam-xat-years > span { margin-right: 4px; }
 .xam-xat-years button { min-height: 33px; padding: 4px 9px; }
-.xam-xat-years button[aria-pressed=true] { background: var(--xam-active); color: var(--xam-green); border-color: #7a9785; }
-.xam-xat-years button[aria-pressed=true]:disabled { opacity: 1; }
 .xam-xat-selection {
   position: sticky; top: 0; z-index: 1;
   display: flex; align-items: center; flex-wrap: wrap;
@@ -37,6 +44,7 @@
   gap: 10px; overflow-x: auto; padding: 2px 0 8px;
 }
 .xam-xat-year { min-width: 0; }
+.xam-xat-year-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px; }
 .xam-xat-year h3 {
   margin: 0; padding: 6px 9px; background: var(--xam-tint);
   border-radius: 7px; color: var(--xam-green); font-size: .95rem;

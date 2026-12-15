@@ -245,19 +245,18 @@ export function XatReview({ session, onBack }) {
 
 export default function XatPractice({ onComplete }) {
   const [section, setSection] = useState('VALR')
-  const [paperYear, setPaperYear] = useState({})
-  const [extraYears, setExtraYears] = useState({})
+  const [yearsBySection, setYearsBySection] = useState({})
   const [category, setCategory] = useState('')
   const years = Object.keys(papers[section]).map(Number).sort((a, b) => b - a)
-  const year = paperYear[section] ?? years[0]
-  const paper = papers[section][year]
-  const comparedYears = extraYears[section] ?? []
-  const visibleYears = years.filter((value) => value === year || comparedYears.includes(value))
-  const categories = [...new Set(visibleYears.flatMap((value) => papers[section][value].map((set) => set.category)).filter(Boolean))].sort()
+  const selectedYears = yearsBySection[section] ?? [years[0]]
+  const visibleYears = years.filter((year) => selectedYears.includes(year))
+  const visiblePapers = visibleYears.map((year) => ({ year, paper: papers[section][year] }))
+  const categories = [...new Set(visiblePapers.flatMap(({ paper }) => paper.map((set) => set.category)).filter(Boolean))].sort()
   const activeCategory = categories.includes(category) ? category : ''
-  const columns = visibleYears.map((value) => ({
-    year: value,
-    items: papers[section][value].filter((set) => !activeCategory || set.category === activeCategory),
+  const columns = visiblePapers.map(({ year, paper }) => ({
+    year,
+    paper,
+    items: paper.filter((set) => !activeCategory || set.category === activeCategory),
   }))
   const [selected, setSelected] = useState([])
   const [minutes, setMinutes] = useState(0)
@@ -356,12 +355,30 @@ export default function XatPractice({ onComplete }) {
     setSelected((ids) => ids.includes(id) ? ids.filter((value) => value !== id) : [...ids, id])
   }
 
-  function toggleYear(value) {
-    setExtraYears((previous) => {
-      const values = previous[section] ?? []
-      const next = values.includes(value) ? values.filter((item) => item !== value) : [...values, value]
-      return { ...previous, [section]: next }
-    })
+  function changeSection(value) {
+    if (value === section) return
+    setSection(value)
+    setCategory('')
+    setSelected([])
+  }
+
+  function changeYears(nextYears) {
+    setYearsBySection((previous) => ({ ...previous, [section]: nextYears }))
+    setSelected((ids) => ids.filter((id) => nextYears.includes(sets[id].year)))
+    if (activeCategory && !nextYears.some((year) => papers[section][year].some((set) => set.category === activeCategory))) {
+      setCategory('')
+    }
+  }
+
+  function toggleYear(year) {
+    changeYears(selectedYears.includes(year)
+      ? selectedYears.filter((value) => value !== year)
+      : [...selectedYears, year])
+  }
+
+  function changeCategory(value) {
+    setCategory(value)
+    setSelected((ids) => ids.filter((id) => !value || sets[id].category === value))
   }
 
   const selectedQuestions = selected.reduce((total, id) => total + sets[id].questions.length, 0)
@@ -377,41 +394,41 @@ export default function XatPractice({ onComplete }) {
         <button type="button" onClick={() => setSaved(null)}>Discard session</button>
       </div>}
       <div className="xam-dm-settings">
-        <label>Section <select value={section} onChange={(event) => { setSection(event.target.value); setCategory('') }}>
-          {Object.entries(sections).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
-        </select></label>
-        <label>Paper <select value={year} onChange={(event) => {
-          setPaperYear((previous) => ({ ...previous, [section]: Number(event.target.value) }))
-          setCategory('')
-        }}>
-          {years.map((value) => <option key={value}>{value}</option>)}
-        </select></label>
+        <div className="xam-xat-sections" role="group" aria-label="XAT section">
+          {Object.entries(sections).map(([value, label]) => (
+            <button key={value} type="button" aria-pressed={section === value} onClick={() => changeSection(value)}>{label}</button>
+          ))}
+        </div>
         <label>Timer <select value={minutes} onChange={(event) => setMinutes(Number(event.target.value))}>
           <option value="0">Count up</option>
           {[5, 10, 20, 30, 45, 60].map((value) => <option key={value} value={value}>{value} minutes</option>)}
         </select></label>
-        {section === 'VALR' && <label>Question type <select value={activeCategory} onChange={(event) => setCategory(event.target.value)}>
+        {section === 'VALR' && <label>Question type <select value={activeCategory} onChange={(event) => changeCategory(event.target.value)}>
           <option value="">All types</option>
           {categories.map((type) => <option key={type}>{type}</option>)}
         </select></label>}
-        <button type="button" disabled={Boolean(saved)} onClick={() => start(paper.map(({ id }) => id))}>Start {year} paper</button>
       </div>
-      <div className="xam-xat-years" role="group" aria-label="Compare years">
-        <span>Compare years</span>
-        {years.map((value) => (
-          <button key={value} type="button" aria-pressed={visibleYears.includes(value)}
-            disabled={value === year} onClick={() => toggleYear(value)}>{value}</button>
+      <div className="xam-xat-years" role="group" aria-label="Select years">
+        <span>Select years</span>
+        {years.map((year) => (
+          <button key={year} type="button" aria-pressed={selectedYears.includes(year)} onClick={() => toggleYear(year)}>{year}</button>
         ))}
+        <button type="button" disabled={selectedYears.length === years.length} onClick={() => changeYears(years)}>Select all years</button>
+        <button type="button" disabled={!selectedYears.length} onClick={() => changeYears([])}>Clear years</button>
       </div>
       <div className="xam-xat-selection">
-        <span role="status">{selected.length} selected · {selectedQuestions} {selectedQuestions === 1 ? 'question' : 'questions'}</span>
+        <span role="status">{selected.length} {selected.length === 1 ? 'item' : 'items'} selected · {selectedQuestions} {selectedQuestions === 1 ? 'question' : 'questions'}</span>
         {selected.length > 0 && <button type="button" className="xam-xat-clear" onClick={() => setSelected([])}>Clear selection</button>}
         <button type="button" className="xam-xat-start" disabled={Boolean(saved) || !selected.length} onClick={() => start(selected)}>Start selected test</button>
       </div>
+      {!columns.length && <p className="xam-empty">Select at least one year to see its questions.</p>}
       <div className="xam-xat-columns" data-multiple={columns.length > 1} role="region" aria-label="Practice questions by year" tabIndex={columns.length > 1 ? 0 : undefined}>
-        {columns.map(({ year: columnYear, items }) => (
+        {columns.map(({ year: columnYear, paper, items }) => (
           <section className="xam-xat-year" key={columnYear} aria-labelledby={'xam-xat-year-' + columnYear}>
-            <h3 id={'xam-xat-year-' + columnYear}>{columnYear}</h3>
+            <div className="xam-xat-year-heading">
+              <h3 id={'xam-xat-year-' + columnYear}>{columnYear}</h3>
+              <button type="button" disabled={Boolean(saved)} onClick={() => start(paper.map(({ id }) => id))}>Start full {columnYear} paper</button>
+            </div>
             {items.length ? (
               <ul className="xam-dm-sets">
                 {items.map((set) => {
