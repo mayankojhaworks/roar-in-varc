@@ -1,9 +1,8 @@
 import { useState, useEffect, useLayoutEffect } from 'react'
 import { onAuthStateChanged, getRedirectResult } from 'firebase/auth'
-import { doc, getDoc, setDoc } from 'firebase/firestore'
 
-import { auth, db } from './firebase'
-import { useLocalStorage } from './hooks/useLocalStorage'
+import { auth } from './firebase'
+import { useAccountProgress } from './hooks/useAccountProgress'
 import { buildMissionCalendar } from './utils/missionCalendar'
 
 import AppShell from './components/AppShell'
@@ -20,7 +19,7 @@ import missionPlanRaw from './data/generated/missionPlan.json'
 const missionPlan = buildMissionCalendar(missionPlanRaw)
 
 export default function App() {
-  const [activeTab, setActiveTab] = useState('crucible')
+  const [uid, setUid] = useState(undefined)
   const [isDark, setIsDark] = useState(() => {
     try {
       return localStorage.getItem('roar-theme') === 'dark'
@@ -52,98 +51,20 @@ export default function App() {
     }
   }
 
-  // THE SWITCHBOARD: Controls the Test Launcher
-  const [pendingTestLaunch, setPendingTestLaunch] = useState(null)
-
-  const [missionState, setMissionState] = useLocalStorage('roar-in-varc-missions-cat-2027', {})
-  const [warRoomRecords, setWarRoomRecords] = useLocalStorage('roar-in-varc-war-room', [])
-
   useEffect(() => {
-    getRedirectResult(auth)
-      .then(async (result) => {
-        if (result && result.user) {
-          await fetchFromCloud(result.user.uid)
-        }
-      })
-      .catch((error) => {
-        console.error('Redirect catch error:', error)
-      })
-
-    const unsubscribe = onAuthStateChanged(auth, async (currentUser) => {
-
-      if (currentUser) {
-        await fetchFromCloud(currentUser.uid)
-      }
-    })
-
-    return () => unsubscribe()
+    const unsubscribe = onAuthStateChanged(auth, (user) => setUid(user?.uid ?? null))
+    getRedirectResult(auth).catch((error) => console.error('Sign-in redirect failed:', error))
+    return unsubscribe
   }, [])
 
-  const fetchFromCloud = async (uid) => {
-    try {
-      const snap = await getDoc(doc(db, 'users', uid))
+  return <Workspace key={uid === undefined ? 'loading' : uid === null ? 'guest' : 'user:' + uid}
+    uid={uid} isDark={isDark} onToggleTheme={toggleTheme} />
+}
 
-      if (snap.exists()) {
-        const data = snap.data()
-
-        if (data.cat2027MissionState) setMissionState(data.cat2027MissionState)
-        if (data.warRoomRecords) setWarRoomRecords(data.warRoomRecords)
-      }
-    } catch (error) {
-      console.error('Sync Error', error)
-    }
-  }
-
-  const pushToCloud = async (newMissions, newRecords) => {
-    if (!auth.currentUser) return
-
-    try {
-      await setDoc(
-        doc(db, 'users', auth.currentUser.uid),
-        {
-          cat2027MissionState: newMissions,
-          warRoomRecords: newRecords,
-          lastUpdated: new Date().toISOString(),
-        },
-        { merge: true }
-      )
-    } catch (error) {
-      console.error('Save Error', error)
-    }
-  }
-
-  const handleMissionUpdate = (dayNumber, patch) => {
-    setMissionState((prev) => {
-      const updated = {
-        ...prev,
-        [dayNumber]: {
-          ...(prev[dayNumber] || {}),
-          ...patch,
-        },
-      }
-
-      pushToCloud(updated, warRoomRecords)
-      return updated
-    })
-  }
-
-  const handleAddRecord = (record) => {
-    setWarRoomRecords((prev) => {
-      const updated = [...prev, record]
-
-      pushToCloud(missionState, updated)
-      return updated
-    })
-  }
-
-  const handleDeleteRecord = (recordId) => {
-    setWarRoomRecords((prev) => {
-      const updated = prev.filter((record) => record.id !== recordId)
-
-      pushToCloud(missionState, updated)
-      return updated
-    })
-  }
+function Workspace({ uid, isDark, onToggleTheme }) {
+  const [activeTab, setActiveTab] = useState('crucible')
+  const [pendingTestLaunch, setPendingTestLaunch] = useState(null)
+  const { missionState, warRoomRecords, syncError, updateMission, updateRecords } = useAccountProgress(uid)
 
   const handleOpenTest = (dayNum, type, index) => {
     setPendingTestLaunch({ dayNum, type, index })
@@ -151,7 +72,7 @@ export default function App() {
   }
 
   return (
-    <AppShell activeTab={activeTab} onTabChange={setActiveTab} isDark={isDark} onToggleTheme={toggleTheme}>
+    <AppShell activeTab={activeTab} onTabChange={setActiveTab} isDark={isDark} onToggleTheme={onToggleTheme}>
       <style>{`
         .tab-wrapper, .tab-relative, .smurfs-tab-host {
           height: 100%;
@@ -174,13 +95,14 @@ export default function App() {
       {activeTab === 'crucible' && (
         <div className="tab-wrapper">
           <div className="tab-scroll-area">
-            <MissionGrid
+            {syncError && <p role="status">Progress is saved in this browser. Account sync is unavailable.</p>}
+            {uid === undefined ? <p role="status">Loading your progress…</p> : <MissionGrid
               missions={missionPlan}
               missionState={missionState}
-              onMissionUpdate={handleMissionUpdate}
+              onMissionUpdate={updateMission}
               pendingTestLaunch={pendingTestLaunch}
               setPendingTestLaunch={setPendingTestLaunch}
-            />
+            />}
           </div>
         </div>
       )}
@@ -190,8 +112,8 @@ export default function App() {
         <div className="tab-relative">
           <WarRoom
             records={warRoomRecords}
-            onAddRecord={handleAddRecord}
-            onDeleteRecord={handleDeleteRecord}
+            onAddRecord={(record) => updateRecords((records) => [...records, record])}
+            onDeleteRecord={(id) => updateRecords((records) => records.filter((record) => record.id !== id))}
             missions={missionPlan}
             missionState={missionState}
             onOpenTest={handleOpenTest}
@@ -220,11 +142,11 @@ export default function App() {
       {/* TAB: QUANTS SMURFS — full-height independent practice workspace */}
       {activeTab === 'quants-smurfs' && (
         <div className="smurfs-tab-host">
-          <QuantsSmurfs isDark={isDark} onToggleTheme={toggleTheme} onBack={() => setActiveTab('crucible')} />
+          <QuantsSmurfs isDark={isDark} onToggleTheme={onToggleTheme} onBack={() => setActiveTab('crucible')} />
         </div>
       )}
 
-      {activeTab === 'xammunition' && <Xammunition isDark={isDark} onToggleTheme={toggleTheme} onBack={() => setActiveTab('crucible')} />}
+      {activeTab === 'xammunition' && <Xammunition isDark={isDark} onToggleTheme={onToggleTheme} onBack={() => setActiveTab('crucible')} />}
     </AppShell>
   )
 }

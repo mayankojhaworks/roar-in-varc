@@ -1,5 +1,8 @@
 import { lazy, Suspense, useEffect, useState } from 'react'
 import { useLocalStorage } from '../../hooks/useLocalStorage'
+import { useTrackingClock } from '../../hooks/useTrackingClock'
+import { useTrackingRecords } from '../../hooks/useTrackingRecords'
+import { isTrackingLocked, trackingValue } from '../../utils/tracking'
 import { HEADER_CTA_HREF } from '../../utils/constants'
 import crSource from '../../../content/raw/cr.txt?raw'
 import campusPhoto from './xlri-campus.webp'
@@ -36,6 +39,7 @@ function CrPractice({ day, today, responses, onMark, onToday }) {
   const questions = dailyQuestions(crPool, day)
   const score = scoreDay(responses)
   const past = day !== today
+  const now = useTrackingClock(Object.values(responses).map((record) => record?.editUntil))
 
   return (
     <section className="xam-panel" aria-labelledby="xam-cr-title">
@@ -49,22 +53,27 @@ function CrPractice({ day, today, responses, onMark, onToday }) {
       <DayMetrics score={score} />
       <p className="xam-meta" aria-live="polite">{score.marked} of {questions.length} marked. Accuracy uses correct and wrong responses.</p>
       <ol className="xam-cr-list">
-        {questions.map(({ id, title, url }, index) => (
-          <li key={id}>
+        {questions.map(({ id, title, url }, index) => {
+          const value = trackingValue(responses[id])
+          const locked = isTrackingLocked(responses[id], now)
+          return <li key={id}>
             <a href={url} target="_blank" rel="noopener noreferrer">
               <span className="xam-item-number">{index + 1}</span>
               <span>{title} <span aria-hidden="true" className="xam-external">↗</span></span>
             </a>
-            <div className="xam-outcomes" role="group" aria-label={'Mark question ' + (index + 1)}>
+            <div className="xam-outcomes tracking-control" role="group" aria-label={'Mark question ' + (index + 1)}
+              data-tracking-locked={locked} data-tracking-tone={value?.toLowerCase()}>
               {OUTCOMES.map((outcome) => (
                 <button key={outcome} type="button" data-outcome={outcome.toLowerCase()}
-                  aria-pressed={responses[id] === outcome} onClick={() => onMark(id, outcome)}>
+                  className={value === outcome ? 'tracking-value' : undefined} disabled={locked}
+                  aria-pressed={value === outcome} onClick={() => onMark(id, outcome)}>
                   {outcome}
                 </button>
               ))}
+              {value && <small className="tracking-status">{locked ? 'Locked' : '10-second edit window'}</small>}
             </div>
           </li>
-        ))}
+        })}
       </ol>
       <p className="xam-meta">Your CR record is saved in this browser.</p>
     </section>
@@ -73,7 +82,7 @@ function CrPractice({ day, today, responses, onMark, onToday }) {
 
 function SessionHistory({ records, rcRecords, onSelect, onSelectRc, exams, onReview }) {
   const days = [
-    ...Object.keys(records).map((day) => ({ day, type: 'CR', score: scoreDay(records[day]) })),
+    ...Object.keys(records).map((day) => ({ day, type: 'CR', score: scoreDay(records[day]) })).filter(({ score }) => score.marked),
     ...Object.keys(rcRecords).map((day) => ({ day, type: 'RC', score: rcScore(rcRecords[day]) })),
   ].sort((a, b) => b.day.localeCompare(a.day))
   return (
@@ -115,8 +124,8 @@ export default function Xammunition({ onBack, isDark, onToggleTheme }) {
   const [today, setToday] = useState(indiaDate)
   const [selectedDay, setSelectedDay] = useState(null)
   const [selectedRcDay, setSelectedRcDay] = useState(null)
-  const [rcRecords, setRcRecords] = useLocalStorage('roar-xammunition-gmat-rc-v1', {})
-  const [records, setRecords] = useLocalStorage('roar-xammunition-gmat-cr-v1', {})
+  const [rcRecords, saveRc] = useTrackingRecords('roar-xammunition-gmat-rc-v1')
+  const [records, saveCr] = useTrackingRecords('roar-xammunition-gmat-cr-v1')
   const [exams, setExams] = useLocalStorage('roar-xammunition-dm-history-v1', [])
   const [examReview, setExamReview] = useState(null)
   const day = selectedDay ?? today
@@ -132,20 +141,8 @@ export default function Xammunition({ onBack, isDark, onToggleTheme }) {
     }
   }, [])
 
-  function saveRc(date, id, result) {
-    setRcRecords((previous) => ({ ...previous, [date]: { ...previous[date], [id]: result } }))
-  }
-
   function mark(id, outcome) {
-    setRecords((previous) => {
-      const next = { ...previous }
-      const responses = { ...next[day] }
-      if (responses[id] === outcome) delete responses[id]
-      else responses[id] = outcome
-      if (Object.keys(responses).length) next[day] = responses
-      else delete next[day]
-      return next
-    })
+    saveCr(day, id, (current) => current === outcome ? null : outcome)
   }
 
   return (
