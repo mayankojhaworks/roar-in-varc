@@ -1,3 +1,5 @@
+import { trackingValue } from '../../utils/tracking.js'
+
 const DAY = 86_400_000
 const INDIA_OFFSET = 330 * 60_000
 const ROTATION_START = Date.UTC(2026, 11, 7) / DAY
@@ -50,7 +52,7 @@ export function dailyQuestions(pool, day, count = DAILY_CR_COUNT) {
 }
 
 export function scoreDay(responses) {
-  const values = Object.values(responses)
+  const values = Object.values(responses).map(trackingValue)
   const correct = values.filter((value) => value === 'Correct').length
   const wrong = values.filter((value) => value === 'Wrong').length
   const skipped = values.filter((value) => value === 'Skipped').length
@@ -63,11 +65,12 @@ export function scoreDay(responses) {
 }
 
 export function rcPercent(result) {
-  return typeof result === 'number' ? result : result.correct / result.total * 100
+  const value = trackingValue(result)
+  return typeof value === 'number' ? value : value.correct / value.total * 100
 }
 
 export function rcScore(records) {
-  const passages = Object.values(records)
+  const passages = Object.values(records).filter((record) => trackingValue(record) != null)
   const sum = passages.reduce((total, result) => total + rcPercent(result), 0)
   return { count: passages.length, sum, accuracy: passages.length ? Math.round(sum / passages.length) + '%' : '—' }
 }

@@ -141,3 +141,40 @@
   top: auto;
   bottom: calc(100% + 4px);
 }
+
+.tracking-control {
+  --tracking-bg: #e9e8e1;
+  --tracking-ink: #38362e;
+  --tracking-border: #8c897e;
+}
+
+.tracking-control[data-tracking-tone="correct"] { --tracking-bg: #dcefdc; --tracking-ink: #1b4c29; --tracking-border: #628669; }
+.tracking-control[data-tracking-tone="wrong"] { --tracking-bg: #f8e0d9; --tracking-ink: #6a3026; --tracking-border: #a86756; }
+.tracking-control[data-tracking-tone="partial"] { --tracking-bg: #fff0c8; --tracking-ink: #583c0d; --tracking-border: #a37b35; }
+
+:root[data-theme="dark"] .tracking-control { --tracking-bg: #35342c; --tracking-ink: #e4decf; --tracking-border: #8c897e; }
+:root[data-theme="dark"] .tracking-control[data-tracking-tone="correct"] { --tracking-bg: #263d2c; --tracking-ink: #c4eac9; --tracking-border: #628669; }
+:root[data-theme="dark"] .tracking-control[data-tracking-tone="wrong"] { --tracking-bg: #482b26; --tracking-ink: #ffcabd; --tracking-border: #a86756; }
+:root[data-theme="dark"] .tracking-control[data-tracking-tone="partial"] { --tracking-bg: #433420; --tracking-ink: #f5d99a; --tracking-border: #a37b35; }
+
+.tracking-status { display: block; color: inherit; font-size: .65rem; line-height: 1.3; }
+.daily-completion { display: grid; justify-items: end; gap: 3px; }
+.xam-outcomes .tracking-status { flex-basis: 100%; text-align: end; }
+.xam-rc-slider .tracking-status { text-align: end; }
+.tracking-control .tracking-value, .tracking-value.tracking-control {
+  transition: background-color 1s ease, color 1s ease, border-color 1s ease;
+}
+
+.tracking-control[data-tracking-locked="true"] .tracking-value,
+.tracking-control.tracking-value[data-tracking-locked="true"] {
+  background-color: var(--tracking-bg) !important;
+  color: var(--tracking-ink) !important;
+  border-color: var(--tracking-border) !important;
+  opacity: 1;
+}
+
+.tracking-control[data-tracking-locked="true"] :is(button, input):disabled { cursor: default !important; }
+
+@media (prefers-reduced-motion: reduce) {
+  .tracking-control .tracking-value, .tracking-value.tracking-control { transition: none; }
+}

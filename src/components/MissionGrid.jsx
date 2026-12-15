@@ -6,6 +6,8 @@ import { doc, getDoc, setDoc, updateDoc, deleteField } from 'firebase/firestore'
 import { onAuthStateChanged } from 'firebase/auth'
 import pyqData from '../data/pyqDataV4.json'
 import { CAT_2027_PLAN_START_DATE, CAT_2027_TARGET_DATE } from '../utils/constants'
+import { useTrackingClock } from '../hooks/useTrackingClock'
+import { isTrackingLocked } from '../utils/tracking'
 import { getCalendarDaysBetween, getIndiaDateKey } from '../utils/missionCalendar'
 
 const WEEKDAY_LABELS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
@@ -247,6 +249,13 @@ export default function MissionGrid({ missions, missionState, onMissionUpdate, p
   const selectedMission = selectedWeek?.slots.find((mission) => mission?.dayNumber === selectedDay) || selectedWeek?.slots.find(Boolean) || enrichedMissions[0]
   const selectedMissionState = missionState[selectedMission?.dayNumber] || { completed: false, crRemarks1: '', crRemarks2: '', vaRemarks1: '', vaRemarks2: '', rcRemarks1: '', rcRemarks2: '', pyqAnswers: {}, pyqTimers: {} }
 
+  const completionDeadline = selectedMissionState.completionEditUntil
+  const completionNow = useTrackingClock([completionDeadline])
+  const completionLocked = isTrackingLocked({
+    value: selectedMissionState.completed,
+    editUntil: completionDeadline,
+  }, completionNow)
+
   const contentDayNumber = selectedMission?.contentDayNumber
   useEffect(() => {
     if (!contentDayNumber) return
@@ -354,7 +363,7 @@ export default function MissionGrid({ missions, missionState, onMissionUpdate, p
   const closePyqModal = () => {
     if (activePyq && !isSubmitted) {
       const testKey = activePyq.type === 'VA' ? activePyq.data.id : activePyq.data.passage;
-      updateField('pyqTimers', { ...(selectedMissionState.pyqTimers || {}), [testKey]: timeLeft });
+      updateField('pyqTimers', { [testKey]: timeLeft });
     }
     setActivePyq(null);
   }
@@ -381,7 +390,7 @@ export default function MissionGrid({ missions, missionState, onMissionUpdate, p
           });
       }
 
-      updateField('pyqAnswers', { ...(selectedMissionState.pyqAnswers || {}), ...newAnswers });
+      if (Object.keys(newAnswers).length) updateField('pyqAnswers', newAnswers);
       setIsSubmitted(true);
   }
 
@@ -673,9 +682,16 @@ export default function MissionGrid({ missions, missionState, onMissionUpdate, p
         <div className="reading-container island sketch-border">
             <h2 className="panel-title">
                 <span>Reading <span style={{opacity: 0.6, fontSize: '0.85rem'}}>Day {selectedMission.dayNumber}</span></span>
-                <button onClick={() => updateField('completed', !selectedMissionState.completed)} className={`done-btn ${selectedMissionState.completed ? 'completed' : ''}`}>
+                <span className="tracking-control daily-completion" data-tracking-locked={completionLocked} data-tracking-tone="correct">
+                  <button type="button" disabled={completionLocked} aria-pressed={Boolean(selectedMissionState.completed)}
+                    onClick={() => updateField('completed', !selectedMissionState.completed)}
+                    className="done-btn tracking-value">
                     {selectedMissionState.completed ? '✓ DONE' : 'MARK AS DONE'}
-                </button>
+                  </button>
+                  {selectedMissionState.completed && <small className="tracking-status">
+                    {completionLocked ? 'Locked' : '10-second edit window'}
+                  </small>}
+                </span>
             </h2>
             {selectedMission.articles?.map((article, index) => (
                 <div className="reading-item" key={index}>
