@@ -1,0 +1,26 @@
+// Merge this match block inside the existing match /databases/{database}/documents.
+// Firestore evaluates overlapping matches with OR. Existing broader matches must
+// also restrict this path to the owner before enabling production sync.
+match /users/{uid}/xammunition/{entryId} {
+  function isOwner() {
+    return request.auth != null && request.auth.uid == uid;
+  }
+
+  function isProgressRecord() {
+    let entry = request.resource.data;
+    return entry.record is map &&
+      ((entry.kind == 'exam' && entry.record.sessionId is string
+          && entryId == 'exam:' + entry.record.sessionId
+          && entry.keys().hasOnly(['kind', 'record']))
+        || (entry.kind in ['cr', 'rc', 'reviews'] && entry.key is string
+          && entryId == entry.kind + ':' + entry.key
+          && entry.keys().hasOnly(['kind', 'key', 'record'])));
+  }
+
+  allow read: if isOwner();
+  allow create: if isOwner() && isProgressRecord();
+  allow update: if isOwner() && isProgressRecord()
+    && resource.data.kind != 'exam'
+    && request.resource.data.kind == resource.data.kind
+    && request.resource.data.key == resource.data.key;
+}
