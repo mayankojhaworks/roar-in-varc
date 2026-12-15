@@ -4,6 +4,7 @@ import { HEADER_CTA_HREF } from '../../utils/constants'
 import crSource from '../../../content/raw/cr.txt?raw'
 import campusPhoto from './xlri-campus.webp'
 import ThemeToggle from '../ThemeToggle'
+import FullscreenToggle from '../FullscreenToggle'
 import PreparationMirror from './PreparationMirror'
 import RcPractice from './RcPractice'
 import { dailyQuestions, examCountdown, formatDay, indiaDate, OUTCOMES, parseCrLinks, rcScore, scoreDay } from './practice'
@@ -118,8 +119,6 @@ export default function Xammunition({ onBack, isDark, onToggleTheme }) {
   const [records, setRecords] = useLocalStorage('roar-xammunition-gmat-cr-v1', {})
   const [exams, setExams] = useLocalStorage('roar-xammunition-dm-history-v1', [])
   const [examReview, setExamReview] = useState(null)
-  const [isFullscreen, setIsFullscreen] = useState(() => Boolean(document.fullscreenElement))
-  const [fullscreenError, setFullscreenError] = useState('')
   const day = selectedDay ?? today
   const rcDay = selectedRcDay ?? today
 
@@ -132,33 +131,6 @@ export default function Xammunition({ onBack, isDark, onToggleTheme }) {
       window.removeEventListener('focus', refresh)
     }
   }, [])
-
-  useEffect(() => {
-    const syncFullscreen = () => {
-      setIsFullscreen(Boolean(document.fullscreenElement))
-      setFullscreenError('')
-    }
-    document.addEventListener('fullscreenchange', syncFullscreen)
-    return () => document.removeEventListener('fullscreenchange', syncFullscreen)
-  }, [])
-
-  async function toggleFullscreen() {
-    setFullscreenError('')
-    try {
-      // Use the same fullscreen root as XAT Practice so its exam portal stays visible.
-      if (document.fullscreenElement) await document.exitFullscreen()
-      else await document.documentElement.requestFullscreen()
-    } catch {
-      setFullscreenError('Could not change full-screen mode.')
-    }
-  }
-
-  function backToRoar() {
-    if (document.fullscreenElement === document.documentElement) {
-      document.exitFullscreen().catch(() => {})
-    }
-    onBack()
-  }
 
   function saveRc(date, id, result) {
     setRcRecords((previous) => ({ ...previous, [date]: { ...previous[date], [id]: result } }))
@@ -179,16 +151,12 @@ export default function Xammunition({ onBack, isDark, onToggleTheme }) {
   return (
     <section className="xam-workspace" aria-label="Xammunition">
       <div className="xam-workspace-bar">
-        <button type="button" onClick={backToRoar}>Back to Roar in VARC</button>
+        <button type="button" onClick={onBack}>Back to Roar in VARC</button>
         <div className="xam-workspace-actions">
           <PreparationMirror exams={exams} crRecords={records} rcRecords={rcRecords} />
-          <button type="button" onClick={toggleFullscreen} disabled={!document.fullscreenEnabled}
-            title={document.fullscreenEnabled ? undefined : 'Full screen is unavailable in this browser'}>
-            {isFullscreen ? 'Exit Full Screen' : 'Full Screen'}
-          </button>
+          <FullscreenToggle />
         </div>
         <ThemeToggle isDark={isDark} onToggle={onToggleTheme} />
-        {fullscreenError && <small className="xam-fullscreen-error" role="status">{fullscreenError}</small>}
       </div>
       <div className="xam-page">
         <div className="xam-wrap">

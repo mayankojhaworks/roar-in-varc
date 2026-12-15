@@ -36,10 +36,6 @@
   gap: 6px;
   margin-inline-start: auto;
 }
-.xam-fullscreen-error {
-  flex-basis: 100%;
-  text-align: end;
-}
 .xam-workspace-bar button {
   padding: 7px 13px;
   border: 1px solid var(--xam-line);
@@ -221,7 +217,6 @@
   .xam-workspace-bar > button:first-child { justify-self: start; }
   .xam-workspace-bar > .theme-btn { grid-column: 2; grid-row: 1; }
   .xam-workspace-actions { grid-column: 1 / -1; margin-inline-start: 0; }
-  .xam-fullscreen-error { grid-column: 1 / -1; }
   .xam-wrap { width: calc(100% - 16px); margin-top: 8px; }
   .xam-panel { padding: 10px; }
   .xam-outcomes { flex-wrap: wrap; }

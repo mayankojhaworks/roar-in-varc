@@ -3,7 +3,8 @@ import { onAuthStateChanged } from 'firebase/auth'
 import { auth, logout } from '../firebase' 
 import SectionTabs from './SectionTabs'
 import AuthModal from './AuthModal' 
-import ThemeToggle from './ThemeToggle' 
+import ThemeToggle from './ThemeToggle'
+import FullscreenToggle from './FullscreenToggle'
 import { HEADER_CTA_HREF } from '../utils/constants'
 
 export default function GlobalHeader({ activeTab, onTabChange, isDark, onToggleTheme }) {
@@ -35,7 +36,10 @@ export default function GlobalHeader({ activeTab, onTabChange, isDark, onToggleT
 
       {/* Controls & Sync Area */}
       <div className="header-controls">
-        <ThemeToggle isDark={isDark} onToggle={onToggleTheme} />
+        <div className="header-display-controls">
+          <ThemeToggle isDark={isDark} onToggle={onToggleTheme} />
+          <FullscreenToggle />
+        </div>
         <a href={HEADER_CTA_HREF} target="_blank" rel="noreferrer" className="linkedin-btn">
           Connect on LinkedIn
         </a>
@@ -71,6 +75,7 @@ export default function GlobalHeader({ activeTab, onTabChange, isDark, onToggleT
         }
 
         .header-controls { position: relative; z-index: 2; display: flex; gap: 20px; align-items: center; }
+        .header-display-controls { display: flex; align-items: center; gap: 8px; }
         .sync-area { border-left: 1.5px dashed #8884; padding-left: 20px; display: flex; align-items: center; }
 
         .linkedin-btn { 
