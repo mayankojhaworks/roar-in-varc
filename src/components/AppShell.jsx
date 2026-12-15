@@ -1,6 +1,6 @@
 import GlobalHeader from './GlobalHeader'
 
-export default function AppShell({ activeTab, onTabChange, children }) {
+export default function AppShell({ activeTab, onTabChange, isDark, onToggleTheme, children }) {
   const hideHeader = activeTab === 'quants-smurfs' || activeTab === 'xammunition'
   return (
     <>
@@ -102,7 +102,7 @@ export default function AppShell({ activeTab, onTabChange, children }) {
                 margin-bottom: 10px !important;
             }
 
-            .top-nav button {
+            .top-nav .nav-links-container button {
                 /* Forcing the strict desktop font explicitly */
                 font-family: 'Architects Daughter', cursive, var(--font-sketch) !important;
                 font-size: 0.65rem !important; /* Shrunk slightly to fit beautifully in 1 row */
@@ -122,13 +122,24 @@ export default function AppShell({ activeTab, onTabChange, children }) {
                 transition: all 0.2s !important;
             }
 
-            .top-nav button.active-nav-btn {
+            :root[data-theme="dark"] .top-nav .nav-links-container button {
+                background: #202020 !important;
+                color: var(--main-charcoal) !important;
+                border-color: #424242 !important;
+            }
+
+            .top-nav .nav-links-container button.active-nav-btn {
                 border: 1.5px solid var(--main-charcoal) !important;
                 background: var(--hover-peach) !important;
                 color: white !important;
                 font-weight: bold !important;
                 box-shadow: 2px 2px 0px var(--main-charcoal) !important;
                 transform: scale(1.02);
+            }
+
+            :root[data-theme="dark"] .top-nav .nav-links-container button.active-nav-btn {
+                background: var(--hover-peach) !important;
+                color: #24201e !important;
             }
         }
       `}</style>
@@ -138,7 +149,7 @@ export default function AppShell({ activeTab, onTabChange, children }) {
           
           <div className={`roar-header-curtain${hideHeader ? ' is-hidden' : ''}`} aria-hidden={hideHeader} inert={hideHeader}>
             <div className="roar-header-inner">
-              <GlobalHeader activeTab={activeTab} onTabChange={onTabChange} />
+              <GlobalHeader activeTab={activeTab} onTabChange={onTabChange} isDark={isDark} onToggleTheme={onToggleTheme} />
             </div>
           </div>
 

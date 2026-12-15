@@ -5,6 +5,9 @@
   --xam-muted: #54635a;
   --xam-line: #dedfd5;
   --xam-green: #183d30;
+  --xam-tint: #edf2e7;
+  --xam-active: #e6eee5;
+  --xam-hover: #e1ebdb;
   height: 100%;
   min-height: 0;
   display: flex;
@@ -28,6 +31,7 @@
 }
 .xam-workspace-actions {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 6px;
   margin-inline-start: auto;
@@ -40,11 +44,11 @@
   padding: 7px 13px;
   border: 1px solid var(--xam-line);
   border-radius: 999px;
-  background: #edf2e7;
+  background: var(--xam-tint);
   color: var(--xam-green);
   font: 700 .83rem/1.4 system-ui, sans-serif;
 }
-.xam-workspace-bar button:hover { background: #e1ebdb; }
+.xam-workspace-bar button:hover { background: var(--xam-hover); }
 .xam-workspace-bar button:focus-visible { outline: 3px solid #688d3e; outline-offset: 3px; }
 .xam-page {
   flex: 1;
@@ -67,7 +71,7 @@
   isolation: isolate;
   overflow: hidden;
   color: #fffefa;
-  background: var(--xam-green);
+  background: #183d30;
   border-radius: 16px;
   display: flex;
   justify-content: space-between;
@@ -163,14 +167,14 @@
   line-height: 1.25;
   overflow-wrap: anywhere;
 }
-.xam-rc-slider { margin: 0 7px 5px; padding: 3px 7px 0; background: #edf2e7; border-radius: 6px; }
+.xam-rc-slider { margin: 0 7px 5px; padding: 3px 7px 0; background: var(--xam-tint); border-radius: 6px; }
 .xam-rc-slider > div { display: flex; align-items: center; justify-content: space-between; gap: 6px; font-size: .76rem; }
 .xam-rc-slider label { color: var(--xam-muted); }
 .xam-rc-slider output { font-weight: 700; color: var(--xam-green); font-variant-numeric: tabular-nums; }
 .xam-rc-slider input[type=range] { display: block; width: 100%; height: 24px; margin: 0; padding: 0; border: 0; background: transparent; accent-color: var(--xam-green); cursor: pointer; }
 .xam-rc-slider[data-logged=false] input[type=range] { accent-color: var(--xam-muted); }
 .xam-rc-panel .xam-rc-summary { color: var(--xam-green); font-weight: 650; }
-.xam-rc-grid a:hover { background: #edf2e7; }
+.xam-rc-grid a:hover { background: var(--xam-tint); }
 .xam-rc-grid a:hover, .xam-cr-list a:hover { text-decoration: underline; }
 .xam-rc-sr { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
 .xam-item-number {
@@ -178,7 +182,7 @@
   padding: 4px 5px;
   border-radius: 7px;
   text-align: center;
-  background: #e6eee5;
+  background: var(--xam-active);
   color: var(--xam-green);
   font-size: .78rem;
   font-weight: 750;
@@ -189,7 +193,7 @@
 
 .xam-pagination { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 15px; font-size: .88rem; color: var(--xam-muted); }
 .xam-metrics { display: grid; gap: 7px; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 16px 0 0; max-width: 550px; }
-.xam-metrics div { background: #edf2e7; border-radius: 9px; padding: 9px; display: flex; flex-direction: column-reverse; }
+.xam-metrics div { background: var(--xam-tint); border-radius: 9px; padding: 9px; display: flex; flex-direction: column-reverse; }
 .xam-metrics dt { font-size: .76rem; color: var(--xam-muted); }
 .xam-metrics dd { font-size: clamp(1rem, 4vw, 1.55rem); font-weight: 750; font-variant-numeric: tabular-nums; }
 .xam-cr-list, .xam-days { list-style: none; margin: 12px 0 0; padding: 0; }
@@ -255,7 +259,7 @@
 @keyframes xam-mirror-exit { to { opacity: 0; } }
 .xam-mirror-heading { display: flex; justify-content: space-between; align-items: start; gap: 9px; }
 .xam-mirror-metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin: 12px 0; }
-.xam-mirror-metrics > div { display: flex; flex-direction: column-reverse; background: #edf2e7; border-radius: 7px; padding: 7px; }
+.xam-mirror-metrics > div { display: flex; flex-direction: column-reverse; background: var(--xam-tint); border-radius: 7px; padding: 7px; }
 .xam-mirror dd { margin: 0; font-variant-numeric: tabular-nums; }
 .xam-mirror-metrics dd { font-weight: 750; }
 .xam-mirror-metrics dt { font-size: .72rem; color: var(--xam-muted); }
@@ -273,3 +277,20 @@
   .xam-nav { margin-bottom: 7px; }
   .xam-hero h1 { margin: 3px 0; }
 }
+
+:root[data-theme="dark"] .xam-workspace {
+  --xam-paper: #111813;
+  --xam-white: #19231d;
+  --xam-ink: #e8f1e9;
+  --xam-muted: #b2c3b6;
+  --xam-line: #394b3f;
+  --xam-green: #acd9b9;
+  --xam-tint: #25372c;
+  --xam-active: #2b4033;
+  --xam-hover: #31483a;
+}
+
+:root[data-theme="dark"] .xam-outcomes button[aria-pressed=true][data-outcome=correct] { background: #263d2c; color: #c4eac9; }
+:root[data-theme="dark"] .xam-outcomes button[aria-pressed=true][data-outcome=wrong] { background: #482b26; color: #ffcabd; }
+:root[data-theme="dark"] .xam-outcomes button[aria-pressed=true][data-outcome=skipped] { background: #35342c; color: #e4decf; }
+:root[data-theme="dark"] .xam-dialog::backdrop { background: #000a; }
