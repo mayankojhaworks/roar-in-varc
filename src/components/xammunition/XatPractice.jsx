@@ -1,29 +1,11 @@
-import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { createDraft, elapsedAt, openVisit, recordFlag, recordResponse, recordTime } from './sessionRecording'
-const sections = { VALR: 'VALR', DM: 'Decision Making' }
-const papers = { DM: {}, VALR: {} }
-function addPapers(section, files) {
-  for (const paper of Object.values(files)) papers[section][paper[0].year] = paper
-}
-addPapers('DM', import.meta.glob('./dm/*.json', { eager: true, import: 'default' }))
-addPapers('VALR', import.meta.glob('./valr/*.json', { eager: true, import: 'default' }))
-const sets = Object.fromEntries(Object.values(papers).flatMap((years) => Object.values(years).flat().map((set) => [set.id, set])))
+import { papers, questionList, sections, sets } from './questionBank'
+import { buildAttemptIndex, clock, describeExposure } from './reviewData'
+import ReviewWorkspace from './ReviewWorkspace'
+
 const letters = 'ABCDE'
-
-function clock(seconds) {
-  const value = Math.max(0, Math.floor(seconds))
-  return Math.floor(value / 60) + ':' + String(value % 60).padStart(2, '0')
-}
-
-function questionList(ids) {
-  return ids.flatMap((reference) => {
-    const [id, number] = reference.split('#')
-    const set = sets[id]
-    const selected = number ? set.questions.filter((question) => question.number === Number(number)) : set.questions
-    return selected.map((question) => ({ ...question, id: id + '-' + question.number, set }))
-  })
-}
 
 function sessionLabel(questions) {
   const types = new Set(questions.map((question) => question.set.section ?? 'DM'))
@@ -203,52 +185,13 @@ function Exam({ run, questions, seconds, storageError, onChoose, onJump, onFlag,
   )
 }
 
-export function XatReview({ session, onBack, onReveal }) {
-  const questions = questionList(session.ids)
-  const [index, setIndex] = useState(0)
-  const question = questions[index]
-  const answer = session.questions?.[question.id]?.answer ?? question.answer
-  const { correct, wrong, skipped, score } = session
-  useEffect(() => {
-    onReveal(session.sessionId, question.id)
-  }, [onReveal, session.sessionId, question.id])
-  return (
-    <section className="xam-panel xam-dm-review">
-      <div className="xam-heading">
-        <div><h2>{sessionLabel(questions)} results</h2><p>{session.expired ? 'Time limit reached' : 'Session complete'} · {clock(session.elapsed)} elapsed</p></div>
-        <button type="button" onClick={onBack}>Back</button>
-      </div>
-      <dl className="xam-metrics">
-        <div><dt>Score</dt><dd>{score} / {questions.length}</dd></div>
-        <div><dt>Correct</dt><dd>{correct}</dd></div>
-        <div><dt>Wrong</dt><dd>{wrong}</dd></div>
-        <div><dt>Unanswered</dt><dd>{skipped}</dd></div>
-      </dl>
-      <p className="xam-meta">Practice marking gives +1 for a correct answer and −0.25 for a wrong answer.</p>
-      <div className="xam-dm-review-nav">
-        <label>Review question <select value={index} onChange={(event) => setIndex(Number(event.target.value))}>
-          {questions.map((item, i) => <option value={i} key={item.id}>{i + 1} · {item.set.year} Q{item.number}</option>)}
-        </select></label>
-      </div>
-      {question.set.passage.length > 0 && <details key={question.set.id}>
-        <summary>{question.set.section === 'VALR' ? 'Read passage' : 'Read caselet'}</summary>
-        <Paragraphs lines={question.set.passage} verse={question.set.category === 'Poetry'} />
-      </details>}
-      <div className="xam-dm-review-body"><Paragraphs lines={question.body} /></div>
-      <ol type="A" className="xam-dm-review-options">
-        {question.options.map((option, i) => (
-          <li key={letters[i]} data-review={letters[i] === answer ? 'correct' : letters[i] === session.answers[question.id] ? 'wrong' : undefined}>
-            <Paragraphs lines={option} />
-          </li>
-        ))}
-      </ol>
-      <p className="xam-dm-answer"><strong>Correct answer {answer}</strong> · Your answer {session.answers[question.id] ?? '—'} · Time {clock(session.times?.[question.id] ?? 0)}</p>
-      <div className="xam-dm-review-body"><Paragraphs lines={question.solution} /></div>
-    </section>
-  )
+export function XatReview(props) {
+  const questions = questionList(props.session.ids)
+  return <ReviewWorkspace {...props} questions={questions} renderContent={(lines, verse) => <Paragraphs lines={lines} verse={verse} />}
+    label={props.session.label ?? sessionLabel(questions)} />
 }
 
-export default function XatPractice({ saved, update, onReveal, storageError }) {
+export default function XatPractice({ saved, update, store, storageError }) {
   const [section, setSection] = useState('VALR')
   const [yearsBySection, setYearsBySection] = useState({})
   const [category, setCategory] = useState('')
@@ -269,6 +212,9 @@ export default function XatPractice({ saved, update, onReveal, storageError }) {
   const active = Boolean(runToken && saved?.runToken === runToken)
   const [now, setNow] = useState(0)
   const [review, setReview] = useState(null)
+  const showingSetup = !active && !review
+  const attemptIndex = useMemo(() => showingSetup ? buildAttemptIndex(store.exams, store.reviews) : null,
+    [showingSetup, store.exams, store.reviews])
   const ownsFullscreen = useRef(false)
   const questions = saved ? questionList(saved.ids) : []
   const seconds = active ? elapsedAt(saved, now) : saved?.elapsed ?? 0
@@ -384,7 +330,7 @@ export default function XatPractice({ saved, update, onReveal, storageError }) {
     onFlag={(id) => changeDraft((draft) => recordFlag(draft, id, Date.now()))}
     onJump={jump} onExit={exit} onSubmit={() => finish()} />
 
-  if (review) return <XatReview session={review} onReveal={onReveal} onBack={() => setReview(null)} />
+  if (review) return <XatReview session={review} store={store} update={update} onBack={() => setReview(null)} />
 
   function toggle(id) {
     setSelected((ids) => ids.includes(id) ? ids.filter((value) => value !== id) : [...ids, id])
@@ -469,15 +415,17 @@ export default function XatPractice({ saved, update, onReveal, storageError }) {
                 {items.map((set) => {
                   const first = set.questions[0].number
                   const last = set.questions.at(-1).number
+                  const exposure = set.questions.map(({ number }) => describeExposure(attemptIndex.get(set.id + '-' + number)))
+                  const seen = exposure.filter((status) => status !== 'Never attempted').length
                   return (
                     <li key={set.id} className="xam-xat-set">
                       <label><input type="checkbox" checked={selected.includes(set.id)} onChange={() => toggle(set.id)} />
-                        <span><strong>{columnYear} · {set.title}</strong><span className="xam-dm-line">{set.category ? set.category + ' · ' : ''}{first === last ? 'Q' + first : 'Q' + first + '–' + last + ' · ' + set.questions.length + ' questions'}</span></span>
+                        <span><strong>{columnYear} · {set.title}</strong><span className="xam-dm-line">{set.category ? set.category + ' · ' : ''}{first === last ? 'Q' + first : 'Q' + first + '–' + last + ' · ' + set.questions.length + ' questions'}</span><span className="xam-dm-line">{first === last ? exposure[0] : seen + '/' + set.questions.length + ' in history'}</span></span>
                       </label>
                       <div className="xam-xat-set-actions">
-                        {section === 'VALR' && first !== last && <details>
+                        {first !== last && <details>
                           <summary>Choose a question</summary>
-                          {set.questions.map(({ number }) => <button key={number} type="button" disabled={Boolean(saved)} onClick={() => enter([set.id + '#' + number], 'single-question')}>Practise Q{number}</button>)}
+                          {set.questions.map(({ number }, i) => <button key={number} type="button" disabled={Boolean(saved)} onClick={() => enter([set.id + '#' + number], 'single-question')}>Practise Q{number} · {exposure[i]}</button>)}
                         </details>}
                         <button type="button" disabled={Boolean(saved)} onClick={() => enter([set.id], 'single-set')}>Practise</button>
                       </div>

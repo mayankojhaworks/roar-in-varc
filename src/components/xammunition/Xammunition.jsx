@@ -1,4 +1,4 @@
-import { lazy, Suspense, useCallback, useEffect, useState } from 'react'
+import { lazy, Suspense, useEffect, useState } from 'react'
 import { useTrackingClock } from '../../hooks/useTrackingClock'
 import { editTrackingRecord, isTrackingLocked, trackingValue } from '../../utils/tracking'
 import { HEADER_CTA_HREF } from '../../utils/constants'
@@ -12,8 +12,10 @@ import { dailyQuestions, examCountdown, formatDay, indiaDate, OUTCOMES, parseCrL
 import { hasLegacyHistory, useXammunitionStore } from './sessionStore'
 import './xammunition.css'
 import './dm-practice.css'
+import './review.css'
 
 const XatPractice = lazy(() => import('./XatPractice'))
+const XatSessionHistory = lazy(() => import('./XatSessionHistory'))
 const XatReview = lazy(() => import('./XatPractice').then((module) => ({ default: module.XatReview })))
 const crPool = parseCrLinks(crSource)
 const tabs = [
@@ -79,7 +81,7 @@ function CrPractice({ day, today, responses, onMark, onToday }) {
   )
 }
 
-function SessionHistory({ records, rcRecords, onSelect, onSelectRc, exams, onReview }) {
+function SessionHistory({ records, rcRecords, onSelect, onSelectRc, store, onReview }) {
   const days = [
     ...Object.keys(records).map((day) => ({ day, type: 'CR', score: scoreDay(records[day]) })).filter(({ score }) => score.marked),
     ...Object.keys(rcRecords).map((day) => ({ day, type: 'RC', score: rcScore(rcRecords[day]) })),
@@ -92,16 +94,8 @@ function SessionHistory({ records, rcRecords, onSelect, onSelectRc, exams, onRev
           <p>Review your XAT practice sessions and daily GMAT Club RC and CR results.</p>
         </div>
       </div>
-      {exams.length > 0 && <ul className="xam-days">
-        {exams.map((session, i) => (
-          <li key={session.sessionId ?? i}>
-            <div><strong>{session.label ?? 'Decision Making'} · {formatDay(indiaDate(Date.parse(session.completedAt)))}</strong>
-              <p>{session.score} / {session.correct + session.wrong + session.skipped} · {session.correct} correct · {session.wrong} wrong</p>
-            </div>
-            <button type="button" onClick={() => onReview(session)}>Review session</button>
-          </li>
-        ))}
-      </ul>}
+      <XatSessionHistory exams={store.exams} reviews={store.reviews} positions={store.reviewPositions} onReview={onReview} />
+      {days.length > 0 && <h3>GMAT Club history</h3>}
       {days.length ? (
         <ul className="xam-days">
           {days.map(({ day, type, score }) => (
@@ -113,7 +107,7 @@ function SessionHistory({ records, rcRecords, onSelect, onSelectRc, exams, onRev
             </li>
           ))}
         </ul>
-      ) : !exams.length && <p className="xam-empty">Complete an XAT session or log a GMAT Club result to start your history.</p>}
+      ) : null}
     </section>
   )
 }
@@ -130,24 +124,6 @@ export default function Xammunition({ scope, onBack, isDark, onToggleTheme }) {
   const [examReview, setExamReview] = useState(null)
   const day = selectedDay ?? today
   const rcDay = selectedRcDay ?? today
-  const recordReveal = useCallback((sessionId, questionId) => {
-    if (!sessionId) return
-    update((previous) => {
-      const review = previous.reviews?.[sessionId]
-      if (review?.[questionId]?.firstRevealedAt) return previous
-      return {
-        ...previous,
-        reviews: {
-          ...previous.reviews,
-          [sessionId]: {
-            ...review,
-            [questionId]: { ...review?.[questionId], firstRevealedAt: new Date().toISOString() },
-          },
-        },
-      }
-    })
-  }, [update])
-
   useEffect(() => {
     const refresh = () => setToday(indiaDate())
     const id = window.setInterval(refresh, 1000)
@@ -220,17 +196,21 @@ export default function Xammunition({ scope, onBack, isDark, onToggleTheme }) {
             </div>}
           {tab === 'history' && importMessage && <p className="xam-meta" role="status">{importMessage}</p>}
           <Suspense fallback={<p className="xam-panel" role="status">Loading practice…</p>}>
-          {tab === 'xat' && <XatPractice saved={draft} update={update} onReveal={recordReveal} storageError={storageError} />}
+          {tab === 'xat' && <XatPractice saved={draft} update={update} store={data} storageError={storageError} />}
           {tab === 'rc' && <RcPractice day={rcDay} today={today} results={rcRecords[rcDay] ?? {}}
             onSave={(date, id, value) => saveTracking('rc', date, id, value)} onToday={() => setSelectedRcDay(null)} />}
           {tab === 'cr' && <CrPractice day={day} today={today} responses={records[day] ?? {}}
             onMark={(id, outcome) => saveTracking('cr', day, id, (current) => current === outcome ? null : outcome)}
             onToday={() => setSelectedDay(null)} />}
-          {tab === 'history' && (examReview
-            ? <XatReview session={examReview} onReveal={recordReveal} onBack={() => setExamReview(null)} />
-            : <SessionHistory records={records} rcRecords={rcRecords} exams={exams} onReview={setExamReview}
+          {tab === 'history' && <>
+            <div hidden={Boolean(examReview)}>
+              <SessionHistory records={records} rcRecords={rcRecords} store={data} onReview={setExamReview}
                 onSelectRc={(date) => { setSelectedRcDay(date); setTab('rc') }}
-                onSelect={(date) => { setSelectedDay(date); setTab('cr') }} />)}
+                onSelect={(date) => { setSelectedDay(date); setTab('cr') }} />
+            </div>
+            {examReview && <XatReview key={examReview.sessionId} session={examReview} store={data} update={update}
+              onBack={() => setExamReview(null)} />}
+          </>}
           </Suspense>
           <p className="xam-credit">
             <a href="https://commons.wikimedia.org/wiki/File:Xlri_Campus,_Jamshedpur.jpg" target="_blank" rel="noopener noreferrer">XLRI Jamshedpur campus photo by Shahbaz26</a>

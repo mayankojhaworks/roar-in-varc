@@ -1,0 +1,247 @@
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { buildAttemptIndex, clock, firstReveal, originalAnswer, outcomeFor, outcomes } from './reviewData'
+
+const letters = 'ABCDE'
+const attemptLabels = { blind: 'Blind reattempt', revision: 'Revision reattempt' }
+const dateTime = new Intl.DateTimeFormat('en-IN', {
+  dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Kolkata',
+})
+const filters = {
+  all: 'All questions', correct: 'Correct', wrong: 'Wrong', skipped: 'Skipped',
+  flagged: 'Marked for review', reattempted: 'Reattempted', unreviewed: 'Unreviewed',
+}
+const blindFilters = ['all', 'reattempted', 'unreviewed']
+
+function matchesFilter(question, filter) {
+  if (filter === 'all') return true
+  if (filter === 'flagged') return question.flagged
+  if (filter === 'reattempted') return question.reattempted
+  if (filter === 'unreviewed') return !question.reviewed
+  return question.outcome === filter
+}
+
+function writeQuestionReview(data, sessionId, questionId, change) {
+  const session = data.reviews?.[sessionId] ?? {}
+  const previous = session[questionId] ?? {}
+  const next = change(previous)
+  if (next === previous) return data
+  return {
+    ...data,
+    reviews: { ...data.reviews, [sessionId]: { ...session, [questionId]: next } },
+  }
+}
+
+function QuestionHistory({ attempts }) {
+  const totals = Object.fromEntries(Object.keys(outcomes).map((outcome) => [
+    outcome, attempts.filter((attempt) => attempt.outcome === outcome).length,
+  ]))
+  return <div className="xam-review-detail">
+    <p>{attempts.length} recorded · {totals.correct} correct · {totals.wrong} wrong · {totals.skipped} skipped</p>
+    <div className="xam-review-table" tabIndex={0} role="region" aria-label="Question attempt history">
+      <table>
+        <thead><tr><th scope="col">Date (IST)</th><th scope="col">Attempt</th><th scope="col">Answer</th><th scope="col">Outcome</th><th scope="col">Time</th></tr></thead>
+        <tbody>{attempts.slice().reverse().map((attempt) => (
+          <tr key={attempt.id}>
+            <td><time dateTime={attempt.at}>{dateTime.format(new Date(attempt.at))}</time></td>
+            <td>{attemptLabels[attempt.type] ?? attempt.label}</td>
+            <td>{attempt.answer ?? '—'}</td>
+            <td><span className="xam-review-outcome" data-outcome={attempt.outcome}>{outcomes[attempt.outcome]}</span></td>
+            <td>{clock(attempt.seconds)}</td>
+          </tr>
+        ))}</tbody>
+      </table>
+    </div>
+  </div>
+}
+
+function ReattemptTimer({ started }) {
+  const [now, setNow] = useState(started)
+  useEffect(() => {
+    const id = window.setInterval(() => setNow(performance.now()), 250)
+    return () => window.clearInterval(id)
+  }, [])
+  return <span>{clock((now - started) / 1000)} elapsed</span>
+}
+
+export default function ReviewWorkspace({ session, questions, label, onBack, store, update, renderContent }) {
+  const sessionId = session.sessionId
+  const [selected, setSelected] = useState(() => store.reviewPositions?.[sessionId] ?? questions[0]?.id)
+  const [mode, setMode] = useState('blind')
+  const [filter, setFilter] = useState('all')
+  const [retry, setRetry] = useState(null)
+  const [notice, setNotice] = useState('')
+  const questionFocus = useRef(null)
+  const reveal = mode === 'reveal'
+  const review = store.reviews?.[sessionId] ?? {}
+  const hasFlags = session.flags != null
+  const questionHistory = useMemo(() => reveal ? buildAttemptIndex(store.exams, store.reviews) : null,
+    [reveal, store.exams, store.reviews])
+  const totals = session.correct + session.wrong + session.skipped
+  const attempted = session.correct + session.wrong
+  const available = questions.map((question, index) => ({
+    ...question, index, outcome: outcomeFor(session.answers?.[question.id], originalAnswer(session, question)),
+    flagged: Boolean(session.flags?.[question.id]),
+    reattempted: Boolean(review[question.id]?.reattempts?.length),
+    reviewed: Boolean(review[question.id]?.firstRevealedAt),
+  }))
+  const matching = available.filter((question) => matchesFilter(question, filter) ||
+    (filter === 'unreviewed' && (reveal || retry) && question.id === selected))
+  const question = matching.find(({ id }) => id === selected) ?? matching[0]
+  const answerOpen = reveal && question?.reviewed
+  const position = matching.findIndex(({ id }) => id === question?.id)
+  const key = question && originalAnswer(session, question)
+  const original = question && session.answers?.[question.id]
+  const previousReveal = question && firstReveal(store.reviews, question.id)
+  const reattempts = question ? review[question.id]?.reattempts ?? [] : []
+
+  function openQuestion(id, showAnswer) {
+    if (!id) return
+    setSelected(id)
+    setNotice('')
+    update((data) => {
+      let next = data.reviewPositions?.[sessionId] === id ? data : {
+        ...data, reviewPositions: { ...data.reviewPositions, [sessionId]: id },
+      }
+      if (showAnswer) {
+        next = writeQuestionReview(next, sessionId, id, (entry) => entry.firstRevealedAt ? entry : {
+          ...entry, firstRevealedAt: new Date().toISOString(),
+        })
+      }
+      return next
+    })
+  }
+
+  function switchMode(next) {
+    if (next === mode) return
+    if (next === 'reveal' && question) openQuestion(question.id, true)
+    if (next === 'blind' && !blindFilters.includes(filter)) setFilter('all')
+    setMode(next)
+    setNotice('')
+  }
+
+  function changeFilter(value) {
+    setFilter(value)
+    const choices = available.filter((item) => matchesFilter(item, value))
+    const target = choices.find(({ id }) => id === question?.id) ?? choices[0]
+    if (target) openQuestion(target.id, reveal)
+    else setSelected(null)
+  }
+
+  function navigate(id) {
+    openQuestion(id, reveal)
+    requestAnimationFrame(() => questionFocus.current?.focus({ preventScroll: true }))
+  }
+
+  function saveReattempt(answer, ended) {
+    const seconds = Math.max(0, (ended - retry.started) / 1000)
+    const at = new Date().toISOString()
+    const id = crypto.randomUUID()
+    update((data) => writeQuestionReview(data, sessionId, question.id, (entry) => ({
+      ...entry,
+      reattempts: [...(entry.reattempts ?? []), {
+        id, at, seconds, answer,
+        type: firstReveal(data.reviews, question.id) ? 'revision' : 'blind',
+        outcome: outcomeFor(answer, key),
+      }],
+    })))
+    setRetry(null)
+    setNotice('Reattempt recorded.')
+  }
+
+  return <section className="xam-panel xam-dm-review xam-review-workspace" aria-label="Session review">
+    <div className="xam-heading">
+      <div><h2>{label} results</h2><p>{session.expired ? 'Time limit reached · ' : ''}{totals} questions · {clock(session.elapsed)} elapsed</p></div>
+      <button type="button" disabled={Boolean(retry)} onClick={onBack}>Back</button>
+    </div>
+    <div className="xam-review-controls" role="group" aria-label="Review mode">
+      <button type="button" aria-pressed={!reveal} disabled={Boolean(retry)} onClick={() => switchMode('blind')}>Blind reattempt</button>
+      <button type="button" aria-pressed={reveal} disabled={Boolean(retry)} onClick={() => switchMode('reveal')}>Reveal answers</button>
+    </div>
+    {reveal && <dl className="xam-metrics xam-review-metrics">
+      <div><dt>Original score</dt><dd>{session.score} / {totals}</dd></div>
+      <div><dt>Accuracy</dt><dd>{attempted ? Math.round(session.correct / attempted * 100) + '%' : '—'}</dd></div>
+      <div><dt>Correct</dt><dd>{session.correct}</dd></div>
+      <div><dt>Wrong</dt><dd>{session.wrong}</dd></div>
+      <div><dt>Skipped</dt><dd>{session.skipped}</dd></div>
+    </dl>}
+    <div className="xam-review-controls">
+      <label>Question filter <select value={filter} disabled={Boolean(retry)} onChange={(event) => changeFilter(event.target.value)}>
+        {Object.entries(filters).filter(([id]) => (reveal || blindFilters.includes(id)) && (id !== 'flagged' || hasFlags))
+          .map(([id, name]) => <option key={id} value={id}>{name}</option>)}
+      </select></label>
+      {reveal && <p className="xam-review-legend">
+        {Object.entries(outcomes).map(([id, name]) => <span key={id} className="xam-review-outcome" data-outcome={id}>{name}</span>)}
+        {hasFlags ? <span>⚑ Marked for review</span> : <span>Review flags unavailable for this session</span>}
+      </p>}
+    </div>
+    <nav className="xam-review-tray" aria-label="Review questions">
+      {matching.map((item) => <button key={item.id} type="button" disabled={Boolean(retry)}
+        aria-current={item.id === question?.id ? 'true' : undefined}
+        data-outcome={reveal ? item.outcome : undefined}
+        aria-label={['Question ' + (item.index + 1), reveal && outcomes[item.outcome],
+          reveal && item.flagged && filters.flagged, item.reattempted && filters.reattempted].filter(Boolean).join(', ')}
+        onClick={() => navigate(item.id)}>
+        {item.index + 1}{reveal && item.flagged && <span aria-hidden="true">⚑</span>}
+      </button>)}
+    </nav>
+    {question ? <article className="xam-review-question" aria-labelledby="xam-review-question-title">
+      <div className="xam-heading">
+        <h3 id="xam-review-question-title" ref={questionFocus} tabIndex={-1}>
+          Question {question.index + 1}{reveal && ' · XAT ' + question.set.year + ' Q' + question.number}
+        </h3>
+        {reveal && <span className="xam-review-outcome" data-outcome={question.outcome}>{outcomes[question.outcome]}</span>}
+      </div>
+      {(answerOpen || retry) && question.set.passage.length > 0 && <details key={question.id} open>
+        <summary>{question.set.section === 'VALR' ? 'Passage' : 'Caselet'}</summary>
+        {renderContent(question.set.passage, question.set.category === 'Poetry')}
+      </details>}
+      {(answerOpen || retry) && <div className="xam-dm-review-body">{renderContent(question.body)}</div>}
+      {answerOpen ? <>
+        <ol type="A" className="xam-dm-review-options">
+          {question.options.map((option, i) => (
+            <li key={letters[i]} data-review={letters[i] === key ? 'correct' : letters[i] === original ? 'wrong' : undefined}>
+              {renderContent(option)}
+            </li>
+          ))}
+        </ol>
+        <p className="xam-dm-answer"><strong>Correct answer {key}</strong> · Original answer {original ?? '—'} · Original time {clock(session.times?.[question.id])}</p>
+        {reattempts.length > 0 && <p className="xam-meta">
+          Latest {attemptLabels[reattempts.at(-1).type].toLowerCase()} · {reattempts.at(-1).answer ?? 'Skipped'} · {outcomes[reattempts.at(-1).outcome]} · {clock(reattempts.at(-1).seconds)}
+        </p>}
+        <div className="xam-dm-review-body">{renderContent(question.solution)}</div>
+        <details key={'history-' + question.id}>
+          <summary>Question history</summary>
+          <QuestionHistory attempts={questionHistory.get(question.id) ?? []} />
+        </details>
+      </> : reveal ? <button type="button" onClick={() => openQuestion(question.id, true)}>Reveal this answer</button> : <>
+        {previousReveal && <p className="xam-meta">The solution has been viewed. Your next attempt will be recorded as revision.</p>}
+        {retry ? <div className="xam-review-retry">
+          <ReattemptTimer started={retry.started} />
+          <fieldset>
+            <legend>Choose an answer</legend>
+            {question.options.map((option, i) => <label key={letters[i]} className="xam-review-option">
+              <input type="radio" name="xam-retry-answer" checked={retry.answer === letters[i]}
+                onChange={() => setRetry({ ...retry, answer: letters[i] })} />
+              <span><strong>{letters[i]}. </strong>{option[0]}
+                {option.slice(1).map((line, index) => <span className="xam-dm-line" key={index}>{line}</span>)}
+              </span>
+            </label>)}
+          </fieldset>
+          <div className="xam-review-controls">
+            <button type="button" disabled={!retry.answer} onClick={() => saveReattempt(retry.answer, performance.now())}>Save reattempt</button>
+            <button type="button" onClick={() => saveReattempt(null, performance.now())}>Skip question</button>
+            <button type="button" onClick={() => setRetry(null)}>Cancel reattempt</button>
+          </div>
+        </div> : <button type="button" onClick={() => {
+          setNotice('')
+          setRetry({ started: performance.now(), answer: null })
+        }}>Start reattempt</button>}
+        {notice && <p role="status">{notice}</p>}
+      </>}
+      <div className="xam-review-controls xam-review-navigation">
+        <button type="button" disabled={Boolean(retry) || position <= 0} onClick={() => navigate(matching[position - 1].id)}>Previous question</button>
+        <button type="button" disabled={Boolean(retry) || position + 1 >= matching.length} onClick={() => navigate(matching[position + 1].id)}>Next question</button>
+      </div>
+    </article> : <p className="xam-empty">{questions.length ? 'No questions match this filter.' : 'The questions in this session are unavailable.'}</p>}
+  </section>
+}
