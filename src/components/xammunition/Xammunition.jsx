@@ -16,6 +16,7 @@ import './review.css'
 
 const XatPractice = lazy(() => import('./XatPractice'))
 const XatSessionHistory = lazy(() => import('./XatSessionHistory'))
+const RevisionQueue = lazy(() => import('./RevisionQueue'))
 const XatReview = lazy(() => import('./XatPractice').then((module) => ({ default: module.XatReview })))
 const crPool = parseCrLinks(crSource)
 const tabs = [
@@ -23,6 +24,7 @@ const tabs = [
   ['rc', 'GMAT Club RC'],
   ['cr', 'GMAT Club CR'],
   ['history', 'Session history'],
+  ['revision', 'Revision Queue'],
 ]
 
 function DayMetrics({ score }) {
@@ -81,7 +83,7 @@ function CrPractice({ day, today, responses, onMark, onToday }) {
   )
 }
 
-function SessionHistory({ records, rcRecords, onSelect, onSelectRc, store, onReview }) {
+function SessionHistory({ records, rcRecords, onSelect, onSelectRc, store, onReview, onRevision }) {
   const days = [
     ...Object.keys(records).map((day) => ({ day, type: 'CR', score: scoreDay(records[day]) })).filter(({ score }) => score.marked),
     ...Object.keys(rcRecords).map((day) => ({ day, type: 'RC', score: rcScore(rcRecords[day]) })),
@@ -94,7 +96,7 @@ function SessionHistory({ records, rcRecords, onSelect, onSelectRc, store, onRev
           <p>Review your XAT practice sessions and daily GMAT Club RC and CR results.</p>
         </div>
       </div>
-      <XatSessionHistory exams={store.exams} reviews={store.reviews} positions={store.reviewPositions} onReview={onReview} />
+      <XatSessionHistory exams={store.exams} reviews={store.reviews} positions={store.reviewPositions} onReview={onReview} onRevision={onRevision} />
       {days.length > 0 && <h3>GMAT Club history</h3>}
       {days.length ? (
         <ul className="xam-days">
@@ -122,6 +124,19 @@ export default function Xammunition({ scope, onBack, isDark, onToggleTheme }) {
   const [importMessage, setImportMessage] = useState('')
   const [importing, setImporting] = useState(false)
   const [examReview, setExamReview] = useState(null)
+  const [revisionPreset, setRevisionPreset] = useState(null)
+  const [revisionPlan, setRevisionPlan] = useState(null)
+
+  function openRevision(preset) {
+    setRevisionPreset(preset)
+    setExamReview(null)
+    setTab('revision')
+  }
+
+  function prepareRevision(plan) {
+    setRevisionPlan(plan)
+    setTab('xat')
+  }
   const day = selectedDay ?? today
   const rcDay = selectedRcDay ?? today
   useEffect(() => {
@@ -184,6 +199,7 @@ export default function Xammunition({ scope, onBack, isDark, onToggleTheme }) {
             {tabs.map(([id, label]) => <button type="button" key={id} aria-pressed={tab === id} onClick={() => {
               setTab(id)
               setExamReview(null)
+              if (id === 'revision') setRevisionPreset(null)
               if (id === 'cr') setSelectedDay(null)
               if (id === 'rc') setSelectedRcDay(null)
             }}>{label}</button>)}
@@ -196,20 +212,23 @@ export default function Xammunition({ scope, onBack, isDark, onToggleTheme }) {
             </div>}
           {tab === 'history' && importMessage && <p className="xam-meta" role="status">{importMessage}</p>}
           <Suspense fallback={<p className="xam-panel" role="status">Loading practice…</p>}>
-          {tab === 'xat' && <XatPractice saved={draft} update={update} store={data} storageError={storageError} />}
+          {tab === 'xat' && <XatPractice saved={draft} update={update} store={data} storageError={storageError}
+            revisionPlan={revisionPlan} onClearRevision={() => setRevisionPlan(null)} onRevision={openRevision} />}
           {tab === 'rc' && <RcPractice day={rcDay} today={today} results={rcRecords[rcDay] ?? {}}
             onSave={(date, id, value) => saveTracking('rc', date, id, value)} onToday={() => setSelectedRcDay(null)} />}
           {tab === 'cr' && <CrPractice day={day} today={today} responses={records[day] ?? {}}
             onMark={(id, outcome) => saveTracking('cr', day, id, (current) => current === outcome ? null : outcome)}
             onToday={() => setSelectedDay(null)} />}
+          {tab === 'revision' && <RevisionQueue key={JSON.stringify(revisionPreset)} store={data}
+            preset={revisionPreset} onBuild={prepareRevision} />}
           {tab === 'history' && <>
             <div hidden={Boolean(examReview)}>
-              <SessionHistory records={records} rcRecords={rcRecords} store={data} onReview={setExamReview}
+              <SessionHistory records={records} rcRecords={rcRecords} store={data} onReview={setExamReview} onRevision={openRevision}
                 onSelectRc={(date) => { setSelectedRcDay(date); setTab('rc') }}
                 onSelect={(date) => { setSelectedDay(date); setTab('cr') }} />
             </div>
             {examReview && <XatReview key={examReview.sessionId} session={examReview} store={data} update={update}
-              onBack={() => setExamReview(null)} />}
+              onRevision={openRevision} onBack={() => setExamReview(null)} />}
           </>}
           </Suspense>
           <p className="xam-credit">

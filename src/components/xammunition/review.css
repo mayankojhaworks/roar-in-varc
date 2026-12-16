@@ -72,3 +72,18 @@
 @media (max-width: 460px) {
   .xam-history-sessions li { align-items: flex-start; flex-direction: column; }
 }
+.xam-diagnosis { margin-top: 20px; border-top: 1px solid var(--xam-line); padding-top: 10px; }
+.xam-diagnosis > details { border-top: 1px solid var(--xam-line); padding: 8px 0; margin: 0; min-width: 0; }
+.xam-diagnosis summary { font-weight: 650; }
+.xam-diagnosis-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(195px, 100%), 1fr));
+  gap: 8px; margin: 8px 0;
+}
+.xam-diagnosis-card { background: var(--xam-tint); padding: 8px; border-radius: 8px; }
+.xam-visit-list { display: flex; flex-wrap: wrap; gap: 6px 12px; list-style: none; padding: 0; }
+.xam-visit-list li { display: flex; gap: 5px; align-items: center; }
+.xam-visit-list li span { font-size: .8rem; color: var(--xam-muted); }
+.xam-history-actions { display: flex; gap: 6px; flex-wrap: wrap; }
+.xam-mistake-options { display: grid; gap: 5px; margin: 8px 0; border: 1px solid var(--xam-line); }
+.xam-mistake-options label { display: flex; align-items: center; gap: 7px; }
+.xam-mistake-options input { min-height: auto; accent-color: var(--xam-green); }

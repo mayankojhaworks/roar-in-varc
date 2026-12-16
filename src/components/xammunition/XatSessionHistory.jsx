@@ -5,7 +5,7 @@ import { clock } from './reviewData'
 
 const types = {
   'full-paper': 'Full paper', custom: 'Custom practice', 'single-set': 'Single set',
-  'single-question': 'Single question', unknown: 'Type unavailable',
+  'single-question': 'Single question', revision: 'Revision practice', unknown: 'Type unavailable',
 }
 const initial = { query: '', section: '', year: '', category: '', type: '', from: '', to: '', review: '' }
 
@@ -28,7 +28,7 @@ function summarize(session, reviews) {
   }
 }
 
-export default function XatSessionHistory({ exams, reviews, positions, onReview }) {
+export default function XatSessionHistory({ exams, reviews, positions, onReview, onRevision }) {
   const [filters, setFilters] = useState(initial)
   const all = useMemo(() => exams.map((session) => summarize(session, reviews)), [exams, reviews])
   const years = [...new Set(all.flatMap((item) => item.years))].sort((a, b) => b - a)
@@ -90,9 +90,10 @@ export default function XatSessionHistory({ exams, reviews, positions, onReview 
             <p>{session.score} / {total} marks · {attempted ? Math.round(session.correct / attempted * 100) + '% accuracy' : 'Accuracy —'} · {total ? Math.round(attempted / total * 100) + '% attempted' : 'Attempts —'} · {clock(session.elapsed)}</p>
             <p>{reviewed}/{total} reviewed · {reattempted} reattempted</p>
           </div>
-          <button type="button" onClick={() => onReview(session)}>
+          <div className="xam-history-actions"><button type="button" onClick={() => onReview(session)}>
             {positions?.[session.sessionId] || reviewed || reattempted ? 'Resume review' : 'Review session'}
           </button>
+          <button type="button" onClick={() => onRevision({ session: session.sessionId })}>Revise session</button></div>
         </li>
       ))}
     </ul> : <p className="xam-empty">No XAT sessions match these filters.</p>}

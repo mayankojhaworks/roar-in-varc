@@ -191,7 +191,7 @@ export function XatReview(props) {
     label={props.session.label ?? sessionLabel(questions)} />
 }
 
-export default function XatPractice({ saved, update, store, storageError }) {
+export default function XatPractice({ saved, update, store, storageError, revisionPlan, onClearRevision, onRevision }) {
   const [section, setSection] = useState('VALR')
   const [yearsBySection, setYearsBySection] = useState({})
   const [category, setCategory] = useState('')
@@ -212,7 +212,7 @@ export default function XatPractice({ saved, update, store, storageError }) {
   const active = Boolean(runToken && saved?.runToken === runToken)
   const [now, setNow] = useState(0)
   const [review, setReview] = useState(null)
-  const showingSetup = !active && !review
+  const showingSetup = !active && !review && !revisionPlan
   const attemptIndex = useMemo(() => showingSetup ? buildAttemptIndex(store.exams, store.reviews) : null,
     [showingSetup, store.exams, store.reviews])
   const ownsFullscreen = useRef(false)
@@ -239,9 +239,12 @@ export default function XatPractice({ saved, update, store, storageError }) {
       const draft = ids ? createDraft(ids, metadata, type, minutes * 60, now) : {
         ...data.draft, questions: data.draft.questions ?? metadata,
       }
-      return { ...data, draft: openVisit({ ...draft, runToken: token }, draft.index, list[draft.index].id, now) }
+      if (!list[draft.index]) return data
+      const source = ids && type === 'revision' ? { revisionSource: revisionPlan.label } : {}
+      return { ...data, draft: openVisit({ ...draft, ...source, runToken: token }, draft.index, list[draft.index].id, now) }
     })
     if (!changed) return
+    if (ids && type === 'revision') onClearRevision()
     setNow(now)
     setRunToken(token)
     if (!document.fullscreenElement && document.documentElement.requestFullscreen) {
@@ -330,7 +333,7 @@ export default function XatPractice({ saved, update, store, storageError }) {
     onFlag={(id) => changeDraft((draft) => recordFlag(draft, id, Date.now()))}
     onJump={jump} onExit={exit} onSubmit={() => finish()} />
 
-  if (review) return <XatReview session={review} store={store} update={update} onBack={() => setReview(null)} />
+  if (review) return <XatReview session={review} store={store} update={update} onRevision={onRevision} onBack={() => setReview(null)} />
 
   function toggle(id) {
     setSelected((ids) => ids.includes(id) ? ids.filter((value) => value !== id) : [...ids, id])
@@ -367,7 +370,8 @@ export default function XatPractice({ saved, update, store, storageError }) {
   return (
     <section className="xam-panel" aria-labelledby="xam-dm-title">
       <div className="xam-heading">
-        <div><h2 id="xam-dm-title">XAT previous-year questions</h2><p>Choose a full paper or build a practice session across years.</p></div>
+        <div><h2 id="xam-dm-title">{revisionPlan ? 'Revision test' : 'XAT previous-year questions'}</h2>
+          <p>{revisionPlan ? revisionPlan.label : 'Choose a full paper or build a practice session across years.'}</p></div>
       </div>
       {saved && <div className="xam-dm-draft">
         <strong>Session in progress · {Object.keys(saved.answers).length} answered</strong>
@@ -375,20 +379,26 @@ export default function XatPractice({ saved, update, store, storageError }) {
         <button type="button" onClick={discard}>Discard session</button>
       </div>}
       <div className="xam-dm-settings">
-        <div className="xam-xat-sections" role="group" aria-label="XAT section">
+        {!revisionPlan && <div className="xam-xat-sections" role="group" aria-label="XAT section">
           {Object.entries(sections).map(([value, label]) => (
             <button key={value} type="button" aria-pressed={section === value} onClick={() => changeSection(value)}>{label}</button>
           ))}
-        </div>
+        </div>}
         <label>Timer <select value={minutes} onChange={(event) => setMinutes(Number(event.target.value))}>
           <option value="0">Count up</option>
           {[5, 10, 20, 30, 45, 60].map((value) => <option key={value} value={value}>{value} minutes</option>)}
         </select></label>
-        {section === 'VALR' && <label>Question type <select value={activeCategory} onChange={(event) => changeCategory(event.target.value)}>
+        {!revisionPlan && section === 'VALR' && <label>Question type <select value={activeCategory} onChange={(event) => changeCategory(event.target.value)}>
           <option value="">All types</option>
           {categories.map((type) => <option key={type}>{type}</option>)}
         </select></label>}
       </div>
+      {revisionPlan && <div className="xam-dm-draft" aria-label="Prepared revision test">
+        <strong>{revisionPlan.ids.length} {revisionPlan.ids.length === 1 ? 'question' : 'questions'}</strong>
+        <button type="button" disabled={Boolean(saved)} onClick={() => enter(revisionPlan.ids, 'revision')}>Start revision test</button>
+        <button type="button" onClick={onClearRevision}>Clear revision selection</button>
+      </div>}
+      {!revisionPlan && <>
       <div className="xam-xat-years" role="group" aria-label="Select years">
         <span>Select years</span>
         {years.map((year) => (
@@ -437,6 +447,7 @@ export default function XatPractice({ saved, update, store, storageError }) {
           </section>
         ))}
       </div>
+      </>}
     </section>
   )
 }

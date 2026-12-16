@@ -1,4 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
+import SessionDiagnosis from './SessionDiagnosis'
+import { mistakeReasons } from './diagnostics'
 import { buildAttemptIndex, clock, firstReveal, originalAnswer, outcomeFor, outcomes } from './reviewData'
 
 const letters = 'ABCDE'
@@ -63,7 +65,7 @@ function ReattemptTimer({ started }) {
   return <span>{clock((now - started) / 1000)} elapsed</span>
 }
 
-export default function ReviewWorkspace({ session, questions, label, onBack, store, update, renderContent }) {
+export default function ReviewWorkspace({ session, questions, label, onBack, store, update, renderContent, onRevision }) {
   const sessionId = session.sessionId
   const [selected, setSelected] = useState(() => store.reviewPositions?.[sessionId] ?? questions[0]?.id)
   const [mode, setMode] = useState('blind')
@@ -127,9 +129,10 @@ export default function ReviewWorkspace({ session, questions, label, onBack, sto
     else setSelected(null)
   }
 
-  function navigate(id) {
+  function navigate(id, resetFilter = false) {
+    if (resetFilter) setFilter('all')
     openQuestion(id, reveal)
-    requestAnimationFrame(() => questionFocus.current?.focus({ preventScroll: true }))
+    requestAnimationFrame(() => questionFocus.current?.focus())
   }
 
   function saveReattempt(answer, ended) {
@@ -146,6 +149,15 @@ export default function ReviewWorkspace({ session, questions, label, onBack, sto
     })))
     setRetry(null)
     setNotice('Reattempt recorded.')
+  }
+
+  function setMistake(reason, checked) {
+    update((data) => writeQuestionReview(data, sessionId, question.id, (entry) => {
+      const reasons = new Set(entry.mistakes ?? [])
+      if (checked) reasons.add(reason)
+      else reasons.delete(reason)
+      return { ...entry, mistakes: [...reasons] }
+    }))
   }
 
   return <section className="xam-panel xam-dm-review xam-review-workspace" aria-label="Session review">
@@ -209,6 +221,16 @@ export default function ReviewWorkspace({ session, questions, label, onBack, sto
           Latest {attemptLabels[reattempts.at(-1).type].toLowerCase()} · {reattempts.at(-1).answer ?? 'Skipped'} · {outcomes[reattempts.at(-1).outcome]} · {clock(reattempts.at(-1).seconds)}
         </p>}
         <div className="xam-dm-review-body">{renderContent(question.solution)}</div>
+        {question.outcome !== 'correct' && <details key={'mistakes-' + question.id}>
+          <summary>Tag what went wrong</summary>
+          <fieldset className="xam-mistake-options">
+            <legend>Reasons for this result</legend>
+            {Object.entries(mistakeReasons).map(([id, label]) => <label key={id}>
+              <input type="checkbox" checked={Boolean(review[question.id]?.mistakes?.includes(id))}
+                onChange={(event) => setMistake(id, event.target.checked)} />{label}
+            </label>)}
+          </fieldset>
+        </details>}
         <details key={'history-' + question.id}>
           <summary>Question history</summary>
           <QuestionHistory attempts={questionHistory.get(question.id) ?? []} />
@@ -243,5 +265,7 @@ export default function ReviewWorkspace({ session, questions, label, onBack, sto
         <button type="button" disabled={Boolean(retry) || position + 1 >= matching.length} onClick={() => navigate(matching[position + 1].id)}>Next question</button>
       </div>
     </article> : <p className="xam-empty">{questions.length ? 'No questions match this filter.' : 'The questions in this session are unavailable.'}</p>}
+    {reveal && onRevision && <SessionDiagnosis questions={questions} session={session} store={store}
+      onQuestion={(id) => navigate(id, true)} onRevision={onRevision} />}
   </section>
 }
