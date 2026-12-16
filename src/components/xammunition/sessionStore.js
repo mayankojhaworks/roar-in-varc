@@ -117,6 +117,8 @@ export function useXammunitionStore(scope) {
       if (owner && owner !== scope) return 'This browser history is already assigned to another profile.'
       const older = legacyData()
       const imported = await Promise.all(older.exams.map(legacyExam))
+      const latestOwner = localStorage.getItem(legacyOwnerKey)
+      if (latestOwner && latestOwner !== scope) return 'This browser history is already assigned to another profile.'
       const current = readStore(key)
       if (current.legacyImported) return ''
       const data = unsaved.current ? latest.current : current

@@ -1,9 +1,10 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react'
 import SessionDiagnosis from './SessionDiagnosis'
 import { mistakeReasons } from './diagnostics'
 import { buildAttemptIndex, clock, firstReveal, originalAnswer, outcomeFor, outcomes } from './reviewData'
 
 const letters = 'ABCDE'
+const PostTestCharts = lazy(() => import('./PostTestCharts'))
 const attemptLabels = { blind: 'Blind reattempt', revision: 'Revision reattempt' }
 const dateTime = new Intl.DateTimeFormat('en-IN', {
   dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Kolkata',
@@ -65,13 +66,14 @@ function ReattemptTimer({ started }) {
   return <span>{clock((now - started) / 1000)} elapsed</span>
 }
 
-export default function ReviewWorkspace({ session, questions, label, onBack, store, update, renderContent, onRevision }) {
+export default function ReviewWorkspace({ session, questions, label, onBack, store, update, renderContent, onRevision, initialQuestionId }) {
   const sessionId = session.sessionId
-  const [selected, setSelected] = useState(() => store.reviewPositions?.[sessionId] ?? questions[0]?.id)
+  const [selected, setSelected] = useState(() => initialQuestionId ?? store.reviewPositions?.[sessionId] ?? questions[0]?.id)
   const [mode, setMode] = useState('blind')
   const [filter, setFilter] = useState('all')
   const [retry, setRetry] = useState(null)
   const [notice, setNotice] = useState('')
+  const [showCharts, setShowCharts] = useState(false)
   const questionFocus = useRef(null)
   const reveal = mode === 'reveal'
   const review = store.reviews?.[sessionId] ?? {}
@@ -265,6 +267,12 @@ export default function ReviewWorkspace({ session, questions, label, onBack, sto
         <button type="button" disabled={Boolean(retry) || position + 1 >= matching.length} onClick={() => navigate(matching[position + 1].id)}>Next question</button>
       </div>
     </article> : <p className="xam-empty">{questions.length ? 'No questions match this filter.' : 'The questions in this session are unavailable.'}</p>}
+    {reveal && <details className="xam-session-charts" onToggle={(event) => setShowCharts(event.currentTarget.open)}>
+      <summary>Session charts and benchmark</summary>
+      {showCharts && <Suspense fallback={<p role="status">Loading session charts…</p>}>
+        <PostTestCharts store={store} session={session} onQuestion={(id) => navigate(id, true)} />
+      </Suspense>}
+    </details>}
     {reveal && onRevision && <SessionDiagnosis questions={questions} session={session} store={store}
       onQuestion={(id) => navigate(id, true)} onRevision={onRevision} />}
   </section>

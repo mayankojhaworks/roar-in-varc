@@ -1,0 +1,59 @@
+.xam-workspace {
+  --xam-chart-primary: #24664d;
+  --xam-chart-secondary: #73509b;
+  --xam-chart-good: #2d7e58;
+  --xam-chart-bad: #a83e45;
+  --xam-chart-skip: #69746d;
+  --xam-chart-high: #d8ebdf;
+  --xam-chart-mid: #eee3c8;
+  --xam-chart-low: #f2dbd9;
+}
+:root[data-theme="dark"] .xam-workspace {
+  --xam-chart-primary: #7ed3ac;
+  --xam-chart-secondary: #c8a6ef;
+  --xam-chart-good: #6dc594;
+  --xam-chart-bad: #e78888;
+  --xam-chart-skip: #a0ada4;
+  --xam-chart-high: #28533e;
+  --xam-chart-mid: #53472e;
+  --xam-chart-low: #5d3536;
+}
+.xam-analytics-grid {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 14px 0; gap: 10px;
+}
+.xam-analytics-wide { grid-column: 1 / -1; min-width: 0; }
+.xam-chart-card {
+  background: var(--xam-white); border: 1px solid var(--xam-line);
+  min-width: 0; border-radius: 12px; padding: clamp(9px, 1.5vw, 16px);
+}
+.xam-chart-card h3 { margin: 0 0 6px; font-size: 1.02rem; }
+.xam-chart-card p { margin: 4px 0; }
+.xam-chart-card :is(details, .xam-review-table) { margin-top: 7px; }
+.xam-chart-card :is(select, .xam-timing-session select), .xam-timing-session select {
+  max-width: 100%; background: var(--xam-white); color: var(--xam-ink);
+  border: 1px solid var(--xam-line); border-radius: 6px; padding: 5px; font: inherit;
+}
+.xam-timing-session {
+  display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 7px;
+}
+.xam-chart-plot { min-width: 0; width: 100%; margin-top: 6px; }
+.xam-chart-scroll { overflow-x: auto; }
+.xam-chart-legend { display: flex; flex-wrap: wrap; gap: 10px; }
+.xam-chart-legend span { display: inline-flex; align-items: center; gap: 4px; }
+.xam-chart-legend i { width: 10px; height: 10px; border-radius: 3px; }
+.xam-mastery-table th { min-width: 84px; }
+.xam-mastery-table th:first-child { min-width: 130px; }
+.xam-mastery-table td { padding: 4px; }
+.xam-page .xam-mastery-cell { width: 100%; display: grid; justify-items: center; gap: 1px; }
+.xam-page .xam-mastery-cell span { color: var(--xam-muted); font-weight: 400; font-size: .75rem; }
+.xam-page .xam-mastery-cell[data-tone="high"] { background: var(--xam-chart-high); }
+.xam-page .xam-mastery-cell[data-tone="mid"] { background: var(--xam-chart-mid); }
+.xam-page .xam-mastery-cell[data-tone="low"] { background: var(--xam-chart-low); }
+.xam-page .xam-mastery-cell[data-tone="sparse"] { background: var(--xam-paper); }
+.xam-post-test-charts { display: grid; gap: 10px; padding-top: 8px; }
+.xam-session-charts { margin-top: 12px; }
+.xam-benchmarks { margin-top: 10px; }
+.xam-benchmarks a { text-decoration: underline; text-underline-offset: 2px; }
+@media (max-width: 820px) {
+  .xam-analytics-grid { grid-template-columns: minmax(0, 1fr); }
+}

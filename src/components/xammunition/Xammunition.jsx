@@ -13,9 +13,11 @@ import { hasLegacyHistory, useXammunitionStore } from './sessionStore'
 import './xammunition.css'
 import './dm-practice.css'
 import './review.css'
+import './analytics.css'
 
 const XatPractice = lazy(() => import('./XatPractice'))
 const XatSessionHistory = lazy(() => import('./XatSessionHistory'))
+const PerformanceAnalytics = lazy(() => import('./PerformanceAnalytics'))
 const RevisionQueue = lazy(() => import('./RevisionQueue'))
 const XatReview = lazy(() => import('./XatPractice').then((module) => ({ default: module.XatReview })))
 const crPool = parseCrLinks(crSource)
@@ -24,6 +26,7 @@ const tabs = [
   ['rc', 'GMAT Club RC'],
   ['cr', 'GMAT Club CR'],
   ['history', 'Session history'],
+  ['analytics', 'Performance Analytics'],
   ['revision', 'Revision Queue'],
 ]
 
@@ -124,6 +127,7 @@ export default function Xammunition({ scope, onBack, isDark, onToggleTheme }) {
   const [importMessage, setImportMessage] = useState('')
   const [importing, setImporting] = useState(false)
   const [examReview, setExamReview] = useState(null)
+  const [analyticsQuestion, setAnalyticsQuestion] = useState(null)
   const [revisionPreset, setRevisionPreset] = useState(null)
   const [revisionPlan, setRevisionPlan] = useState(null)
 
@@ -219,6 +223,17 @@ export default function Xammunition({ scope, onBack, isDark, onToggleTheme }) {
           {tab === 'cr' && <CrPractice day={day} today={today} responses={records[day] ?? {}}
             onMark={(id, outcome) => saveTracking('cr', day, id, (current) => current === outcome ? null : outcome)}
             onToday={() => setSelectedDay(null)} />}
+          {tab === 'analytics' && <>
+            <div hidden={Boolean(examReview)}>
+              <PerformanceAnalytics store={data} onRevision={openRevision} onReview={(session, questionId) => {
+                setAnalyticsQuestion(questionId ?? null)
+                setExamReview(session)
+              }} />
+            </div>
+            {examReview && <XatReview key={examReview.sessionId} session={examReview}
+              initialQuestionId={analyticsQuestion} store={data} update={update}
+              onRevision={openRevision} onBack={() => setExamReview(null)} />}
+          </>}
           {tab === 'revision' && <RevisionQueue key={JSON.stringify(revisionPreset)} store={data}
             preset={revisionPreset} onBuild={prepareRevision} />}
           {tab === 'history' && <>
