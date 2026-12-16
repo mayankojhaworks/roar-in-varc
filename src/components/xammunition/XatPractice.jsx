@@ -4,6 +4,9 @@ import { createDraft, elapsedAt, openVisit, recordFlag, recordResponse, recordTi
 import { papers, questionList, sections, sets } from './questionBank'
 import { buildAttemptIndex, clock, describeExposure } from './reviewData'
 import ReviewWorkspace from './ReviewWorkspace'
+import TestBridge from './TestBridge'
+import { defaultTestMinutes, practiceMarking, shuffledTest, timerPresets } from './testSetup'
+import './test-bridge.css'
 
 const letters = 'ABCDE'
 
@@ -19,7 +22,7 @@ function scoreQuestions(questions, answers) {
     if (answers[question.id] === question.answer) correct++
     else if (answers[question.id]) wrong++
   }
-  return { correct, wrong, skipped: questions.length - correct - wrong, score: correct - 0.25 * wrong }
+  return { correct, wrong, skipped: questions.length - correct - wrong, score: correct * practiceMarking.correct + wrong * practiceMarking.wrong }
 }
 
 function sessionTiming(questions, run) {
@@ -207,7 +210,8 @@ export default function XatPractice({ saved, update, store, storageError, revisi
     items: paper.filter((set) => !activeCategory || set.category === activeCategory),
   }))
   const [selected, setSelected] = useState([])
-  const [minutes, setMinutes] = useState(0)
+  const [timerPreference, setTimerPreference] = useState('default')
+  const [bridge, setBridge] = useState(null)
   const [runToken, setRunToken] = useState(null)
   const active = Boolean(runToken && saved?.runToken === runToken)
   const [now, setNow] = useState(0)
@@ -226,30 +230,50 @@ export default function XatPractice({ saved, update, store, storageError, revisi
     ownsFullscreen.current = false
   }, [])
 
-  function enter(ids, type) {
+  function prepareTest(ids, type) {
+    const questions = questionList(ids)
+    if (saved || !questions.length) return
+    const minutes = timerPreference === 'default'
+      ? defaultTestMinutes(type, questions[0].set.section ?? 'DM')
+      : Number(timerPreference)
+    const label = type === 'revision' ? revisionPlan.label : type === 'full-paper'
+      ? 'XAT ' + questions[0].set.year + ' · ' + sessionLabel(questions)
+      : sessionLabel(questions) + ' practice'
+    setBridge({ ids, type, questions, minutes, label })
+  }
+
+  function enter(plan = null, minutes = 0) {
     const now = Date.now()
     const token = crypto.randomUUID()
     const changed = update((data) => {
-      if (ids ? data.draft : !data.draft || data.draft.sessionId !== saved?.sessionId) return data
-      const list = questionList(ids ?? data.draft.ids)
+      if (plan ? data.draft : !data.draft || data.draft.sessionId !== saved?.sessionId) return data
+      const shuffled = plan && shuffledTest(plan.ids, data.recentTestOrders)
+      const ids = shuffled ? shuffled.order : data.draft.ids
+      const list = questionList(ids)
       const metadata = Object.fromEntries(list.map(({ id, number, set, answer }) => [id, {
         setId: set.id, number, year: set.year, section: set.section ?? 'DM',
         category: set.category ?? null, answer,
       }]))
-      const draft = ids ? createDraft(ids, metadata, type, minutes * 60, now) : {
+      const draft = plan ? createDraft(ids, metadata, plan.type, minutes * 60, now) : {
         ...data.draft, questions: data.draft.questions ?? metadata,
       }
       if (!list[draft.index]) return data
-      const source = ids && type === 'revision' ? { revisionSource: revisionPlan.label } : {}
-      return { ...data, draft: openVisit({ ...draft, ...source, runToken: token }, draft.index, list[draft.index].id, now) }
+      const source = plan?.type === 'revision' ? { revisionSource: plan.label } : {}
+      return {
+        ...data,
+        ...(shuffled ? { recentTestOrders: shuffled.recent } : {}),
+        draft: openVisit({ ...draft, ...source, runToken: token }, draft.index, list[draft.index].id, now),
+      }
     })
-    if (!changed) return
-    if (ids && type === 'revision') onClearRevision()
+    if (!changed) return false
+    if (plan) setBridge(null)
+    if (plan?.type === 'revision') onClearRevision()
     setNow(now)
     setRunToken(token)
     if (!document.fullscreenElement && document.documentElement.requestFullscreen) {
       document.documentElement.requestFullscreen().then(() => { ownsFullscreen.current = true }).catch(() => {})
     }
+    return true
   }
 
   function updateActive(change) {
@@ -290,7 +314,7 @@ export default function XatPractice({ saved, update, store, storageError, revisi
       }))
       completed = {
         ...final, attemptType: 'session', label: sessionLabel(questions), timing: sessionTiming(questions, final),
-        marking: { correct: 1, wrong: -0.25, skipped: 0 },
+        marking: practiceMarking,
         expired: expired || Boolean(final.limit && final.elapsed >= final.limit),
         completedAt: new Date(now).toISOString(), ...scoreQuestions(scoredQuestions, final.answers),
       }
@@ -384,9 +408,10 @@ export default function XatPractice({ saved, update, store, storageError, revisi
             <button key={value} type="button" aria-pressed={section === value} onClick={() => changeSection(value)}>{label}</button>
           ))}
         </div>}
-        <label>Timer <select value={minutes} onChange={(event) => setMinutes(Number(event.target.value))}>
+        <label>Timer <select value={timerPreference} onChange={(event) => setTimerPreference(event.target.value)}>
+          <option value="default">Use test default</option>
           <option value="0">Count up</option>
-          {[5, 10, 20, 30, 45, 60].map((value) => <option key={value} value={value}>{value} minutes</option>)}
+          {timerPresets.map((value) => <option key={value} value={value}>{value} minutes</option>)}
         </select></label>
         {!revisionPlan && section === 'VALR' && <label>Question type <select value={activeCategory} onChange={(event) => changeCategory(event.target.value)}>
           <option value="">All types</option>
@@ -395,7 +420,7 @@ export default function XatPractice({ saved, update, store, storageError, revisi
       </div>
       {revisionPlan && <div className="xam-dm-draft" aria-label="Prepared revision test">
         <strong>{revisionPlan.ids.length} {revisionPlan.ids.length === 1 ? 'question' : 'questions'}</strong>
-        <button type="button" disabled={Boolean(saved)} onClick={() => enter(revisionPlan.ids, 'revision')}>Start revision test</button>
+        <button type="button" disabled={Boolean(saved)} onClick={() => prepareTest(revisionPlan.ids, 'revision')}>Start revision test</button>
         <button type="button" onClick={onClearRevision}>Clear revision selection</button>
       </div>}
       {!revisionPlan && <>
@@ -410,7 +435,7 @@ export default function XatPractice({ saved, update, store, storageError, revisi
       <div className="xam-xat-selection">
         <span role="status">{selected.length} {selected.length === 1 ? 'item' : 'items'} selected · {selectedQuestions} {selectedQuestions === 1 ? 'question' : 'questions'}</span>
         {selected.length > 0 && <button type="button" className="xam-xat-clear" onClick={() => setSelected([])}>Clear selection</button>}
-        <button type="button" className="xam-xat-start" disabled={Boolean(saved) || !selected.length} onClick={() => enter(selected, 'custom')}>Start selected test</button>
+        <button type="button" className="xam-xat-start" disabled={Boolean(saved) || !selected.length} onClick={() => prepareTest(selected, 'custom')}>Start selected test</button>
       </div>
       {!columns.length && <p className="xam-empty">Select at least one year to see its questions.</p>}
       <div className="xam-xat-columns" data-multiple={columns.length > 1} role="region" aria-label="Practice questions by year" tabIndex={columns.length > 1 ? 0 : undefined}>
@@ -418,7 +443,7 @@ export default function XatPractice({ saved, update, store, storageError, revisi
           <section className="xam-xat-year" key={columnYear} aria-labelledby={'xam-xat-year-' + columnYear}>
             <div className="xam-xat-year-heading">
               <h3 id={'xam-xat-year-' + columnYear}>{columnYear}</h3>
-              <button type="button" disabled={Boolean(saved)} onClick={() => enter(paper.map(({ id }) => id), 'full-paper')}>Start full {columnYear} paper</button>
+              <button type="button" disabled={Boolean(saved)} onClick={() => prepareTest(paper.map(({ id }) => id), 'full-paper')}>Start full {columnYear} paper</button>
             </div>
             {items.length ? (
               <ul className="xam-dm-sets">
@@ -435,9 +460,9 @@ export default function XatPractice({ saved, update, store, storageError, revisi
                       <div className="xam-xat-set-actions">
                         {first !== last && <details>
                           <summary>Choose a question</summary>
-                          {set.questions.map(({ number }, i) => <button key={number} type="button" disabled={Boolean(saved)} onClick={() => enter([set.id + '#' + number], 'single-question')}>Practise Q{number} · {exposure[i]}</button>)}
+                          {set.questions.map(({ number }, i) => <button key={number} type="button" disabled={Boolean(saved)} onClick={() => prepareTest([set.id + '#' + number], 'single-question')}>Practise Q{number} · {exposure[i]}</button>)}
                         </details>}
-                        <button type="button" disabled={Boolean(saved)} onClick={() => enter([set.id], 'single-set')}>Practise</button>
+                        <button type="button" disabled={Boolean(saved)} onClick={() => prepareTest([set.id], 'single-set')}>Practise</button>
                       </div>
                     </li>
                   )
@@ -448,6 +473,8 @@ export default function XatPractice({ saved, update, store, storageError, revisi
         ))}
       </div>
       </>}
+      {bridge && <TestBridge plan={bridge} onCancel={() => setBridge(null)}
+        onStart={(minutes) => enter(bridge, minutes)} />}
     </section>
   )
 }

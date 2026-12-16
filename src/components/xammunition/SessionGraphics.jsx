@@ -31,17 +31,14 @@ export function TimingChart({ entry, onQuestion }) {
       <div className="xam-chart-scroll">
         <div className="xam-chart-plot" style={{ minWidth: Math.max(300, rows.length * 26 + 50) }}>
           <ResponsiveContainer width="100%" height={230}>
-            <BarChart data={rows} margin={{ top: 8, right: 10, bottom: 2, left: 0 }}
-              onClick={(state) => {
-                const item = rows.find(({ label }) => label === state?.activeLabel)
-                if (item) onQuestion(item.question)
-              }}>
+            <BarChart data={rows} margin={{ top: 8, right: 10, bottom: 2, left: 0 }}>
               <CartesianGrid stroke={grid} vertical={false} />
               <XAxis dataKey="label" stroke={chartInk} tick={{ fontSize: 11 }} />
               <YAxis stroke={chartInk} tick={{ fontSize: 11 }} tickFormatter={clock} width={48} />
               <Tooltip contentStyle={tooltipStyle} labelFormatter={(label) => rows.find((row) => row.label === label)?.name ?? label}
                 formatter={(value) => [clock(value), groupSets ? 'Recorded set time' : 'Time spent']} />
-              <Bar dataKey="seconds" name="Seconds" isAnimationActive={false} radius={[3, 3, 0, 0]}>
+              <Bar dataKey="seconds" name="Seconds" cursor="pointer" isAnimationActive={false} radius={[3, 3, 0, 0]}
+                onClick={(_, index) => onQuestion(rows[index].question)}>
                 {rows.map((row) => <Cell key={row.id} fill={colors[row.outcome] ?? 'var(--xam-chart-primary)'} />)}
               </Bar>
             </BarChart>
@@ -78,11 +75,7 @@ export function RecoveryChart({ entries, onSession }) {
       <p>{data.length < entries.length ? data.length + ' sessions shown with eligible reattempt data. ' : ''}Only the first blind reattempt of each wrong or skipped question counts.</p>
       <div className="xam-chart-plot">
         <ResponsiveContainer width="100%" height={218}>
-          <BarChart data={data} margin={{ top: 8, right: 12, left: 0, bottom: 0 }}
-            onClick={(state) => {
-              const row = data.find(({ label }) => label === state?.activeLabel)
-              if (row && onSession) onSession(row.entry.session)
-            }}>
+          <BarChart data={data} margin={{ top: 8, right: 12, left: 0, bottom: 0 }}>
             <CartesianGrid stroke={grid} vertical={false} />
             <ReferenceLine y={0} stroke={grid} />
             <XAxis dataKey="label" stroke={chartInk} tick={{ fontSize: 11 }} />
@@ -93,8 +86,10 @@ export function RecoveryChart({ entries, onSession }) {
               return row ? row.day + ' · ' + row.covered + '/' + row.opportunities + ' reattempted · max ' + row.maximum : label
             }} />
             <Legend />
-            <Bar dataKey="original" name="Original marks" fill="var(--xam-chart-primary)" isAnimationActive={false} />
-            <Bar dataKey="withRecovery" name="Including recovered marks" fill="var(--xam-chart-secondary)" isAnimationActive={false} />
+            <Bar dataKey="original" name="Original marks" fill="var(--xam-chart-primary)" isAnimationActive={false}
+              cursor={onSession ? "pointer" : undefined} onClick={onSession && ((_, index) => onSession(data[index].entry.session))} />
+            <Bar dataKey="withRecovery" name="Including recovered marks" fill="var(--xam-chart-secondary)" isAnimationActive={false}
+              cursor={onSession ? "pointer" : undefined} onClick={onSession && ((_, index) => onSession(data[index].entry.session))} />
           </BarChart>
         </ResponsiveContainer>
       </div>

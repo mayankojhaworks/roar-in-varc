@@ -9,6 +9,20 @@ const tooltipStyle = { background: 'var(--xam-white)', border: '1px solid var(--
 
 const defaults = { section: 'VALR', type: '', year: '', category: '', exposure: '', from: '', to: '' }
 
+function sessionDot(onSession, radius) {
+  return ({ cx, cy, payload, stroke }) => {
+    if (!Number.isFinite(cx) || !Number.isFinite(cy) || !payload?.entry) return null
+    return <circle className="xam-session-dot" cx={cx} cy={cy} r={radius} fill={stroke}
+      role="button" tabIndex={0} aria-label={'Review session ' + payload.label + ' · ' + payload.entry.day}
+      onClick={() => onSession(payload.entry.session)}
+      onKeyDown={(event) => {
+        if (event.key !== 'Enter' && event.key !== ' ') return
+        event.preventDefault()
+        onSession(payload.entry.session)
+      }} />
+  }
+}
+
 function Trend({ entries, score, onSession }) {
   const cohort = new Set(entries.map((entry) => entry.type + ':' + entry.exposure))
   const comparable = cohort.size <= 1
@@ -34,11 +48,7 @@ function Trend({ entries, score, onSession }) {
     </p>
     <div className="xam-chart-plot">
       <ResponsiveContainer width="100%" height={232}>
-        <LineChart data={data} margin={{ top: 8, right: 16, bottom: 0, left: 0 }}
-          onClick={(state) => {
-            const row = data.find(({ label }) => label === state?.activeLabel)
-            if (row) onSession(row.entry.session)
-          }}>
+        <LineChart data={data} margin={{ top: 8, right: 16, bottom: 0, left: 0 }}>
           <CartesianGrid vertical={false} stroke="var(--xam-line)" />
           <XAxis dataKey="label" stroke="var(--xam-muted)" tick={{ fontSize: 11 }} label={{ value: 'Session', position: 'insideBottom', offset: -3, fill: 'var(--xam-muted)' }} height={34} />
           <YAxis stroke="var(--xam-muted)" tick={{ fontSize: 11 }} width={43}
@@ -51,11 +61,11 @@ function Trend({ entries, score, onSession }) {
             }} />
           <Legend />
           {score ? <>
-            <Line dataKey="value" name={raw ? 'Net marks' : 'Net score %'} stroke="var(--xam-chart-primary)" strokeWidth={comparable ? 2.5 : 0} dot={{ r: 4 }} isAnimationActive={false} />
+            <Line dataKey="value" name={raw ? 'Net marks' : 'Net score %'} stroke="var(--xam-chart-primary)" strokeWidth={comparable ? 2.5 : 0} dot={sessionDot(onSession, 4)} activeDot={sessionDot(onSession, 6)} isAnimationActive={false} />
             {comparable && data.length >= 3 && <Line dataKey="average" name="Rolling average (up to 5)" stroke="var(--xam-chart-secondary)" strokeDasharray="5 4" strokeWidth={2} dot={false} isAnimationActive={false} />}
           </> : <>
-            <Line dataKey="accuracy" name="Accuracy" stroke="var(--xam-chart-primary)" strokeWidth={comparable ? 2.5 : 0} dot={{ r: 4 }} isAnimationActive={false} />
-            <Line dataKey="attemptRate" name="Attempt rate" stroke="var(--xam-chart-secondary)" strokeWidth={comparable ? 2.5 : 0} dot={{ r: 4 }} isAnimationActive={false} />
+            <Line dataKey="accuracy" name="Accuracy" stroke="var(--xam-chart-primary)" strokeWidth={comparable ? 2.5 : 0} dot={sessionDot(onSession, 4)} activeDot={sessionDot(onSession, 6)} isAnimationActive={false} />
+            <Line dataKey="attemptRate" name="Attempt rate" stroke="var(--xam-chart-secondary)" strokeWidth={comparable ? 2.5 : 0} dot={sessionDot(onSession, 4)} activeDot={sessionDot(onSession, 6)} isAnimationActive={false} />
           </>}
         </LineChart>
       </ResponsiveContainer>
