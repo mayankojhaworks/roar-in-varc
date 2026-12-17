@@ -19100,7 +19100,7 @@ body[data-exam="both"]{--olive:#3e7d87;--olive-deep:#245e69;--olive-tint:#e3f1f3
     "practice_data": "stored only in local browser",
     "questions_total": 330
   }
-}</script><script src="xat-bank.js"></script><script>'use strict';
+}</script><script src="xat-bank.js"></script><script src="performance.js"></script><script>'use strict';
 // UI/interaction layer only. All question text, options, keys, solutions and tags are read as-is.
 const DATA=JSON.parse(document.getElementById('bank-data').textContent);
 const BANK=[...DATA.questions,...XAT_DATA.questions];
@@ -19137,7 +19137,7 @@ let P=blankState();
 try{let saved=JSON.parse(localStorage.getItem(STORAGE_KEY)||'null');if(saved&&typeof saved==='object'){P={...blankState(),...saved,config:{...defaultConfig(),...(saved.config||{})}};for(let key of ['progress','bookmarks','notes'])if(!P[key]||typeof P[key]!=='object')P[key]={};if(!Array.isArray(P.sessions))P.sessions=[];}}
 catch(e){}
 if(P.active&&P.active.state==='running')P.active.state='paused'; // reload NEVER starts any timer.
-const UI={page:'setup',paperExam:P.config.exam==='xat'?'xat':'cat',builder:false,builderOpen:false,chooseMode:true,settingsOpen:false,selectedUnits:new Set(),plan:null,showAnalysis:false,reviewOrigin:'',blindAnswer:'',blindStarted:0,drawer:false,modal:null,subSearch:'',bankSearch:'',bankYear:'all',bankSlot:'all',bankTopic:'all',bankPage:0,reviewAt:null,historyId:null,historyFrom:'setup'};
+const UI={page:'setup',paperExam:P.config.exam==='xat'?'xat':'cat',builder:false,builderOpen:false,chooseMode:true,settingsOpen:false,selectedUnits:new Set(),plan:null,showAnalysis:false,reviewOrigin:'',blindAnswer:'',blindStarted:0,drawer:false,modal:null,subSearch:'',bankSearch:'',bankYear:'all',bankSlot:'all',bankTopic:'all',bankPage:0,reviewAt:null,historyId:null,analysisFromAnalytics:false,analytics:analyticsDefaults(),analyticsLimit:10,historyFrom:'setup'};
 let lastClock=performance.now(),lastSave=performance.now(),toastTimeout=null;
 const $=s=>document.querySelector(s);
 const icon=n=>`<svg class="icon" aria-hidden="true"><use href="#i-${n}"/></svg>`;
@@ -19234,7 +19234,10 @@ function page(name) {
   UI.page = name;
   UI.reviewAt = null;
   UI.reviewOrigin = '';
-  if (!['history-session', 'history-review', 'result', 'blind'].includes(name)) UI.historyId = null;
+  if (!['history-session', 'history-review', 'result', 'blind'].includes(name)) {
+    UI.historyId = null;
+    UI.analysisFromAnalytics = false;
+  }
   lastClock = performance.now();
   persist();
   render();
@@ -19245,9 +19248,9 @@ function render() {
   const main = $('#main');
   const views = { setup: setupHTML, practice: practiceHTML, result: resultHTML, review: reviewHTML,
     blind: blindHTML, progress: progressHTML, history: historyHTML, 'history-session': historySessionHTML,
-    'history-review': historyReviewHTML, bank: bankHTML };
-  const showNav = ['setup', 'bank', 'history', 'progress'].includes(UI.page);
-  const nav = [['setup', 'Full Papers'], ['bank', 'Question Bank'], ['history', 'History'], ['progress', 'My Progress']];
+    'history-review': historyReviewHTML, bank: bankHTML, analytics: analyticsHTML };
+  const showNav = ['setup', 'bank', 'history', 'analytics', 'progress'].includes(UI.page);
+  const nav = [['setup', 'Full Papers'], ['bank', 'Question Bank'], ['history', 'History'], ['analytics', 'Analytics'], ['progress', 'My Progress']];
   const active = document.activeElement;
   const restoreControl = UI.page === 'setup' && main.contains(active) && active.matches('button[data-action], input[data-action], select');
   const focusId = restoreControl ? active.id : '';
@@ -19331,7 +19334,7 @@ return `<div class="sessiontop quant-test-controls"><div class="sessionleft"><bu
 }
 function recordHistory(q,answer,good,time,sid){let h=P.progress[q.id]||{attempts:0,correctCount:0,wrongCount:0,totalSeconds:0};h.attempts++;if(good===true)h.correctCount++;else if(good===false)h.wrongCount++;h.lastCorrect=good;h.lastValue=answer;h.lastSeconds=time;h.totalSeconds+=time;h.lastAt=Date.now();h.lastSession=sid;P.progress[q.id]=h}
 function submitAnswer(){flushClock();let s=session();if(!s||s.state!=='running'||isExam(s))return;let q=currentQ(),id=q.id;if(s.submissions[id])return;let val=String(s.drafts[id]??'').trim();if(!val||q.question_type==='TITA'&&normalizeNumber(val)===null){let err=$('#answerError');if(err){err.classList.remove('hidden');err.textContent=q.question_type==='TITA'?'Enter a valid numerical answer.':'Select an option first.'}return}
-let good=correct(q,val);s.submissions[id]={value:val,correct:good,at:Date.now()};recordHistory(q,val,good,s.times[id]||0,s.sessionId);delete s.skipped[id];persist();render();}
+let good=correct(q,val);s.submissions[id]={value:val,correct:good,at:Date.now(),firstAttempt:!hasAnswer(q)};recordHistory(q,val,good,s.times[id]||0,s.sessionId);delete s.skipped[id];persist();render();}
 function setDraft(val){let s=session();if(!s||s.state!=='running')return;let q=currentQ();if(!isExam(s)&&s.submissions[q.id])return;s.drafts[q.id]=val;delete s.skipped[q.id];persist();let err=$('#answerError');if(err)err.classList.add('hidden');if(q.question_type==='MCQ'){document.querySelectorAll('.choice').forEach(el=>{let on=el.dataset.option===val;el.classList.toggle('selected',on);el.setAttribute('aria-pressed',String(on))})}}
 function jump(index) {
   flushClock();
@@ -19377,9 +19380,9 @@ function confirmEnd() {
   $('#quantDialogTitle').focus();
 }
 function finishSession(auto){let s=session();if(!s||s.state==='finished')return;
-s.state='finished';s.finishedAt=Date.now();if($('#quantDialog').open)$('#quantDialog').close();if(isExam(s)){for(let id of s.ids){let val=String(s.drafts[id]??'').trim();if(isAnswered(s,id)){let q=BY_ID.get(id),good=correct(q,val);s.submissions[id]={value:val,correct:good,at:s.finishedAt};recordHistory(q,val,good,s.times[id]||0,s.sessionId);}}}
+s.state='finished';s.finishedAt=Date.now();if($('#quantDialog').open)$('#quantDialog').close();if(isExam(s)){for(let id of s.ids){let val=String(s.drafts[id]??'').trim();if(isAnswered(s,id)){let q=BY_ID.get(id),good=correct(q,val);s.submissions[id]={value:val,correct:good,at:s.finishedAt,firstAttempt:!hasAnswer(q)};recordHistory(q,val,good,s.times[id]||0,s.sessionId);}}}
 let stats=sessStats(s),attempted=s.ids.filter(id=>!!s.submissions[id]).length,good=s.ids.filter(id=>s.submissions[id]?.correct).length;
-if(!s.resultRecorded){P.sessions.unshift({id:s.sessionId,started:s.created,finished:s.finishedAt,mode:s.config.mode,questions:s.ids.length,attempted,scoredAttempts:summaryMetrics(s).scoredAttempts,correct:good,exam:s.config.mode==='full'?fullExam(s.config)||'cat':s.config.exam||'cat',seconds:s.elapsed,yearLabels:s.config.years,slots:s.config.slots,items:snapshotHistory(s)});P.sessions=P.sessions.slice(0,100);s.resultRecorded=true}
+if(!s.resultRecorded){P.sessions.unshift({id:s.sessionId,started:s.created,finished:s.finishedAt,mode:s.config.mode,revision:Boolean(s.config.revisionIds?.length),questions:s.ids.length,attempted,scoredAttempts:summaryMetrics(s).scoredAttempts,correct:good,exam:s.config.mode==='full'?fullExam(s.config)||'cat':s.config.exam||'cat',seconds:s.elapsed,yearLabels:s.config.years,slots:s.config.slots,items:snapshotHistory(s)});P.sessions=P.sessions.slice(0,100);s.resultRecorded=true}
 UI.page='result';UI.reviewAt=null;UI.historyId=null;UI.showAnalysis=false;lastClock=performance.now();persist();render();if(auto)notify('Overall session time ended. Results are ready.');window.scrollTo({top:0,behavior:'instant'});
 }
 function openNavigator(){let s=session();if(!s)return;flushClock();UI.drawer=true;let count=sessStats(s),nav=s.ids.map((id,i)=>{let status=attemptStatus(s,id);return `<button class="navsquare ${status==='correct'||status==='answered'?'done':''} ${status==='wrong'?'bad':''} ${s.flagged[id]?'flag':''} ${i===s.index?'now':''}" data-action="jump" data-index="${i}" aria-label="Question ${i+1}, ${status}">${i+1}</button>`}).join('');
@@ -19406,7 +19409,11 @@ function snapshotHistory(s) {
     const item = { id };
     const response = answer?.value ?? s.drafts[id];
     if (response != null && String(response).trim()) item.response = response;
-    if (answer) item.correct = answer.correct;
+    if (answer) {
+      item.correct = answer.correct;
+      if (Number.isFinite(answer.at)) item.at = answer.at;
+      if (typeof answer.firstAttempt === 'boolean') item.firstAttempt = answer.firstAttempt;
+    }
     if (s.skipped[id]) item.skipped = true;
     if (s.flagged[id]) item.flagged = true;
     if (s.visits?.[id]) item.visits = s.visits[id];
@@ -19428,7 +19435,7 @@ function restoreSessionHistory(active = null) {
       .filter(([id, attempt]) => BY_ID.has(id) && attempt?.lastSession === record.id)
       .sort(([, first], [, second]) => first.lastAt - second.lastAt)
       .map(([id, attempt]) => ({
-        id, response: attempt.lastValue, correct: attempt.lastCorrect, seconds: attempt.lastSeconds
+        id, response: attempt.lastValue, correct: attempt.lastCorrect, seconds: attempt.lastSeconds, at: attempt.lastAt
       }));
   }
 }
@@ -19453,6 +19460,7 @@ function historySummary(record) {
 }
 
 function historyMode(record) {
+  if (record.revision) return 'Targeted revision';
   return esc(record.mode==='full'?fullTitle({exam:record.exam||'cat'}):MODES[record.mode]?.[0]||record.mode||'Practice');
 }
 
@@ -19610,12 +19618,24 @@ function doAction(a,el){let c=P.config,s=session(),q=currentQ(),id=q?.id;
  case 'end-session':closeNavigator();confirmEnd();break;
  case 'back-result':UI.page='result';UI.reviewAt=null;render();break;
  case 'open-history':UI.historyFrom=el.dataset.from==='progress'?'progress':'setup';page('history');break;
- case 'history-session':UI.historyId=el.dataset.id;page('history-session');break;
+ case 'history-session':UI.analysisFromAnalytics=false;UI.historyId=el.dataset.id;page('history-session');break;
  case 'history-question':UI.reviewOrigin='';UI.page='history-review';UI.reviewAt=Number(el.dataset.index);render();window.scrollTo({top:0,behavior:'instant'});break;
  case 'review-question':UI.reviewAt=Number(el.dataset.index);UI.page='review';render();window.scrollTo({top:0,behavior:'instant'});break;
  case 'review-prev':UI.reviewAt=Math.max(0,UI.reviewAt-1);render();window.scrollTo({top:0,behavior:'instant'});break;
  case 'review-next':{const count=UI.page==='history-review'?historyItems(selectedHistory()).length:s.ids.length;UI.reviewAt=Math.min(count-1,UI.reviewAt+1);}render();window.scrollTo({top:0,behavior:'instant'});break;
  case 'view-analysis':revealAnalysis();break;
+ case 'analytics-reset':UI.analytics=analyticsDefaults();UI.analyticsLimit=10;render();$('#quantAnalyticsExam')?.focus();break;
+ case 'analytics-more':UI.analyticsLimit+=10;render();break;
+ case 'analytics-session':UI.historyId=el.dataset.id;UI.analysisFromAnalytics=true;revealAnalysis();break;
+ case 'analytics-revision':{
+   const missed=new Set(analyticsViewData().missed);
+   startTargetedRevision(BANK.filter(q=>q.topic===el.dataset.topic&&missed.has(q.id)).map(q=>q.id));
+   break;
+ }
+ case 'revise-mistakes':{
+   P.config={...defaultConfig(),exam:c.exam,mode:'incorrect'};UI.builder=true;UI.builderOpen=true;UI.chooseMode=false;
+   UI.subSearch='';UI.selectedUnits.clear();page('setup');break;
+ }
  case 'open-blind':openBlind();break;
  case 'blind-jump':openBlind(Number(el.dataset.index));break;
  case 'choose-blind':{
@@ -19883,6 +19903,125 @@ function reportName(record) {
   return esc(paperLabel({ exam: record.exam, years: record.yearLabels, slots: record.slots || [] }));
 }
 
+function percentileDisplay(value) {
+  return Number(value.toFixed(value >= 99 ? 2 : 1)).toString();
+}
+
+function benchmarkFor(record, items, score) {
+  if (record.mode !== 'full' || record.partial || record.yearLabels?.length !== 1) return null;
+  const exam = record.exam;
+  const year = Number(record.yearLabels[0]);
+  const slot = exam === 'cat' && record.slots?.length === 1 ? Number(record.slots[0]) : null;
+  if (!['cat', 'xat'].includes(exam) || (exam === 'cat' && ![1, 2, 3].includes(slot))) return null;
+  const expected = bankFor(exam).filter(q => q.year === year && (exam === 'xat' || q.slot === slot));
+  const used = new Set(items.map(item => item.id));
+  if (!expected.length || items.length !== expected.length || expected.some(q => !used.has(q.id))) return null;
+  return window.QuantPerformance.estimatePercentile(exam, year, slot, score, expected.some(q => !isScored(q)));
+}
+
+function benchmarkHTML(benchmark, exam) {
+  if (!benchmark) return '';
+  const { kind, lower, upper, source, rows, references, value } = benchmark;
+  if (kind === 'excluded' || kind === 'unsupported') {
+    const reason = kind === 'excluded' ? 'This bank has unscored questions and the published benchmark may use different scoring.'
+      : 'This score falls outside the shared marks range of the XAT QADI reference years.';
+    return `<p class="helptext quant-benchmark-note">Sectional percentile unavailable. ${reason}</p>`;
+  }
+  const lowLabel = lower == null ? '' : percentileDisplay(lower);
+  const highLabel = upper == null ? '' : percentileDisplay(upper);
+  const label = kind === 'below' ? `Below ${percentileDisplay(value)}` : kind === 'above' ? `Above ${percentileDisplay(value)}`
+    : kind === 'around' ? `Around ${percentileDisplay(value)}` : lowLabel === highLabel ? lowLabel : `${lowLabel}–${highLabel}`;
+  const title = kind === 'average' ? 'Estimated percentile range' : ['below', 'above', 'around'].includes(kind) ? 'Published benchmark band'
+    : lowLabel === highLabel ? 'Estimated sectional percentile' : 'Estimated percentile range';
+  const link = ({ name, url }) => `<a href="${attr(url)}" target="_blank" rel="noopener noreferrer">${esc(name)}</a>`;
+  const message = kind === 'average'
+    ? `Average of ${references.length} XAT QADI year estimates at this score, ±1.5 percentile points. The range is a practice reference.`
+    : exam === 'cat' ? 'Practice estimate from raw QA marks for this slot. Official CAT percentiles use scaled scores.'
+      : 'Practice estimate from published QADI marks for this year.';
+  return `<section class="quant-benchmark card" aria-label="Sectional percentile benchmark"><div><span>${title}</span><strong>${label}</strong></div>
+    <div><p>${message}</p>${source ? `<details><summary>Source and reference marks</summary><p>${link(source)}</p>
+      <table><thead><tr><th scope="col">Percentile</th><th scope="col">Marks</th></tr></thead><tbody>
+      ${rows.map(([p, low, high]) => `<tr><td>${p}</td><td>${low === high ? low : `${low}–${high}`}</td></tr>`).join('')}
+      </tbody></table></details>` : `<details><summary>Reference years</summary><ul>${references.map(ref => `<li>${ref.year} · ${link(ref)}</li>`).join('')}</ul></details>`}</div></section>`;
+}
+
+function analyticsDefaults() {
+  return { exam: 'both', mode: 'all', from: '', to: '' };
+}
+
+function analyticsViewData() {
+  const { exam, mode, from, to } = UI.analytics;
+  const start = from ? new Date(`${from}T00:00:00`).getTime() : -Infinity;
+  const end = to ? new Date(`${to}T00:00:00`) : null;
+  if (end) end.setDate(end.getDate() + 1);
+  return window.QuantPerformance.buildAnalytics(P.sessions, BANK, P.progress, { exam, mode, from: start, until: end ? end.getTime() : Infinity });
+}
+
+function accuracyLabel(data) {
+  return data.attempted ? `${Math.round(data.correct * 100 / data.attempted)}%` : '—';
+}
+
+function analyticsStats(data) {
+  return `<div><strong>${data.answered}/${data.pool}</strong><small>Coverage</small></div>
+    <div><strong>${accuracyLabel(data)}</strong><small>${data.correct}/${data.attempted} first scored answers</small></div>
+    <div><strong>${data.median === null ? '—' : pretty(Math.round(data.median))}</strong><small>${data.timed} timed first correct</small></div>
+    <div><strong>${data.retried ? `${data.recovered}/${data.retried}` : '—'}</strong><small>Recovered on retry</small></div>`;
+}
+
+function analyticsHTML() {
+  const filters = UI.analytics;
+  const modeOptions = [['all', 'All session types'], ...Object.entries(MODES).map(([key, [label]]) => [key, label]), ['revision', 'Targeted revision']];
+  const selectOptions = (pairs, selected) => pairs.map(([key, name]) => `<option value="${key}" ${key === selected ? 'selected' : ''}>${esc(name)}</option>`).join('');
+  const invalidDates = filters.from && filters.to && filters.from > filters.to;
+  const data = invalidDates ? null : analyticsViewData();
+  const visibleSessions = data?.sessions.slice(0, UI.analyticsLimit) || [];
+  const trend = visibleSessions.map(({ record, correct, attempted, repeats, unknown }) => {
+    const percentage = attempted ? Math.round(correct * 100 / attempted) : null;
+    const details = [attempted ? `${correct}/${attempted} first scored answers` : 'No verified first attempts',
+      repeats ? `${repeats} repeats` : '', unknown ? `${unknown} with unknown attempt order` : ''].filter(Boolean).join(' · ');
+    return `<button class="bankitem quant-trend-row" data-action="analytics-session" data-id="${attr(record.id)}">
+      <span class="bankdetails"><strong>${reportName(record)}</strong><span>${historyDate(record)} · ${details}</span></span>
+      <span class="quant-trend-meter" aria-hidden="true">${percentage === null ? '' : `<i style="--pct:${percentage}%"></i>`}</span>
+      <strong>${percentage === null ? '—' : `${percentage}%`}</strong>${icon('arrow')}</button>`;
+  }).join('');
+  const missed = new Set(data?.missed || []);
+  const topics = (data?.topics || []).map(topic => {
+    const questions = BANK.filter(q => q.topic === topic.name && missed.has(q.id));
+    return `<details class="quant-topic"><summary><strong>${esc(topic.name)}</strong><span>${topic.answered}/${topic.pool} attempted</span></summary>
+      <div class="quant-topic-stats">${analyticsStats(topic)}</div>
+      ${questions.length ? `<button class="btn soft quant-topic-retry" data-action="analytics-revision" data-topic="${attr(topic.name)}">Retry ${questions.length} ${esc(topic.name)} question${questions.length === 1 ? '' : 's'}</button>` : ''}
+      <div class="quant-subtopics">${topic.subtopics.map(sub => `<section><h3>${esc(sub.name)}</h3><div class="quant-topic-stats">${analyticsStats(sub)}</div></section>`).join('')}</div>
+    </details>`;
+  }).join('');
+  return `<div class="quant-heading"><div><h1 class="title">Quant Analytics</h1><p class="subtitle">Track coverage, accuracy and timing across completed practice sessions.</p></div></div>
+    <section class="card quant-analytics-filters" aria-label="Analytics filters">
+      <label>Exam<select class="select" id="quantAnalyticsExam">${selectOptions([['both', 'CAT + XAT'], ['cat', 'CAT QA'], ['xat', 'XAT QADI']], filters.exam)}</select></label>
+      <label>Session type<select class="select" id="quantAnalyticsMode">${selectOptions(modeOptions, filters.mode)}</select></label>
+      <label>Completed from<input class="fieldinput" id="quantAnalyticsFrom" type="date" value="${attr(filters.from)}"></label>
+      <label>Completed through<input class="fieldinput" id="quantAnalyticsTo" type="date" value="${attr(filters.to)}"></label>
+      <button class="btn ghost quant-analytics-reset" data-action="analytics-reset">Reset filters</button>
+    </section>
+    ${invalidDates ? '<p class="helpernote" role="status">Choose an end date on or after the start date.</p>' : `
+    <p class="quant-analytics-summary" role="status">${data.comparable} matching session${data.comparable === 1 ? '' : 's'} · ${data.repeats} repeat scored answers${data.unknown ? ` · ${data.unknown} with unknown attempt order` : ''}</p>
+    <div class="metricrow quant-analytics-metrics">
+      ${metric(`${data.answered}/${data.pool}`, 'Unique questions attempted')}
+      ${metric(accuracyLabel(data), `First-attempt accuracy (${data.correct}/${data.attempted})`)}
+      ${metric(data.median === null ? '—' : pretty(Math.round(data.median)), `Median time on first correct (${data.timed})`)}
+      ${metric(data.retried ? `${data.recovered}/${data.retried}` : '—', 'Questions recovered on retry')}
+    </div>
+    ${data.partial ? '<p class="helpernote">Some older sessions have partial or summary-only records. Their available responses count toward coverage. Accuracy uses verified first attempts.</p>' : ''}
+    <details class="quant-analytics-method"><summary>How these metrics are calculated</summary><ul>
+      <li>Coverage counts unique answered questions in the selected sessions against the selected exam bank.</li>
+      <li>First-attempt accuracy uses each question’s earliest verified scored answer across your saved history. Median time uses the recorded time on those correct answers.</li>
+      <li>Recovery counts questions retried after an incorrect scored answer and how many were later answered correctly. Blind reattempts follow their original session’s filters.</li>
+    </ul></details>
+    ${data.comparable ? `<section class="card data-card quant-trend"><h2>First-attempt accuracy by session</h2>
+      <div class="bankitems">${trend}</div>${visibleSessions.length < data.sessions.length ? '<button class="btn soft" data-action="analytics-more">Show older sessions</button>' : ''}</section>`
+      : '<p class="helpernote">No completed sessions match these filters. Choose a wider range or finish a practice session.</p>'}
+    ${topics ? `<section class="card data-card quant-coverage"><h2>Topic and subtopic coverage</h2>
+      <p class="subtitle">Open a topic for question counts, timing and recovery by subtopic.</p>${topics}</section>` : ''}`}`;
+}
+
 function sessionAnalysisHTML(record) {
   const items = historyItems(record);
   const rows = items.map((item, index) => ({ item, index, q: BY_ID.get(item.id), outcome: outcomeFor(item) }));
@@ -19891,10 +20030,14 @@ function sessionAnalysisHTML(record) {
   const blank = rows.filter(row => row.outcome === 'unanswered');
   const unscored = rows.filter(row => row.outcome === 'unscored');
   const tries = right.length + wrong.length;
-  const cat = record.exam === 'cat';
-  const earned = right.length * (cat ? 3 : 1);
-  const penalty = cat ? wrong.filter(({ q }) => q.question_type === 'MCQ').length : wrong.length * .25;
-  const score = earned - penalty;
+  const scoreMetrics = ['cat', 'xat'].filter(exam => rows.some(({ q }) => examOf(q) === exam)).map(exam => {
+    const cat = exam === 'cat';
+    const earned = right.filter(({ q }) => examOf(q) === exam).length * (cat ? 3 : 1);
+    const penalty = wrong.filter(({ q }) => examOf(q) === exam && (!cat || q.question_type === 'MCQ')).length * (cat ? 1 : .25);
+    return { exam, earned, penalty, score: earned - penalty };
+  });
+  const fullScore = scoreMetrics.length === 1 ? scoreMetrics[0].score : null;
+  const benchmark = benchmarkFor(record, items, fullScore);
   const topics = new Map();
   const sets = new Map();
   for (const row of rows) {
@@ -19917,7 +20060,11 @@ function sessionAnalysisHTML(record) {
   return `<section class="quant-analysis" aria-labelledby="quantAnalysisTitle">
     <h2 id="quantAnalysisTitle" tabindex="-1">Test analysis</h2>
     ${record.partial ? '<p class="helpernote">This older session only has partial question details. The breakdown uses the available records.</p>' : ''}
-    <div class="metricrow">${record.mode === 'full' && !record.partial ? metric(score, `Section score · ${earned} earned, ${penalty} deducted`) : ''}
+    ${benchmarkHTML(benchmark, record.exam)}
+    <div class="metricrow">${record.partial ? '' : scoreMetrics.map(({ exam, earned, penalty, score }) => {
+      const title = record.mode === 'full' ? 'Section score' : `${EXAMS[exam]} practice score`;
+      return metric(score, `${title} · ${earned} earned, ${penalty} deducted`);
+    }).join('')}
       ${metric(right.length, 'Correct')}${metric(wrong.length, 'Incorrect')}${metric(blank.length, 'Unanswered')}${unscored.length ? metric(unscored.length, 'Unscored') : ''}
       ${metric(tries ? `${Math.round(100 * right.length / tries)}%` : '—', 'Scored-answer accuracy')}${metric(duration(record.seconds), 'Active time')}</div>
     ${record.mode === 'full' && record.exam === 'xat' ? '<p class="helptext">Section score excludes the XAT Part 1 penalty for unattempted questions.</p>' : ''}
@@ -19963,7 +20110,7 @@ function resultHTML(record = analysisRecord()) {
   if (!record) return '<p class="helpernote">Complete a session to view its analysis.</p>';
   const history = UI.historyId;
   return `<div class="quant-heading"><div><h1 class="title">${reportName(record)}</h1><p class="subtitle">${historySummary(record)}</p></div>
-    <button class="btn ghost" ${history ? 'data-action="nav" data-page="history-session"' : 'data-action="nav" data-page="setup"'}>${history ? 'Session history details' : 'New session'} ${icon('arrow')}</button></div>
+    <button class="btn ghost" data-action="nav" data-page="${UI.analysisFromAnalytics ? 'analytics' : history ? 'history-session' : 'setup'}">${UI.analysisFromAnalytics ? 'Back to Analytics' : history ? 'Session history details' : 'New session'} ${icon('arrow')}</button></div>
     <div class="quant-report-actions"><button class="btn primary" data-action="view-analysis">View Test Analysis ${icon('arrow')}</button>
     ${historyItems(record).length ? '<button class="btn soft" data-action="open-blind">Blind Reattempt</button>' : ''}</div>
     ${UI.showAnalysis ? sessionAnalysisHTML(record) : ''}`;
@@ -20037,6 +20184,10 @@ function revisionFromAnalysis(topic, timeHeavy) {
   const ids = items.filter(item => timeHeavy
     ? outcomeFor(item) === 'unanswered' && item.seconds >= 120
     : item.correct === false && BY_ID.get(item.id).topic === topic).map(item => item.id);
+  startTargetedRevision(ids);
+}
+
+function startTargetedRevision(ids) {
   if (!ids.length) return;
   const exams = [...new Set(ids.map(id => examOf(BY_ID.get(id))))];
   P.config = { ...defaultConfig(), exam: exams.length === 1 ? exams[0] : 'both', revisionIds: ids, count: ids.length, order: 'paper' };
@@ -20298,7 +20449,11 @@ document.addEventListener('input',e=>{
 });
 document.addEventListener('change',e=>{
  const t=e.target;
- if(t.id==='quantMode')setMode(t.value);
+ const analyticsField={quantAnalyticsExam:'exam',quantAnalyticsMode:'mode',quantAnalyticsFrom:'from',quantAnalyticsTo:'to'}[t.id];
+ if(analyticsField){
+   UI.analytics[analyticsField]=t.value;UI.analyticsLimit=10;render();document.getElementById(t.id)?.focus({preventScroll:true});
+ }
+ else if(t.id==='quantMode')setMode(t.value);
  else if(t.id==='sessionDuration'||t.id==='orderSelect'||t.id==='quantPacing'||t.id==='quantCount'){
    UI.settingsOpen=$('.quant-settings')?.open||false;
    if(t.id==='sessionDuration')P.config.duration=t.value;
