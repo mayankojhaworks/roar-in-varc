@@ -26,3 +26,37 @@ export const alternate90 = {
   2023: { VALR: 12.5, DM: 10.5 },
   2024: { VALR: 11, DM: 11 },
 }
+
+// Interpolate score-to-percentile reference points. Outside the published marks
+// span, extend the nearest segment and bound the result to a valid percentile.
+const clampPercentile = (value) => Math.max(0, Math.min(100, value))
+const roundPercentile = (value) => Number(value.toFixed(2))
+
+function estimateFromRows(rows, score) {
+  if (!Number.isFinite(score) || !rows || rows.length < 2) return null
+  const sorted = [...rows].sort((a, b) => a[1] - b[1])
+  const index = sorted.findIndex(([, marks]) => marks >= score)
+  const upper = index === -1 ? sorted.length - 1 : Math.max(1, index)
+  const [p0, m0] = sorted[upper - 1]
+  const [p1, m1] = sorted[upper]
+  return {
+    value: clampPercentile(p0 + (score - m0) * (p1 - p0) / (m1 - m0)),
+    extrapolated: score < sorted[0][1] || score > sorted.at(-1)[1],
+  }
+}
+
+export function estimateSectionPercentile(year, section, score) {
+  const direct = estimateFromRows(benchmarks[year]?.[section], score)
+  if (direct) return { ...direct, value: roundPercentile(direct.value), kind: 'year' }
+  const estimates = Object.values(benchmarks)
+    .map((reference) => estimateFromRows(reference[section], score)).filter(Boolean)
+  if (!estimates.length) return null
+  // Each available year contributes equally to the same section at the submitted score.
+  const value = estimates.reduce((total, estimate) => total + estimate.value, 0) / estimates.length
+  return {
+    kind: 'average', value: roundPercentile(value),
+    lower: roundPercentile(clampPercentile(value - 1.5)),
+    upper: roundPercentile(clampPercentile(value + 1.5)),
+    years: estimates.length, extrapolated: estimates.some((estimate) => estimate.extrapolated),
+  }
+}
