@@ -1,6 +1,8 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react'
 import SessionDiagnosis from './SessionDiagnosis'
 import { mistakeReasons } from './diagnostics'
+import { estimateSectionPercentile } from './benchmarks'
+import { papers } from './questionBank'
 import { buildAttemptIndex, clock, firstReveal, originalAnswer, outcomeFor, outcomes } from './reviewData'
 
 const letters = 'ABCDE'
@@ -75,6 +77,8 @@ export default function ReviewWorkspace({ session, questions, label, onBack, sto
   const [notice, setNotice] = useState('')
   const [showCharts, setShowCharts] = useState(false)
   const questionFocus = useRef(null)
+  const analysisFocus = useRef(null)
+  const chartsFocus = useRef(null)
   const reveal = mode === 'reveal'
   const review = store.reviews?.[sessionId] ?? {}
   const hasFlags = session.flags != null
@@ -82,6 +86,15 @@ export default function ReviewWorkspace({ session, questions, label, onBack, sto
     [reveal, store.exams, store.reviews])
   const totals = session.correct + session.wrong + session.skipped
   const attempted = session.correct + session.wrong
+  const percentile = useMemo(() => {
+    const { year, section } = questions[0]?.set ?? {}
+    const paper = papers[section]?.[year]
+    if (!paper || session.type !== 'full-paper' || questions.length !== totals) return null
+    const expected = paper.flatMap((set) => set.questions.map((question) => set.id + '-' + question.number))
+    const actual = new Set(questions.map((question) => question.id))
+    if (actual.size !== totals || expected.length !== totals || !expected.every((id) => actual.has(id))) return null
+    return estimateSectionPercentile(year, section, session.score)
+  }, [questions, session.type, session.score, totals])
   const available = questions.map((question, index) => ({
     ...question, index, outcome: outcomeFor(session.answers?.[question.id], originalAnswer(session, question)),
     flagged: Boolean(session.flags?.[question.id]),
@@ -121,6 +134,17 @@ export default function ReviewWorkspace({ session, questions, label, onBack, sto
     if (next === 'blind' && !blindFilters.includes(filter)) setFilter('all')
     setMode(next)
     setNotice('')
+    if (next === 'reveal') requestAnimationFrame(() => {
+      analysisFocus.current?.focus({ preventScroll: true })
+      analysisFocus.current?.scrollIntoView({ block: 'start' })
+    })
+  }
+
+  function openCharts() {
+    if (!chartsFocus.current) return
+    chartsFocus.current.open = true
+    chartsFocus.current.querySelector('summary')?.focus({ preventScroll: true })
+    chartsFocus.current.scrollIntoView({ block: 'start' })
   }
 
   function changeFilter(value) {
@@ -169,15 +193,32 @@ export default function ReviewWorkspace({ session, questions, label, onBack, sto
     </div>
     <div className="xam-review-controls" role="group" aria-label="Review mode">
       <button type="button" aria-pressed={!reveal} disabled={Boolean(retry)} onClick={() => switchMode('blind')}>Blind reattempt</button>
-      <button type="button" aria-pressed={reveal} disabled={Boolean(retry)} onClick={() => switchMode('reveal')}>Reveal answers</button>
+      <button type="button" aria-pressed={reveal} disabled={Boolean(retry)} className="xam-view-analysis" onClick={() => switchMode('reveal')}>View Test Analysis</button>
     </div>
-    {reveal && <dl className="xam-metrics xam-review-metrics">
+    {reveal && <section className="xam-analysis-summary" aria-labelledby="xam-analysis-title">
+      <h3 id="xam-analysis-title" ref={analysisFocus} tabIndex={-1}>Test analysis</h3>
+      <dl className="xam-metrics xam-review-metrics">
       <div><dt>Original score</dt><dd>{session.score} / {totals}</dd></div>
+      {percentile && <div className="xam-percentile-metric">
+        <dt>{percentile.kind === 'average' ? 'Estimated percentile range' : 'Estimated percentile'}</dt>
+        <dd>{percentile.kind === 'average' ? percentile.lower + '–' + percentile.upper : percentile.value}</dd>
+      </div>}
       <div><dt>Accuracy</dt><dd>{attempted ? Math.round(session.correct / attempted * 100) + '%' : '—'}</dd></div>
       <div><dt>Correct</dt><dd>{session.correct}</dd></div>
       <div><dt>Wrong</dt><dd>{session.wrong}</dd></div>
       <div><dt>Skipped</dt><dd>{session.skipped}</dd></div>
-    </dl>}
+      </dl>
+      <p className="xam-meta">{percentile
+        ? (percentile.kind === 'average'
+          ? 'Average of ' + percentile.years + ' available yearly sectional estimates, ±1.5 percentile points (bounded to 0–100).'
+          : 'Based on this year’s published sectional score references.') +
+          (percentile.extrapolated ? ' Outside some published score points; extrapolated estimate.' : '') +
+          ' Practice estimate, not an official XAT percentile.'
+        : 'Sectional percentile is available for complete single-year papers only.'}</p>
+      <div className="xam-review-controls">
+        <button type="button" onClick={openCharts}>View session charts and benchmark</button>
+      </div>
+    </section>}
     <div className="xam-review-controls">
       <label>Question filter <select value={filter} disabled={Boolean(retry)} onChange={(event) => changeFilter(event.target.value)}>
         {Object.entries(filters).filter(([id]) => (reveal || blindFilters.includes(id)) && (id !== 'flagged' || hasFlags))
@@ -267,7 +308,7 @@ export default function ReviewWorkspace({ session, questions, label, onBack, sto
         <button type="button" disabled={Boolean(retry) || position + 1 >= matching.length} onClick={() => navigate(matching[position + 1].id)}>Next question</button>
       </div>
     </article> : <p className="xam-empty">{questions.length ? 'No questions match this filter.' : 'The questions in this session are unavailable.'}</p>}
-    {reveal && <details className="xam-session-charts" onToggle={(event) => setShowCharts(event.currentTarget.open)}>
+    {reveal && <details ref={chartsFocus} className="xam-session-charts" onToggle={(event) => setShowCharts(event.currentTarget.open)}>
       <summary>Session charts and benchmark</summary>
       {showCharts && <Suspense fallback={<p role="status">Loading session charts…</p>}>
         <PostTestCharts store={store} session={session} onQuestion={(id) => navigate(id, true)} />
