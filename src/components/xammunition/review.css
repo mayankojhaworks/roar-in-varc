@@ -87,3 +87,21 @@
 .xam-mistake-options { display: grid; gap: 5px; margin: 8px 0; border: 1px solid var(--xam-line); }
 .xam-mistake-options label { display: flex; align-items: center; gap: 7px; }
 .xam-mistake-options input { min-height: auto; accent-color: var(--xam-green); }
+
+.xam-review-workspace .xam-review-controls button.xam-view-analysis {
+  background: var(--xam-green); color: var(--xam-white);
+  border-color: var(--xam-green); font-weight: 750;
+}
+.xam-review-workspace .xam-review-controls button.xam-view-analysis[aria-pressed="true"] {
+  background: var(--xam-active); color: var(--xam-green);
+}
+.xam-analysis-summary { scroll-margin-top: 12px; }
+.xam-analysis-summary h3 { margin: 0; }
+.xam-review-workspace .xam-review-metrics .xam-percentile-metric {
+  background: var(--xam-active); color: var(--xam-green);
+  border: 1px solid var(--xam-green); grid-column: span 2;
+}
+.xam-percentile-metric dd { white-space: nowrap; }
+@media (max-width: 360px) {
+  .xam-review-workspace .xam-review-metrics .xam-percentile-metric { grid-column: 1 / -1; }
+}
