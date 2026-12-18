@@ -9,3 +9,11 @@ window.addEventListener('storage', (event) => {
   if (event.newValue === 'dark') document.documentElement.dataset.theme = 'dark'
   else delete document.documentElement.dataset.theme
 })
+
+// Load the isolated display-only math renderer without touching embedded question data.
+if (document.currentScript?.src) {
+  const mathRenderer = document.createElement('script')
+  mathRenderer.src = new URL('./math-renderer.js', document.currentScript.src).href
+  mathRenderer.async = false
+  document.head.append(mathRenderer)
+}

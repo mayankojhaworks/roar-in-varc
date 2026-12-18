@@ -88,3 +88,38 @@
 }
 :root[data-theme="dark"] .calculator-keys button:not(.calculator-clear, .calculator-equals):hover { background: #344155; }
 :root[data-theme="dark"] .calculator button:focus-visible { outline-color: #a6caff; }
+
+/* Math typesetting is restricted to question, choice and solution content. */
+:is(.qbody, .choice-value, .step, .xat-paragraph) math {
+  color: inherit;
+  font-family: math;
+  font-size: 1.08em;
+  letter-spacing: normal;
+  vertical-align: middle;
+  max-width: 100%;
+}
+:is(.qbody, .choice-value, .step) .math-line {
+  max-width: 100%;
+  overflow-x: auto;
+  padding-block: 0.16em;
+}
+:is(.qbody, .choice-value, .step) .formula:has(> .qs-math) {
+  display: inline-block;
+  max-width: 100%;
+  overflow-x: auto;
+  vertical-align: middle;
+}
+:is(.qbody, .choice-value, .step) .math-line .qs-math {
+  math-style: normal;
+}
+@media (max-width: 600px) {
+  :is(.qbody, .choice-value, .step, .xat-paragraph) math {
+    font-size: 1.02em;
+  }
+}
+.qs-math-shell {
+  display: inline-block;
+  max-width: 100%;
+  overflow-x: auto;
+  vertical-align: middle;
+}
