@@ -1,0 +1,55 @@
+@page { size: A4; margin: 15mm 15mm 17mm; @bottom-right { content: "Page " counter(page); font: 9pt Arial, sans-serif; color: #52634d; } }
+:root { color-scheme: light; font-family: Arial, "Noto Sans", sans-serif; color: #17241a; background: #edf0e9; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.pdf-toolbar { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; padding: 12px max(16px,calc((100vw - 180mm)/2)); background: #fff; border-bottom: 1px solid #d5dfd0; font-size: 14px; }
+.pdf-toolbar div { flex: 1; min-width: 210px; } .pdf-toolbar small { display: block; color: #53614f; margin-top: 4px; }
+.pdf-toolbar button { font: 600 14px Arial,sans-serif; border: 1px solid #9cae96; border-radius: 8px; padding: 10px 14px; background: #fff; cursor: pointer; }
+#qsSavePdf { background: #456c37; color: white; border-color: #456c37; } #qsSavePdf:disabled { opacity: .65; cursor: wait; }
+#qsPdfStatus { margin: 0; flex-basis: 100%; font-size: 12px; color: #53614f; }
+.paper { width: min(210mm,100%); margin: 24px auto; padding: 15mm; background: white; box-shadow: 0 3px 24px #25342020; font-size: 11pt; line-height: 1.55; }
+.paper-header { padding-bottom: 12pt; margin-bottom: 14pt; border-bottom: 2px solid #456c37; break-inside: avoid; }
+.brand { color: #456c37; font-size: 10pt; font-weight: bold; letter-spacing: .05em; } .brand span { padding: 0 .4em; }
+h1 { font-size: 21pt; margin: 5pt 0 2pt; line-height: 1.25; color: #243b25; }
+.paper-header p { margin: 3pt 0 0; } .paper-header .date, .paper-note { color: #4f5d4c; font-size: 10pt; }
+.paper-note { margin: 0 0 12pt; }
+.paper-question,.paper-solution { padding: 0 0 12pt; margin: 0 0 13pt; border-bottom: .6pt solid #d5dfd0; break-inside: avoid-page; }
+.paper-question:has(.xat-caselet,.xat-table,.xat-figure),.paper-solution:has(.xat-table,.xat-figure) { break-inside: auto; }
+.question-heading { display: flex; gap: 10pt; flex-wrap: wrap; justify-content: space-between; align-items: baseline; margin: 0 0 7pt; break-after: avoid; }
+.question-heading strong { font-size: 12pt; color: #31592b; }
+.question-heading span { font-size: 9pt; color: #52634d; }
+.qbody { margin: 0 0 7pt; overflow-wrap: break-word; }
+.qbody i { font-family: Georgia,serif; }
+.qbody sup,.qbody sub,.step sup,.step sub { font-size: .75em; }
+.paper-options { display: grid; gap: 3pt; margin: 6pt 0 3pt; }
+.paper-option { display: grid; grid-template-columns: 18pt minmax(0,1fr); gap: 3pt; align-items: baseline; break-inside: avoid; }
+.option-letter { font-weight: bold; color: #364d34; }
+.answer-blank { margin: 8pt 0 0; color: #53614f; }
+.xat-caselet { border: .7pt solid #bdcbb8; border-left: 2pt solid #6d8b64; padding: 8pt; margin: 0 0 8pt; }
+.xat-caselet h3 { margin: 0 0 5pt; font-size: 10pt; color: #31592b; break-after: avoid; }
+.xat-paragraph+.xat-paragraph { margin-top: 5pt; }
+img,.xat-figure,.figure svg { display: block; max-width: 100%; max-height: 200mm; height: auto; object-fit: contain; margin: 8pt auto; break-inside: avoid; }
+.figure { max-width: 100%; margin: 8pt 0; break-inside: avoid; } .figure svg { max-height: 100mm; width: min(100%,135mm); }
+.xat-table { margin: 6pt 0; max-width: 100%; }
+table { width: auto; max-width: 100%; border-collapse: collapse; font-size: 10pt; table-layout: auto; }
+th,td { border: .6pt solid #9eac99; padding: 4pt 6pt; text-align: center; overflow-wrap: anywhere; }
+tr { break-inside: avoid; } thead { display: table-header-group; }
+math { color: inherit; font-family: math; font-size: 1.08em; letter-spacing: normal; vertical-align: middle; max-width: 100%; }
+.math-line { margin: 4pt 0; padding: 2pt 0; max-width: 100%; }
+.math-line math { math-style: normal; }
+.formula,.qs-math-shell { white-space: normal; }
+.frac { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; line-height: 1.15; margin: 0 3px; }
+.frac .num { border-bottom: 1px solid; padding: 0 3px 2px; } .frac .den { padding: 2px 3px 0; }
+.rad { display: inline-flex; align-items: stretch; } .rad-sign { font-size: 1.23em; line-height: 1; } .rad-body { border-top: 1px solid; padding: 2px 3px; line-height: 1; }
+.solutions-section { break-before: page; } h2 { margin: 0 0 10pt; color: #31592b; font-size: 16pt; break-after: avoid; } h4 { margin: 7pt 0 2pt; break-after: avoid; }
+.answer-key { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 4pt 12pt; margin-bottom: 18pt; }
+.answer-key div { display: flex; gap: 8pt; justify-content: space-between; align-items: baseline; border-bottom: .5pt solid #d5dfd0; overflow-wrap: anywhere; break-inside: avoid; }
+.answer-key strong { color: #31592b; flex-shrink: 0; } .answer-key span { text-align: right; }
+.accepted { margin: 0 0 6pt; color: #31592b; } .step { margin: 0 0 5pt; orphans: 2; widows: 2; } .source-caveat { font-size: 10pt; color: #53614f; }
+@media screen and (max-width: 700px) { .paper { margin: 0 auto; padding: 20px; } .answer-key { grid-template-columns: repeat(2,minmax(0,1fr)); } .paper img { max-height: none; } }
+@media print {
+  :root,body { background: white; color: #17241a; }
+  .pdf-toolbar { display: none !important; }
+  .paper { width: auto; max-width: none; margin: 0; padding: 0; box-shadow: none; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .paper-question,.paper-solution { orphans: 2; widows: 2; }
+}

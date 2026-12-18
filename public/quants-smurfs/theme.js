@@ -17,3 +17,11 @@ if (document.currentScript?.src) {
   mathRenderer.async = false
   document.head.append(mathRenderer)
 }
+
+// Completed-session export uses the same bank and math renderer in a read-only preview.
+if (document.currentScript?.src) {
+  const pdfExport = document.createElement('script')
+  pdfExport.src = new URL('./test-pdf.js', document.currentScript.src).href
+  pdfExport.async = false
+  document.head.append(pdfExport)
+}
