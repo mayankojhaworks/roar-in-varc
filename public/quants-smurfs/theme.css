@@ -123,3 +123,10 @@
   overflow-x: auto;
   vertical-align: middle;
 }
+
+/* Prevent inline MathML descenders from creating vertical scroll controls. */
+:is(.qbody, .choice-value, .step) .formula:has(> .qs-math), .qs-math-shell {
+  overflow-y: hidden;
+  padding-block: 0.14em;
+}
+:is(.qbody, .choice-value, .step) .math-line { overflow-y: hidden; }
