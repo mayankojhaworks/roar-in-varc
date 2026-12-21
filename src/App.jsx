@@ -15,8 +15,9 @@ import QuantsSmurfs from './components/QuantsSmurfs'
 import Xammunition from './components/xammunition/Xammunition'
 
 import missionPlanRaw from './data/generated/missionPlan.json'
+import articleBank from './data/generated/articleBank.json'
 
-const missionPlan = buildMissionCalendar(missionPlanRaw)
+const missionPlan = buildMissionCalendar(missionPlanRaw, articleBank)
 
 export default function App() {
   const [uid, setUid] = useState(undefined)

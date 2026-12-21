@@ -28,6 +28,7 @@ const INPUTS = {
 
 const OUTPUT_DIR = path.join(rootDir, 'src', 'data', 'generated')
 const OUTPUT_FILE = path.join(OUTPUT_DIR, 'missionPlan.json')
+const ARTICLE_BANK_FILE = path.join(OUTPUT_DIR, 'articleBank.json')
 
 const SOURCE_LABELS = {
   'aeon.co': 'Aeon',
@@ -241,27 +242,8 @@ function getWrappedItems(items, startIndex, count) {
   })
 }
 
-function getSafeArticlePair(items, startIndex) {
-  if (!items.length) return []
-
-  if (items.length === 1) {
-    return [items[0], items[0]]
-  }
-
-  const first = items[startIndex % items.length]
-
-  for (let offset = 1; offset < items.length; offset += 1) {
-    const candidate = items[(startIndex + offset) % items.length]
-    if (candidate.source !== first.source) {
-      return [first, candidate]
-    }
-  }
-
-  return [first, items[(startIndex + 1) % items.length]]
-}
-
 function buildMissionPlan({ articlePool, crPool, rcPool }) {
-  const orderedArticles = shuffleAvoidAdjacentSource(articlePool)
+  const orderedArticles = articlePool
   const orderedCR = shuffleAvoidAdjacentSource(crPool)
   const orderedRC = shuffleAvoidAdjacentSource(rcPool)
 
@@ -271,7 +253,7 @@ function buildMissionPlan({ articlePool, crPool, rcPool }) {
     return {
       dayNumber: index + 1,
       date: toIsoDate(missionDate),
-      articles: getSafeArticlePair(orderedArticles, index * 2),
+      articles: getWrappedItems(orderedArticles, index * 4, 4),
       crQuestions: getWrappedItems(orderedCR, index * 2, 2),
       rcPassage: getWrappedItems(orderedRC, index, 1)[0] || null,
     }
@@ -306,14 +288,16 @@ async function build() {
     await Promise.all(rcUrls.map((url) => fetchMeta(url, 'rc')))
   )
 
+  const orderedArticles = shuffleAvoidAdjacentSource(articles)
   const missionPlan = buildMissionPlan({
-    articlePool: articles,
+    articlePool: orderedArticles,
     crPool: cr,
     rcPool: rc,
   })
 
   await fs.mkdir(OUTPUT_DIR, { recursive: true })
   await fs.writeFile(OUTPUT_FILE, JSON.stringify(missionPlan, null, 2), 'utf8')
+  await fs.writeFile(ARTICLE_BANK_FILE, JSON.stringify(orderedArticles, null, 2), 'utf8')
 
   console.log(`Generated mission plan at ${OUTPUT_FILE}`)
 }

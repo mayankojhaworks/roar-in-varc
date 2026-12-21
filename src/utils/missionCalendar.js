@@ -17,7 +17,7 @@ export function getCalendarDaysBetween(startDate, endDate) {
   return (Date.parse(endDate) - Date.parse(startDate)) / MS_PER_DAY
 }
 
-export function buildMissionCalendar(missions) {
+export function buildMissionCalendar(missions, articleBank = []) {
   const firstDay = Date.parse(CAT_2027_PLAN_START_DATE)
   const dayCount = getCalendarDaysBetween(CAT_2027_PLAN_START_DATE, CAT_2027_TARGET_DATE) + 1
 
@@ -28,6 +28,9 @@ export function buildMissionCalendar(missions) {
 
     return {
       ...mission,
+      articles: articleBank.length >= 4
+        ? Array.from({ length: 4 }, (_, slot) => articleBank[(index * 4 + slot) % articleBank.length])
+        : mission.articles,
       contentDayNumber: mission.dayNumber,
       dayNumber: index + 1,
       date: `${date}T00:00:00`,
