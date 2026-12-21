@@ -45,16 +45,16 @@ export function buildAnalytics(exams, reviews = {}) {
     const full = type === 'full-paper' && expected?.length === session.ids.length &&
       new Set(session.ids).size === session.ids.length && expected.every((id) => session.ids.includes(id))
     return {
-      session, rows, year, section, type, full: Boolean(full),
+      session, rows, year, section, type, attemptMode: session.attemptMode ?? 'mock', full: Boolean(full),
       day: indiaDate(Date.parse(session.completedAt)),
-      freshFullPaper: Boolean(full && rows.every((row) => !row.repeat)),
+      freshFullPaper: Boolean(session.attemptMode !== 'practice' && full && rows.every((row) => !row.repeat)),
     }
   })
 }
 
 export function filterAnalytics(all, filters) {
   return all.flatMap((entry) => {
-    if ((filters.type && filters.type !== entry.type) || (filters.from && entry.day < filters.from) ||
+    if ((filters.attemptMode && filters.attemptMode !== entry.attemptMode) || (filters.type && filters.type !== entry.type) || (filters.from && entry.day < filters.from) ||
       (filters.to && entry.day > filters.to)) return []
     const rows = entry.rows.filter((row) =>
       row.section === filters.section && (!filters.year || row.year === Number(filters.year)) &&

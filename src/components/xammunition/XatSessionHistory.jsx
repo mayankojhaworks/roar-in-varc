@@ -86,7 +86,7 @@ export default function XatSessionHistory({ exams, reviews, positions, onReview,
         <li key={session.sessionId}>
           <div>
             <strong>{session.label ?? 'Decision Making'} · <time dateTime={day}>{formatDay(day)}</time></strong>
-            <p>{types[type]}{years.length ? ' · ' + years.join(', ') : ''}</p>
+            <p>{types[type]} · {session.attemptMode === 'practice' ? 'Practice Mode' : 'Mock Mode'}{years.length ? ' · ' + years.join(', ') : ''}</p>
             <p>{session.score} / {total} marks · {attempted ? Math.round(session.correct / attempted * 100) + '% accuracy' : 'Accuracy —'} · {total ? Math.round(attempted / total * 100) + '% attempted' : 'Attempts —'} · {clock(session.elapsed)}</p>
             <p>{reviewed}/{total} reviewed · {reattempted} reattempted</p>
           </div>

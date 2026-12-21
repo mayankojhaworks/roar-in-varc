@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react'
+import { AttemptReasons } from './ReasonBank'
 import SessionDiagnosis from './SessionDiagnosis'
 import { mistakeReasons } from './diagnostics'
 import { estimateSectionPercentile } from './benchmarks'
@@ -95,7 +96,7 @@ export default function ReviewWorkspace({ session, questions, label, onBack, sto
   const percentile = useMemo(() => {
     const { year, section } = questions[0]?.set ?? {}
     const paper = papers[section]?.[year]
-    if (!paper || session.type !== 'full-paper' || questions.length !== totals) return null
+    if (!paper || session.type !== 'full-paper' || session.attemptMode === 'practice' || questions.length !== totals) return null
     const expected = paper.flatMap((set) => set.questions.map((question) => set.id + '-' + question.number))
     const actual = new Set(questions.map((question) => question.id))
     if (actual.size !== totals || expected.length !== totals || !expected.every((id) => actual.has(id))) return null
@@ -257,6 +258,7 @@ export default function ReviewWorkspace({ session, questions, label, onBack, sto
         {renderContent(question.set.passage, question.set.category === 'Poetry')}
       </details>}
       {(answerOpen || retry) && <div className="xam-dm-review-body">{renderContent(question.body)}</div>}
+      {reveal && <AttemptReasons store={store} questionId={question.id} sessionId={sessionId} />}
       {answerOpen ? <>
         <ol type="A" className="xam-dm-review-options">
           {question.options.map((option, i) => (

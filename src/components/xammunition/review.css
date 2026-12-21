@@ -105,3 +105,12 @@
 @media (max-width: 360px) {
   .xam-review-workspace .xam-review-metrics .xam-percentile-metric { grid-column: 1 / -1; }
 }
+
+.xam-attempt-reasons { margin: 16px 0; min-width: 0; overflow-wrap: anywhere; }
+.xam-attempt-reasons summary { cursor: pointer; font-weight: 700; }
+.xam-reason-entry { padding: 12px; border: 1px solid currentColor; border-radius: 10px; margin: 8px 0; min-width: 0; }
+.xam-reason-entry p { margin: 6px 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.xam-attempt-reasons input, .xam-attempt-reasons select { max-width: 100%; min-width: 0; }
+.xam-test-mode { display: grid; gap: 8px; margin-bottom: 14px; }
+.xam-reason-dialog textarea { width: 100%; box-sizing: border-box; min-height: 100px; resize: vertical; font: inherit; color: inherit; background: transparent; }
+.xam-practice-feedback { padding: 12px; margin-top: 14px; border: 1px solid currentColor; border-radius: 10px; }

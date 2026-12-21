@@ -7,7 +7,7 @@ import BenchmarkPanel from './BenchmarkPanel'
 
 const tooltipStyle = { background: 'var(--xam-white)', border: '1px solid var(--xam-line)', color: 'var(--xam-ink)' }
 
-const defaults = { section: 'VALR', type: '', year: '', category: '', exposure: '', from: '', to: '' }
+const defaults = { section: 'VALR', type: '', attemptMode: '', year: '', category: '', exposure: '', from: '', to: '' }
 
 function sessionDot(onSession, radius) {
   return ({ cx, cy, payload, stroke }) => {
@@ -24,7 +24,7 @@ function sessionDot(onSession, radius) {
 }
 
 function Trend({ entries, score, onSession }) {
-  const cohort = new Set(entries.map((entry) => entry.type + ':' + entry.exposure))
+  const cohort = new Set(entries.map((entry) => entry.type + ':' + entry.exposure + ':' + entry.attemptMode))
   const comparable = cohort.size <= 1
   const raw = comparable && entries.every((entry) => entry.full && entry.complete && entry.maximum === entries[0]?.maximum)
   const valueOf = (entry) => raw ? entry.score : entry.percent
@@ -143,6 +143,7 @@ export default function PerformanceAnalytics({ store, onReview, onRevision }) {
       <label>Question type <select aria-label="Question type" value={filters.category} onChange={(event) => change('category', event.target.value)}>
         <option value="">All types</option>{categories.map((category) => <option key={category}>{category}</option>)}
       </select></label>
+      <label>Attempt mode <select aria-label="Attempt mode" value={filters.attemptMode} onChange={event => change('attemptMode',event.target.value)}><option value="">All modes</option><option value="practice">Practice Mode</option><option value="mock">Mock Mode</option></select></label>
       <label>Session type <select aria-label="Session type" value={filters.type} onChange={(event) => change('type', event.target.value)}>
         <option value="">All sessions</option>
         {Object.entries(analyticsTypes).map(([key, name]) => <option key={key} value={key}>{name}</option>)}
