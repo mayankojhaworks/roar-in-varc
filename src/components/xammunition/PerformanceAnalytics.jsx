@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { CartesianGrid, Legend, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
 import { analyticsTypes, buildAnalytics, filterAnalytics, masteryGrid, round } from './analyticsData'
-import { formatDay } from './practice'
+import { formatDay, gmatPracticeTotals } from './practice'
 import { RecoveryChart, TimingChart } from './SessionGraphics'
 import BenchmarkPanel from './BenchmarkPanel'
 
@@ -124,8 +124,14 @@ export default function PerformanceAnalytics({ store, onReview, onRevision }) {
   function change(key, value) {
     setFilters((previous) => key === 'section' ? { ...previous, section: value, category: '', year: '' } : { ...previous, [key]: value })
   }
+  const gmat = gmatPracticeTotals(store.cr ?? {}, store.rc ?? {})
   return <section className="xam-panel xam-analytics" aria-label="Performance Analytics">
     <h2>Performance Analytics</h2>
+    <section className="xam-gmat-analytics" aria-label="Daily GMAT Club performance">
+      <h3>GMAT Club practice</h3>
+      <div><article><strong>RC</strong><p>{gmat.passages} passages logged · {gmat.rcAccuracy} accuracy</p></article>
+        <article><strong>CR</strong><p>{gmat.correct} correct · {gmat.wrong} wrong · {gmat.skipped} skipped · {gmat.crAccuracy} accuracy</p></article></div>
+    </section>
     <div className="xam-review-controls xam-xat-sections" role="group" aria-label="Analytics section">
       {[['VALR', 'VALR'], ['DM', 'Decision Making']].map(([key, name]) => <button key={key} type="button"
         aria-pressed={filters.section === key} onClick={() => change('section', key)}>{name}</button>)}

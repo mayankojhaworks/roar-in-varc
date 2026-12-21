@@ -19250,7 +19250,7 @@ function render() {
     blind: blindHTML, progress: progressHTML, history: historyHTML, 'history-session': historySessionHTML,
     'history-review': historyReviewHTML, bank: bankHTML, analytics: analyticsHTML };
   const showNav = ['setup', 'bank', 'history', 'analytics', 'progress'].includes(UI.page);
-  const nav = [['setup', 'Full Papers'], ['bank', 'Question Bank'], ['history', 'History'], ['analytics', 'Analytics'], ['progress', 'My Progress']];
+  const nav = [['setup', 'Practice'], ['bank', 'Question Bank'], ['history', 'History'], ['analytics', 'Analytics'], ['progress', 'My Progress']];
   const active = document.activeElement;
   const restoreControl = UI.page === 'setup' && main.contains(active) && active.matches('button[data-action], input[data-action], select');
   const focusId = restoreControl ? active.id : '';
@@ -19389,7 +19389,7 @@ function openNavigator(){let s=session();if(!s)return;flushClock();UI.drawer=tru
 $('#drawerContent').innerHTML=`<div class="navlegend"><span><i class="legenddot good"></i>Answered</span><span><i class="legenddot bad"></i>Incorrect</span><span><i class="legenddot flag"></i>Review</span></div><div class="navactions"><span class="pill">${count.answered}/${s.ids.length} answered</span><span class="pill">${count.flags} marked</span></div><div class="navgrid">${nav}</div><div class="divider"></div><button class="btn danger wide" data-action="end-session">${icon('flag')} Finish session</button>`;
 $('#drawerWrap').classList.add('open');$('#drawerWrap').setAttribute('aria-hidden','false');document.body.style.overflow='hidden';}
 function closeNavigator(){UI.drawer=false;$('#drawerWrap').classList.remove('open');$('#drawerWrap').setAttribute('aria-hidden','true');document.body.style.overflow='';lastClock=performance.now()}
-function openHelp(){UI.modal='help';$('#modalContent').innerHTML=`<h2 id="modalTitle">How Focus Practice works</h2><p style="line-height:1.8;margin:12px 0 18px">Choose a year or slot under Full Papers, or open Build your session for a custom drill. The timer starts when you select <strong>Begin Test</strong> and pauses if you leave the tab. Drills can show an optional pacing reminder.</p><div class="helpernote">Full paper mode hides correct answers until you finish. Focused drills show the explanation after you check an answer. Use bookmarks and notes to create future revision sessions.</div><div class="modalactions"><button class="btn primary" data-action="close-modal">Got it</button></div>`;$('#modalWrap').classList.add('on')}
+function openHelp(){UI.modal='help';$('#modalContent').innerHTML=`<h2 id="modalTitle">How Focus Practice works</h2><p style="line-height:1.8;margin:12px 0 18px">Choose a year or slot under Full Papers, or choose a practice pathway for a custom drill. The timer starts when you select <strong>Begin Test</strong> and pauses if you leave the tab. Drills can show an optional pacing reminder.</p><div class="helpernote">Full paper mode hides correct answers until you finish. Focused drills show the explanation after you check an answer. Use bookmarks and notes to create future revision sessions.</div><div class="modalactions"><button class="btn primary" data-action="close-modal">Got it</button></div>`;$('#modalWrap').classList.add('on')}
 function closeModal(){UI.modal=null;$('#modalWrap').classList.remove('on');lastClock=performance.now()}
 function summaryMetrics(s){const submissions=s.ids.map(id=>s.submissions[id]).filter(Boolean);
 const scoredAttempts=submissions.filter(sub=>typeof sub.correct==='boolean').length;
@@ -19543,8 +19543,8 @@ function setMode(mode) {
   UI.chooseMode = false;
   UI.subSearch = '';
   UI.selectedUnits.clear();
-  persist();
-  render();
+  if (UI.page !== 'setup') page('setup');
+  else { persist(); render(); }
 }
 function changeToggle(kind, value) {
   const config = P.config;
@@ -19568,14 +19568,17 @@ function doAction(a,el){let c=P.config,s=session(),q=currentQ(),id=q?.id;
  case 'close-modal':closeModal();break;
  case 'exam':changeExam(el.dataset.value);break;
  case 'paper-exam':UI.paperExam=el.dataset.value;render();break;
- case 'toggle-builder':{
-   UI.builder=true;
-   UI.builderOpen=!UI.builderOpen;
-   if(c.mode==='full')P.config={...defaultConfig(),exam:c.exam};
-   if(UI.builderOpen&&UI.chooseMode&&P.config.exam!==UI.paperExam)changeExam(UI.paperExam);
-   if(!UI.builderOpen&&UI.chooseMode)UI.builder=false;
-   render();
-   if(UI.builderOpen)$('#quantMode')?.focus({preventScroll:true});
+ case 'practice-mode':{
+   const mode=el.dataset.value;
+   if(mode==='full'){
+     UI.builder=false; UI.builderOpen=false; UI.chooseMode=true;
+     page('setup');
+   }else if(Object.hasOwn(MODES,mode)){
+     if(UI.builder&&!UI.chooseMode&&c.mode===mode&&!c.targetId&&!c.revisionIds?.length)break;
+     if(!UI.builder && P.config.exam!==UI.paperExam) P.config={...defaultConfig(),exam:UI.paperExam};
+     UI.builder=true; UI.builderOpen=true;
+     setMode(mode);
+   }
    break;
  }
  case 'prepare-paper':preparePaper(Number(el.dataset.year),Number(el.dataset.slot)||null);break;
@@ -19711,15 +19714,20 @@ function paperShelf() {
 }
 
 function setupHTML() {
-  return `${resumeRow()}<div class="quant-workspace" data-builder-open="${UI.builderOpen}">
-    <aside class="quant-rail" aria-label="Session builder">
-      <button class="btn quant-builder-toggle" data-action="toggle-builder" aria-expanded="${UI.builderOpen}" aria-controls="quantBuilder">
-        ${icon('list')}<span>Build your session</span>
-      </button>
-      <div id="quantBuilder" class="quant-builder card" ${UI.builderOpen ? '' : 'hidden'}>${UI.builderOpen ? builderFilters() : ''}</div>
-    </aside>
-    <div class="quant-main">${UI.builder ? builderSelection() : paperShelf()}</div>
-  </div>`;
+  const paths = [
+    ['full','Full Papers','Complete previous-year papers','book'],
+    ['focused','Focused Drill','Master specific topics','target'],
+    ['mixed','Mixed Practice','Practise across topics','grid'],
+    ['incorrect','Incorrect Answers','Revisit your mistakes','flag'],
+    ['bookmarked','Bookmarked Questions','Revise saved questions','bookmark'],
+    ['unattempted','Unattempted','Explore remaining questions','check'],
+  ];
+  const current=UI.builder&&!UI.chooseMode?P.config.mode:'full';
+  return `${resumeRow()}<section class="quant-practice-paths" aria-label="Practice pathways">
+    ${paths.map(([mode,label,description,symbol])=>`<button type="button" class="quant-path" data-action="practice-mode" data-value="${mode}" aria-pressed="${current===mode}">
+      ${icon(symbol)}<span><strong>${label}</strong><small>${description}</small></span></button>`).join('')}
+  </section>
+  <div class="quant-main">${UI.builder&&!UI.chooseMode ? builderSelection() : paperShelf()}</div>`;
 }
 
 function unitsOf(questions, keepCaselets = true) {
@@ -19746,20 +19754,14 @@ function unitKey(unit) {
 
 function builderFilters() {
   const config = P.config;
-  const drillModes = Object.entries(MODES).filter(([key]) => key !== 'full');
   const filterExam = [['cat', 'CAT'], ['xat', 'XAT'], ['both', 'Both']];
-  const mode = `<label class="fieldlabel" for="quantMode">Session type</label><select id="quantMode" class="select">
-    <option value="" ${UI.chooseMode ? 'selected' : ''} disabled>Choose a session type</option>
-    ${drillModes.map(([key, [label]]) => `<option value="${key}" ${!UI.chooseMode && key === config.mode ? 'selected' : ''}>${label}</option>`).join('')}</select>`;
-  if (UI.chooseMode) return mode;
-  if (config.targetId || config.revisionIds?.length) return `${mode}<div class="setting"><p>${config.targetId ? 'One question selected from the library.' : 'Questions selected from your test analysis.'}</p>
+  if (config.targetId || config.revisionIds?.length) return `<div class="setting"><p>${config.targetId ? 'One question selected from the library.' : 'Questions selected from your test analysis.'}</p>
     <button class="btn soft" data-action="clear-target">Use custom filters</button></div>`;
   const topicPool = eligible({ ...config, topics: [], groups: [] });
   const topics = TOPICS.map(topic => [topic, topicPool.filter(q => q.topic === topic).length])
     .filter(([topic, count]) => count || config.topics.includes(topic));
   const groups = groupNames();
-  return `${mode}
-    ${settingsRow('Exam', `<div class="chiprow">${filterExam.map(([key, label]) => `<button class="chip ${config.exam === key ? 'on' : ''}" data-action="exam" data-value="${key}" aria-pressed="${config.exam === key}">${label}</button>`).join('')}</div>`)}
+  return `${settingsRow('Exam', `<div class="chiprow">${filterExam.map(([key, label]) => `<button class="chip ${config.exam === key ? 'on' : ''}" data-action="exam" data-value="${key}" aria-pressed="${config.exam === key}">${label}</button>`).join('')}</div>`)}
     ${settingsRow('Years', chipRow('years', yearsFor(config.exam)))}
     ${config.exam !== 'xat' ? settingsRow('CAT slots', chipRow('slots', SLOTS, SLOTS.map(n => `Slot ${n}`))) : ''}
     ${settingsRow('Topics', chipRow('topics', topics.map(([topic]) => topic), topics.map(([topic, count]) => `${esc(topic)} <span class="ct">${count}</span>`)))}
@@ -19785,6 +19787,7 @@ function builderSelection() {
   return `<div class="quant-heading"><div><h1 class="title">${esc(config.revisionIds?.length ? 'Targeted revision' : sessionTitle(config))}</h1>
     <p class="subtitle">${total} available question${total === 1 ? '' : 's'}${showPool && total ? ' · Select items below or let us build the set.' : ''}</p>
     ${expandedSets ? '<p class="helptext">Matching DI questions bring in the rest of their set.</p>' : ''}</div></div>
+    <section class="quant-builder card" aria-label="Practice filters">${builderFilters()}</section>
     ${showPool ? `<details class="card quant-settings" ${UI.settingsOpen ? 'open' : ''}><summary>Session settings</summary>
       <div class="quant-options"><label>Question count<input id="quantCount" class="fieldinput" type="number" min="1" max="${Math.max(1, total)}" value="${requested || 1}" ${!total || picked ? 'disabled' : ''}></label>
         <label>Timer<select id="sessionDuration" class="select">${['none', 15, 20, 30, 40, 55, 60, 90].map(value => `<option value="${value}" ${String(value) === config.duration ? 'selected' : ''}>${value === 'none' ? 'Count up' : `${value} minutes`}</option>`).join('')}</select></label>
@@ -20453,7 +20456,6 @@ document.addEventListener('change',e=>{
  if(analyticsField){
    UI.analytics[analyticsField]=t.value;UI.analyticsLimit=10;render();document.getElementById(t.id)?.focus({preventScroll:true});
  }
- else if(t.id==='quantMode')setMode(t.value);
  else if(t.id==='sessionDuration'||t.id==='orderSelect'||t.id==='quantPacing'||t.id==='quantCount'){
    UI.settingsOpen=$('.quant-settings')?.open||false;
    if(t.id==='sessionDuration')P.config.duration=t.value;
