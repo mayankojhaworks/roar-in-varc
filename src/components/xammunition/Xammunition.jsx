@@ -2,13 +2,15 @@ import { lazy, Suspense, useEffect, useState } from 'react'
 import { useTrackingClock } from '../../hooks/useTrackingClock'
 import { editTrackingRecord, isTrackingLocked, trackingValue } from '../../utils/tracking'
 import { HEADER_CTA_HREF } from '../../utils/constants'
-import crSource from '../../../content/raw/cr.txt?raw'
+// Preserve the exact launch rotation independently of the main site’s CR feed.
+import crSource from './gmat-cr-rotation-v1.txt?raw'
 import campusPhoto from './xlri-campus.webp'
 import ThemeToggle from '../ThemeToggle'
 import FullscreenToggle from '../FullscreenToggle'
 import PreparationMirror from './PreparationMirror'
 import RcPractice from './RcPractice'
-import { dailyQuestions, examCountdown, formatDay, indiaDate, OUTCOMES, parseCrLinks, rcScore, scoreDay } from './practice'
+import DailyPracticeArchive from './DailyPracticeArchive'
+import { availablePracticeDay, dailyQuestions, examCountdown, formatDay, indiaDate, OUTCOMES, parseCrLinks, rcScore, scoreDay } from './practice'
 import { hasLegacyHistory, useXammunitionStore } from './sessionStore'
 import './xammunition.css'
 import './dm-practice.css'
@@ -41,7 +43,7 @@ function DayMetrics({ score }) {
   )
 }
 
-function CrPractice({ day, today, responses, onMark, onToday }) {
+function CrPractice({ day, today, responses, onMark }) {
   const questions = dailyQuestions(crPool, day)
   const score = scoreDay(responses)
   const past = day !== today
@@ -54,7 +56,6 @@ function CrPractice({ day, today, responses, onMark, onToday }) {
           <h2 id="xam-cr-title">GMAT Club CR</h2>
           <p>{formatDay(day)} · {past ? 'Past practice' : 'Daily practice'}. A new set starts at midnight IST.</p>
         </div>
-        {past && <button type="button" onClick={onToday}>Go to today</button>}
       </div>
       <DayMetrics score={score} />
       <p className="xam-meta" aria-live="polite">{score.marked} of {questions.length} marked. Accuracy uses correct and wrong responses.</p>
@@ -86,7 +87,7 @@ function CrPractice({ day, today, responses, onMark, onToday }) {
   )
 }
 
-function SessionHistory({ records, rcRecords, onSelect, onSelectRc, store, onReview, onRevision }) {
+function SessionHistory({ records, rcRecords, today, onSelect, onSelectRc, store, onReview, onRevision }) {
   const days = [
     ...Object.keys(records).map((day) => ({ day, type: 'CR', score: scoreDay(records[day]) })).filter(({ score }) => score.marked),
     ...Object.keys(rcRecords).map((day) => ({ day, type: 'RC', score: rcScore(rcRecords[day]) })),
@@ -108,7 +109,7 @@ function SessionHistory({ records, rcRecords, onSelect, onSelectRc, store, onRev
               <div><strong>GMAT Club {type} · <time dateTime={day}>{formatDay(day)}</time></strong>
                 <p>{type === 'RC' ? score.count + ' passages logged' : score.marked + ' questions marked'} · {score.accuracy} accuracy</p>
               </div>
-              <button type="button" onClick={() => (type === 'RC' ? onSelectRc : onSelect)(day)}>Review {type} day</button>
+              {availablePracticeDay(day, today) ? <button type="button" onClick={() => (type === 'RC' ? onSelectRc : onSelect)(day)}>Review {type} day</button> : <small>Assignment unavailable</small>}
             </li>
           ))}
         </ul>
@@ -121,7 +122,6 @@ export default function Xammunition({ scope, onBack, isDark, onToggleTheme }) {
   const [tab, setTab] = useState('rc')
   const [today, setToday] = useState(indiaDate)
   const [selectedDay, setSelectedDay] = useState(null)
-  const [selectedRcDay, setSelectedRcDay] = useState(null)
   const { data, update, storageError, importLegacy } = useXammunitionStore(scope)
   const { cr: records, rc: rcRecords, exams, draft, legacyImported } = data
   const [importMessage, setImportMessage] = useState('')
@@ -141,8 +141,7 @@ export default function Xammunition({ scope, onBack, isDark, onToggleTheme }) {
     setRevisionPlan(plan)
     setTab('xat')
   }
-  const day = selectedDay ?? today
-  const rcDay = selectedRcDay ?? today
+  const day = availablePracticeDay(selectedDay, today) ? selectedDay : today
   useEffect(() => {
     const refresh = () => setToday(indiaDate())
     const id = window.setInterval(refresh, 1000)
@@ -204,8 +203,6 @@ export default function Xammunition({ scope, onBack, isDark, onToggleTheme }) {
               setTab(id)
               setExamReview(null)
               if (id === 'revision') setRevisionPreset(null)
-              if (id === 'cr') setSelectedDay(null)
-              if (id === 'rc') setSelectedRcDay(null)
             }}>{label}</button>)}
           </nav>
           {storageError && <p className="xam-empty" role="status">Browser storage is unavailable. New progress may be lost when you leave this page.</p>}
@@ -218,11 +215,11 @@ export default function Xammunition({ scope, onBack, isDark, onToggleTheme }) {
           <Suspense fallback={<p className="xam-panel" role="status">Loading practice…</p>}>
           {tab === 'xat' && <XatPractice saved={draft} update={update} store={data} storageError={storageError}
             revisionPlan={revisionPlan} onClearRevision={() => setRevisionPlan(null)} onRevision={openRevision} />}
-          {tab === 'rc' && <RcPractice day={rcDay} today={today} results={rcRecords[rcDay] ?? {}}
-            onSave={(date, id, value) => saveTracking('rc', date, id, value)} onToday={() => setSelectedRcDay(null)} />}
+          {['rc', 'cr'].includes(tab) && <DailyPracticeArchive day={day} today={today} records={records} rcRecords={rcRecords} onSelect={setSelectedDay} />}
+          {tab === 'rc' && <RcPractice day={day} today={today} results={rcRecords[day] ?? {}}
+            onSave={(date, id, value) => saveTracking('rc', date, id, value)} />}
           {tab === 'cr' && <CrPractice day={day} today={today} responses={records[day] ?? {}}
-            onMark={(id, outcome) => saveTracking('cr', day, id, (current) => current === outcome ? null : outcome)}
-            onToday={() => setSelectedDay(null)} />}
+            onMark={(id, outcome) => saveTracking('cr', day, id, (current) => current === outcome ? null : outcome)} />}
           {tab === 'analytics' && <>
             <div hidden={Boolean(examReview)}>
               <PerformanceAnalytics store={data} onRevision={openRevision} onReview={(session, questionId) => {
@@ -238,8 +235,8 @@ export default function Xammunition({ scope, onBack, isDark, onToggleTheme }) {
             preset={revisionPreset} onBuild={prepareRevision} />}
           {tab === 'history' && <>
             <div hidden={Boolean(examReview)}>
-              <SessionHistory records={records} rcRecords={rcRecords} store={data} onReview={setExamReview} onRevision={openRevision}
-                onSelectRc={(date) => { setSelectedRcDay(date); setTab('rc') }}
+              <SessionHistory records={records} rcRecords={rcRecords} today={today} store={data} onReview={setExamReview} onRevision={openRevision}
+                onSelectRc={(date) => { setSelectedDay(date); setTab('rc') }}
                 onSelect={(date) => { setSelectedDay(date); setTab('cr') }} />
             </div>
             {examReview && <XatReview key={examReview.sessionId} session={examReview} store={data} update={update}

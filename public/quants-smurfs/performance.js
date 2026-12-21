@@ -106,7 +106,8 @@
     const inRange = record => {
       const stamp = timeOf(record);
       return Number.isFinite(stamp) && stamp >= filters.from && stamp < filters.until &&
-        (filters.mode === 'all' || (record.revision ? 'revision' : record.mode) === filters.mode);
+        (filters.mode === 'all' || (record.revision ? 'revision' : record.mode) === filters.mode) &&
+        (!filters.attemptMode || filters.attemptMode === 'all' || (record.attemptMode ?? (record.mode === 'full' ? 'mock' : 'practice')) === filters.attemptMode);
     };
     const sessions = new Map();
     const events = new Map();

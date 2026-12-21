@@ -4,6 +4,7 @@ import { createDraft, elapsedAt, openVisit, recordFlag, recordResponse, recordTi
 import { papers, questionList, sections, sets } from './questionBank'
 import { buildAttemptIndex, clock, describeExposure } from './reviewData'
 import ReviewWorkspace from './ReviewWorkspace'
+import AnalysisTransition from './AnalysisTransition'
 import TestBridge from './TestBridge'
 import { defaultTestMinutes, practiceMarking, shuffledTest, timerPresets } from './testSetup'
 import './test-bridge.css'
@@ -96,7 +97,7 @@ function renderPassageLine(line, key) {
   return <p key={key}>{line}</p>
 }
 
-function Exam({ run, questions, seconds, storageError, onChoose, onJump, onFlag, onExit, onSubmit }) {
+function Exam({ run, questions, seconds, storageError, completionError, onChoose, onJump, onFlag, onExit, onSubmit }) {
   const confirm = useRef(null)
   const content = useRef(null)
   const stem = useRef(null)
@@ -131,20 +132,21 @@ function Exam({ run, questions, seconds, storageError, onChoose, onJump, onFlag,
   }, [run.index])
 
   return createPortal(
-    <section className="xam-dm-exam" aria-label={sessionLabel(questions) + ' session'}>
+    <section className="xam-dm-exam" data-save-error={completionError} aria-label={sessionLabel(questions) + ' session'}>
       <header className="xam-dm-toolbar">
         <span>{run.limit ? 'Time left' : 'Elapsed'} · {clock(run.limit ? Math.ceil(run.limit - seconds) : seconds)}</span>
         {storageError && <span role="status">Browser storage is unavailable. Keep this page open to retain this attempt.</span>}
         <div>
-          <button type="button" onClick={onExit}>Save &amp; exit</button>
-          <button type="button" className="xam-dm-primary" onClick={() => confirm.current.showModal()}>Submit session</button>
+          <button type="button" disabled={completionError} onClick={onExit}>Save &amp; exit</button>
+          <button type="button" className="xam-dm-primary" onClick={() => completionError ? onSubmit() : confirm.current.showModal()}>{completionError ? 'Retry submission' : 'Submit session'}</button>
         </div>
       </header>
+      {completionError && <p className="xam-completion-error" role="alert">Submission could not be saved. Your answers are still in memory. Keep this page open, enable browser storage or make space, and retry submission.</p>}
       <nav className="xam-dm-palette" aria-label="Question navigation" ref={palette}>
         {questions.map((item, i) => (
           <button type="button" key={item.id} aria-current={i === run.index ? 'true' : undefined}
             className={run.flags[item.id] ? 'xam-dm-flagged' : ''}
-            data-answered={Boolean(run.answers[item.id])}
+            disabled={completionError} data-answered={Boolean(run.answers[item.id])}
             aria-label={'Question ' + (i + 1) + (run.answers[item.id] ? ', answered' : ', unanswered') + (run.flags[item.id] ? ', flagged' : '')}
             onClick={() => jump(i)}>{i + 1}</button>
         ))}
@@ -160,7 +162,7 @@ function Exam({ run, questions, seconds, storageError, onChoose, onJump, onFlag,
             <legend className="xam-dm-sr">Answer options</legend>
             {question.options.map((option, i) => (
               <label key={letters[i]} className="xam-dm-option">
-                <input type="radio" name="xam-dm-answer" checked={choice === letters[i]} onChange={() => onChoose(question.id, letters[i])} />
+                <input type="radio" name="xam-dm-answer" checked={choice === letters[i]} disabled={completionError} onChange={() => onChoose(question.id, letters[i])} />
                 <span>{letters[i]}. {option[0]}{option.slice(1).map((line, j) => <span className="xam-dm-line" key={j}>{line}</span>)}</span>
               </label>
             ))}
@@ -169,19 +171,19 @@ function Exam({ run, questions, seconds, storageError, onChoose, onJump, onFlag,
       </div>
       <footer className="xam-dm-toolbar">
         <div>
-          <button type="button" disabled={!choice} onClick={() => onChoose(question.id, null)}>Clear response</button>
-          <button type="button" aria-pressed={Boolean(flagged)} onClick={() => onFlag(question.id)}>{flagged ? 'Marked for review' : 'Mark for review'}</button>
+          <button type="button" disabled={!choice || completionError} onClick={() => onChoose(question.id, null)}>Clear response</button>
+          <button type="button" aria-pressed={Boolean(flagged)} disabled={completionError} onClick={() => onFlag(question.id)}>{flagged ? 'Marked for review' : 'Mark for review'}</button>
         </div>
         <div>
-          <button type="button" disabled={run.index === 0} onClick={() => jump(run.index - 1)}>Previous</button>
-          <button type="button" disabled={run.index === questions.length - 1} onClick={() => jump(run.index + 1)}>Next</button>
+          <button type="button" disabled={completionError || run.index === 0} onClick={() => jump(run.index - 1)}>Previous</button>
+          <button type="button" disabled={completionError || run.index === questions.length - 1} onClick={() => jump(run.index + 1)}>Next</button>
         </div>
       </footer>
       <dialog className="xam-dm-confirm" ref={confirm} aria-labelledby="xam-dm-submit-title">
         <h2 id="xam-dm-submit-title">Submit this session?</h2>
         <p>{remaining ? remaining + (remaining === 1 ? ' question is' : ' questions are') + ' unanswered.' : 'All questions have an answer.'}</p>
         <button type="button" onClick={() => confirm.current.close()}>Keep practising</button>
-        <button type="button" className="xam-dm-primary" onClick={onSubmit}>Submit session</button>
+        <button type="button" className="xam-dm-primary" onClick={() => { confirm.current.close(); onSubmit() }}>Submit session</button>
       </dialog>
     </section>,
     document.body,
@@ -215,13 +217,23 @@ export default function XatPractice({ saved, update, store, storageError, revisi
   const [runToken, setRunToken] = useState(null)
   const active = Boolean(runToken && saved?.runToken === runToken)
   const [now, setNow] = useState(0)
-  const [review, setReview] = useState(null)
+  const [review, setReview] = useState(() => store.exams.find(exam => exam.sessionId === store.pendingAnalysisId) ?? null)
+  const [showCompletion, setShowCompletion] = useState(false)
+  const [completionError, setCompletionError] = useState(false)
+  const analysisReady = useCallback(() => setShowCompletion(false), [])
+  useEffect(() => {
+    if (!review || showCompletion || store.pendingAnalysisId !== review.sessionId) return
+    update(data => data.pendingAnalysisId === review.sessionId ? { ...data, pendingAnalysisId: null } : data)
+  }, [review, showCompletion, store.pendingAnalysisId, update])
+
   const showingSetup = !active && !review && !revisionPlan
   const attemptIndex = useMemo(() => showingSetup ? buildAttemptIndex(store.exams, store.reviews) : null,
     [showingSetup, store.exams, store.reviews])
   const ownsFullscreen = useRef(false)
+  const completionAt = useRef(null)
+  const finishing = useRef(false)
   const questions = saved ? questionList(saved.ids) : []
-  const seconds = active ? elapsedAt(saved, now) : saved?.elapsed ?? 0
+  const seconds = active ? elapsedAt(saved, completionAt.current ?? now) : saved?.elapsed ?? 0
 
   const leaveFullscreen = useCallback(() => {
     if (ownsFullscreen.current && document.fullscreenElement === document.documentElement) {
@@ -266,6 +278,9 @@ export default function XatPractice({ saved, update, store, storageError, revisi
       }
     })
     if (!changed) return false
+    completionAt.current = null
+    finishing.current = false
+    setCompletionError(false)
     if (plan) setBridge(null)
     if (plan?.type === 'revision') onClearRevision()
     setNow(now)
@@ -276,11 +291,11 @@ export default function XatPractice({ saved, update, store, storageError, revisi
     return true
   }
 
-  function updateActive(change) {
+  function updateActive(change, options) {
     return update((data) => {
       if (data.draft?.runToken !== runToken) return data
       return change(data)
-    })
+    }, options)
   }
 
   function changeDraft(change) {
@@ -288,7 +303,7 @@ export default function XatPractice({ saved, update, store, storageError, revisi
   }
 
   function jump(index) {
-    if (index === saved.index) return
+    if (completionError || index === saved.index) return
     const now = Date.now()
     changeDraft((draft) => openVisit(recordTime(draft, now), index, questions[index].id, now))
     setNow(now)
@@ -305,9 +320,13 @@ export default function XatPractice({ saved, update, store, storageError, revisi
   }
 
   function finish(expired = false) {
+    if (finishing.current) return
+    finishing.current = true
+    const submittedAt = completionAt.current ?? Date.now()
+    completionAt.current = submittedAt
     let completed
-    updateActive((data) => {
-      const now = Date.now()
+    const savedCompletion = updateActive((data) => {
+      const now = submittedAt
       const { runToken: _token, visitClockAt: _clock, index: _index, ...final } = recordTime(data.draft, now)
       const scoredQuestions = questions.map((question) => ({
         ...question, answer: final.questions[question.id]?.answer ?? question.answer,
@@ -318,15 +337,23 @@ export default function XatPractice({ saved, update, store, storageError, revisi
         expired: expired || Boolean(final.limit && final.elapsed >= final.limit),
         completedAt: new Date(now).toISOString(), ...scoreQuestions(scoredQuestions, final.answers),
       }
-      return { ...data, draft: null, exams: [completed, ...data.exams] }
-    })
+      if (data.exams.some(exam => exam.sessionId === completed.sessionId)) return data
+      return { ...data, draft: null, pendingAnalysisId: completed.sessionId, exams: [completed, ...data.exams] }
+    }, { requirePersistence: true })
+    if (!savedCompletion || !completed) {
+      finishing.current = false
+      setCompletionError(true)
+      return
+    }
+    setCompletionError(false)
     setRunToken(null)
-    if (completed) setReview(completed)
+    setReview(completed)
+    setShowCompletion(true)
     leaveFullscreen()
   }
 
   useEffect(() => {
-    if (!active) return
+    if (!active || completionError) return
     const timer = window.setInterval(() => setNow(Date.now()), 250)
     function checkpoint() {
       update((data) => data.draft?.runToken === runToken
@@ -340,24 +367,26 @@ export default function XatPractice({ saved, update, store, storageError, revisi
       window.clearInterval(autosave)
       window.removeEventListener('pagehide', checkpoint)
     }
-  }, [active, runToken, update])
+  }, [active, runToken, update, completionError])
 
   useEffect(() => {
     if (!active) leaveFullscreen()
   }, [active, leaveFullscreen])
 
   useEffect(() => {
-    if (active && saved.limit && seconds >= saved.limit) finish(true)
+    if (active && !completionError && saved.limit && seconds >= saved.limit) finish(true)
     // Read the current run and responses when time expires.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [active, saved?.limit, seconds])
+  }, [active, saved?.limit, seconds, completionError])
 
-  if (active) return <Exam run={saved} questions={questions} seconds={seconds} storageError={storageError}
+  if (active) return <Exam run={saved} questions={questions} seconds={seconds} storageError={storageError} completionError={completionError}
     onChoose={(id, value) => changeDraft((draft) => recordResponse(draft, id, value, Date.now()))}
     onFlag={(id) => changeDraft((draft) => recordFlag(draft, id, Date.now()))}
     onJump={jump} onExit={exit} onSubmit={() => finish()} />
 
-  if (review) return <XatReview session={review} store={store} update={update} onRevision={onRevision} onBack={() => setReview(null)} />
+  if (showCompletion) return <AnalysisTransition onReady={analysisReady} />
+
+  if (review) return <XatReview initialAnalysis session={review} store={store} update={update} onRevision={onRevision} onBack={() => setReview(null)} />
 
   function toggle(id) {
     setSelected((ids) => ids.includes(id) ? ids.filter((value) => value !== id) : [...ids, id])

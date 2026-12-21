@@ -2,7 +2,8 @@ import { trackingValue } from '../../utils/tracking.js'
 
 const DAY = 86_400_000
 const INDIA_OFFSET = 330 * 60_000
-const ROTATION_START = Date.UTC(2026, 11, 7) / DAY
+export const PRACTICE_LAUNCH = '2026-12-07'
+const ROTATION_START = Date.parse(PRACTICE_LAUNCH) / DAY
 export const DAILY_CR_COUNT = 10
 export const DAILY_RC_COUNT = 8
 export const EXAM_DAY = '2027-01-03'
@@ -49,6 +50,40 @@ export function dailyQuestions(pool, day, count = DAILY_CR_COUNT) {
     const position = ((offset + index) % pool.length + pool.length) % pool.length
     return pool[position]
   })
+}
+
+// The original launch pools and rotation order are versioned and must not
+// be reordered: a new pool requires a new effective-date rotation.
+export function availablePracticeDay(day, today) {
+  return typeof day === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(day)
+    && Number.isFinite(Date.parse(day)) && new Date(day).toISOString().slice(0, 10) === day
+    && day >= PRACTICE_LAUNCH && day <= today
+}
+
+export function previousPracticeDays(today) {
+  if (!availablePracticeDay(today, today)) return []
+  const days = []
+  for (let time = Date.parse(today) - DAY; time >= Date.parse(PRACTICE_LAUNCH); time -= DAY) {
+    days.push(new Date(time).toISOString().slice(0, 10))
+  }
+  return days
+}
+
+export function practiceStatus(marked, total) {
+  return marked === 0 ? 'Not attempted' : marked >= total ? 'Completed' : 'In progress'
+}
+
+export function gmatPracticeTotals(crRecords, rcRecords) {
+  const cr = Object.values(crRecords).map(scoreDay)
+  const rc = Object.values(rcRecords).map(rcScore)
+  const correct = cr.reduce((sum, day) => sum + day.correct, 0)
+  const wrong = cr.reduce((sum, day) => sum + day.wrong, 0)
+  const skipped = cr.reduce((sum, day) => sum + day.skipped, 0)
+  const passages = rc.reduce((sum, day) => sum + day.count, 0)
+  const rcSum = rc.reduce((sum, day) => sum + day.sum, 0)
+  return { correct, wrong, skipped, passages,
+    crAccuracy: correct + wrong ? Math.round(correct / (correct + wrong) * 100) + '%' : '—',
+    rcAccuracy: passages ? Math.round(rcSum / passages) + '%' : '—' }
 }
 
 export function scoreDay(responses) {

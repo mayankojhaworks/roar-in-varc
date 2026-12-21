@@ -40,7 +40,7 @@ function AccuracySlider({ passage, result, stopsId, onSave, now }) {
   )
 }
 
-export default function RcPractice({ day, today, results, onSave, onToday }) {
+export default function RcPractice({ day, today, results, onSave }) {
   const passages = dailyQuestions(rcPassages, day, DAILY_RC_COUNT)
   const stopsId = useId()
   const score = rcScore(results)
@@ -53,8 +53,7 @@ export default function RcPractice({ day, today, results, onSave, onToday }) {
           <h2 id="xam-rc-title">GMAT Club RC</h2>
           <p>{passages.length} passages · <time dateTime={day}>{formatDay(day)}</time>{day === today && ' · New set at midnight IST'}</p>
         </div>
-        {day !== today && <button type="button" onClick={onToday}>Back to today</button>}
-        {day === today && score.count > 0 && <p className="xam-rc-summary" aria-live="polite">{score.count}/{passages.length} logged · {score.accuracy} accuracy</p>}
+        <p className="xam-rc-summary" aria-live="polite">{score.count}/{passages.length} logged · {score.accuracy} accuracy</p>
       </div>
       <datalist id={stopsId}>
         {accuracyStops.map((percent, index) => <option key={percent} value={index} />)}
