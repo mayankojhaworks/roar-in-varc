@@ -7,6 +7,7 @@ export default function TestBridge({ plan, onCancel, onStart }) {
   const dialog = useRef(null)
   const heading = useRef(null)
   const [page, setPage] = useState(1)
+  const [attemptMode, setAttemptMode] = useState(plan.attemptMode ?? (plan.type === 'full-paper' ? 'mock' : 'practice'))
   const [timer, setTimer] = useState(String(plan.minutes))
   const [custom, setCustom] = useState('')
   const [agreed, setAgreed] = useState(false)
@@ -41,7 +42,7 @@ export default function TestBridge({ plan, onCancel, onStart }) {
   function start(event) {
     event.preventDefault()
     if (page !== 2 || !agreed || !validTimer) return
-    if (!onStart(minutes)) setError('A saved session may already be open. Cancel and check your practice setup.')
+    if (!onStart(minutes, attemptMode)) setError('A saved session may already be open. Cancel and check your practice setup.')
   }
 
   function back() {
@@ -57,6 +58,10 @@ export default function TestBridge({ plan, onCancel, onStart }) {
       <h2 id="xam-test-bridge-title" tabIndex={-1} ref={heading}>{page === 1 ? 'Test instructions' : 'Confirm your test'}</h2>
       <p>{plan.label}</p>
       {page === 1 ? <>
+        <fieldset className="xam-test-mode"><legend>Attempt mode</legend>
+          <label><input type="radio" checked={attemptMode === 'practice'} onChange={() => setAttemptMode('practice')} /> Practice Mode · Check answers during the session</label>
+          <label><input type="radio" checked={attemptMode === 'mock'} onChange={() => setAttemptMode('mock')} /> Mock Mode · Answers after submission</label>
+        </fieldset>
         <table className="xam-test-rules">
           <caption>Practice marking scheme</caption>
           <tbody>
@@ -66,7 +71,7 @@ export default function TestBridge({ plan, onCancel, onStart }) {
           </tbody>
         </table>
         <ul className="xam-test-instructions">
-          <li>Use the question palette to move between questions. You can change, clear, or flag an answer before submission.</li>
+          <li>{attemptMode === 'practice' ? 'Check each answer when ready. Skipping or marking for review requires a reason; the timer pauses while you write.' : 'Use the question palette to move between questions. You can change, clear, or flag an answer before submission.'}</li>
           <li>A countdown submits your test when time runs out. In count-up mode, submit when you’re ready.</li>
           <li>Use <strong>Save &amp; exit</strong> to pause. Resuming keeps your answers, order, and recorded time.</li>
           <li>Questions may appear in a different order on a fresh attempt. Linked questions stay together.</li>
@@ -77,6 +82,7 @@ export default function TestBridge({ plan, onCancel, onStart }) {
         </div>
       </> : <>
         <dl className="xam-test-facts">
+          <div><dt>Attempt mode</dt><dd>{attemptMode === 'practice' ? 'Practice' : 'Mock'}</dd></div>
           <div><dt>Selected questions</dt><dd>{count}</dd></div>
           <div><dt>Topics</dt><dd>{breakdown.size}</dd></div>
           <div><dt>Paper {years.length === 1 ? 'year' : 'years'}</dt><dd>{years.join(', ')}</dd></div>

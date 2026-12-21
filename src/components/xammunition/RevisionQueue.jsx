@@ -3,6 +3,7 @@ import { allCategories, buildRevisionQueue, revisionBuckets, revisionIds } from 
 import { mistakeReasons } from './diagnostics'
 import { clock, outcomes } from './reviewData'
 import { sections } from './questionBank'
+import ReasonBank from './ReasonBank'
 
 export default function RevisionQueue({ store, preset, onBuild }) {
   const focus = preset ?? {}
@@ -61,6 +62,7 @@ export default function RevisionQueue({ store, preset, onBuild }) {
         </div>
       </li>)}
     </ul> : <p className="xam-empty">{queue.length ? 'No questions match these filters.' : 'Complete a practice session to build your revision queue.'}</p>}
+    <ReasonBank store={store} onBuild={onBuild} />
     <details>
       <summary>How revision priority works</summary>
       <p>Repeated errors come first. Later attempts update each question’s status. Retention checks become due after seven days for questions you corrected after a miss. Correct answers in two separate test sessions or blind reattempts at least seven days apart can clear that retention flag.</p>

@@ -245,3 +245,12 @@
 .quant-save-error .btn { margin:12px 8px 0 0; }
 .quant-analytics-filters { grid-template-columns:repeat(auto-fit,minmax(min(145px,100%),1fr)); }
 @media(max-width:420px) { .quant-attempt-modes { grid-template-columns:1fr; } }
+
+.attempt-reasons { margin: 16px 0; min-width: 0; overflow-wrap: anywhere; }
+.attempt-reasons summary { cursor: pointer; font-weight: 700; }
+.attempt-reason-entry { border: 1px solid var(--line); border-radius: 10px; padding: 12px; margin: 8px 0; min-width: 0; }
+.attempt-reason-entry p { margin: 6px 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.reason-filters { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(160px,100%),1fr)); gap: 10px; margin: 12px 0; }
+.reason-filters label { display: grid; gap: 4px; min-width: 0; }
+.reason-filters input, .reason-filters select { width: 100%; min-width: 0; max-width: 100%; }
+#attemptReasonText { width: 100%; min-height: 100px; resize: vertical; margin-top: 8px; }
