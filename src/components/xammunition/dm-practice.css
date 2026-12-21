@@ -166,3 +166,5 @@
 :root[data-theme="dark"] .xam-dm-exam :is(:focus-visible, button[aria-current=true]) { outline-color: var(--exam-accent); }
 :root[data-theme="dark"] .xam-dm-exam .xam-dm-option input { accent-color: var(--exam-accent); }
 :root[data-theme="dark"] .xam-dm-exam :is(th, td) { border-color: var(--exam-line); }
+.xam-completion-error { margin: 0; padding: 8px 14px; background: var(--exam-raised, #f2f4f5); color: inherit; border-bottom: 1px solid var(--exam-line); font-size: .85rem; }
+.xam-dm-exam[data-save-error="true"] { grid-template-rows: auto auto auto minmax(0, 1fr) auto; }

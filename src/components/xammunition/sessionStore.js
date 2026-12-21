@@ -86,7 +86,7 @@ export function useXammunitionStore(scope) {
     return () => window.removeEventListener('storage', sync)
   }, [key])
 
-  const update = useCallback((change) => {
+  const update = useCallback((change, { requirePersistence = false } = {}) => {
     let previous = latest.current
     let canWrite = true
     try {
@@ -97,17 +97,20 @@ export function useXammunitionStore(scope) {
     }
     const next = change(previous)
     if (next === previous) return false
-    latest.current = next
-    setData(next)
     try {
       if (!canWrite) throw new Error('Cannot safely overwrite local progress')
       localStorage.setItem(key, JSON.stringify(next))
       unsaved.current = false
       setStorageError(false)
     } catch {
-      unsaved.current = true
       setStorageError(true)
+      // A completion must not replace an active draft until the finished record
+      // has been durably saved. Other tracking keeps its existing in-memory fallback.
+      if (requirePersistence) return false
+      unsaved.current = true
     }
+    latest.current = next
+    setData(next)
     return true
   }, [key])
 

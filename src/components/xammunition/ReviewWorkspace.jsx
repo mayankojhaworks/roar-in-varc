@@ -68,10 +68,10 @@ function ReattemptTimer({ started }) {
   return <span>{clock((now - started) / 1000)} elapsed</span>
 }
 
-export default function ReviewWorkspace({ session, questions, label, onBack, store, update, renderContent, onRevision, initialQuestionId }) {
+export default function ReviewWorkspace({ session, questions, label, onBack, store, update, renderContent, onRevision, initialQuestionId, initialAnalysis = false }) {
   const sessionId = session.sessionId
   const [selected, setSelected] = useState(() => initialQuestionId ?? store.reviewPositions?.[sessionId] ?? questions[0]?.id)
-  const [mode, setMode] = useState('blind')
+  const [mode, setMode] = useState(initialAnalysis ? 'reveal' : 'blind')
   const [filter, setFilter] = useState('all')
   const [retry, setRetry] = useState(null)
   const [notice, setNotice] = useState('')
@@ -80,6 +80,12 @@ export default function ReviewWorkspace({ session, questions, label, onBack, sto
   const analysisFocus = useRef(null)
   const chartsFocus = useRef(null)
   const reveal = mode === 'reveal'
+  useEffect(() => {
+    if (initialAnalysis) {
+      analysisFocus.current?.focus({ preventScroll: true })
+      analysisFocus.current?.scrollIntoView({ block: 'start' })
+    }
+  }, [initialAnalysis])
   const review = store.reviews?.[sessionId] ?? {}
   const hasFlags = session.flags != null
   const questionHistory = useMemo(() => reveal ? buildAttemptIndex(store.exams, store.reviews) : null,

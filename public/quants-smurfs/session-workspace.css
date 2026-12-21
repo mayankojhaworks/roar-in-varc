@@ -233,3 +233,15 @@
   .quant-path small { font-size: .72rem; }
   .quant-main > .quant-builder { grid-template-columns: minmax(0, 1fr); }
 }
+
+.quant-attempt-modes { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin:14px 0; }
+.quant-attempt-modes button { text-align:left; display:grid; gap:5px; padding:12px; background:var(--sheet); color:var(--ink); border:1px solid var(--line-hard); border-radius:10px; font:inherit; cursor:pointer; }
+.quant-attempt-modes button[aria-pressed=true] { background:var(--olive-tint); border-color:var(--olive); box-shadow:inset 0 0 0 1px var(--olive); }
+.quant-attempt-modes small { color:var(--muted); line-height:1.35; }
+.navsquare.answered { background:var(--line); color:var(--ink); border-color:var(--line-hard); }
+.legenddot.neutral { background:var(--line-hard); }
+.mock-dots .dot.done { background:var(--line-hard); }
+.quant-save-error { max-width:650px; margin:30px auto; }
+.quant-save-error .btn { margin:12px 8px 0 0; }
+.quant-analytics-filters { grid-template-columns:repeat(auto-fit,minmax(min(145px,100%),1fr)); }
+@media(max-width:420px) { .quant-attempt-modes { grid-template-columns:1fr; } }
