@@ -87,7 +87,17 @@ body[data-exam="both"]{--olive:#3e7d87;--olive-deep:#245e69;--olive-tint:#e3f1f3
 .xat-table table{border-collapse:collapse;background:var(--sheet)}
 .xat-table td,.xat-table th{border:1px solid var(--line-hard);padding:5px 8px;text-align:center}
 </style>
-<link rel="stylesheet" href="./theme.css"><link rel="stylesheet" href="./mobile.css"><link rel="stylesheet" href="./session-workspace.css"><link rel="stylesheet" href="/analysis-transition.css"></head><body>
+<link rel="stylesheet" href="./theme.css"><link rel="stylesheet" href="./mobile.css"><link rel="stylesheet" href="./session-workspace.css"><link rel="stylesheet" href="/analysis-transition.css"><style>
+.quant-review-tools {display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:8px}
+.quant-original-attempt {display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:16px;font-size:13px;color:var(--muted)}
+.quant-original-attempt .resultq,.quant-legend-items .resultq {display:inline-flex;align-items:center;min-height:28px;padding:4px 9px;white-space:nowrap}
+.quant-choice-label {font-size:12px;font-weight:700;max-width:38%;text-align:right;color:inherit}
+.quant-reveal {margin-bottom:16px}
+.quant-status-legend {margin-bottom:18px;padding:10px 12px;background:var(--bg);border:1px solid var(--line);border-radius:12px}
+.quant-status-legend strong {display:block;font-size:11px;color:var(--muted);margin-bottom:6px}
+.quant-legend-items {display:flex;flex-wrap:wrap;gap:6px}
+.quant-status-legend .resultq.unscored,.quant-original-attempt .resultq.unscored {background:var(--sheet);color:var(--muted);border-color:var(--line-hard)}
+</style></head><body>
 <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
 <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
 <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 5 12 7-12 7V5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
@@ -19140,7 +19150,7 @@ let P=blankState();
 try{let saved=JSON.parse(localStorage.getItem(STORAGE_KEY)||'null');if(saved&&typeof saved==='object'){P={...blankState(),...saved,config:{...defaultConfig(),...(saved.config||{})}};for(let key of ['progress','bookmarks','notes'])if(!P[key]||typeof P[key]!=='object')P[key]={};if(!Array.isArray(P.sessions))P.sessions=[];if(!Array.isArray(P.reasons))P.reasons=[];}}
 catch(e){}
 if(P.active&&P.active.state==='running')P.active.state='paused'; // reload NEVER starts any timer.
-const UI={page:'setup',paperExam:P.config.exam==='xat'?'xat':'cat',builder:false,builderOpen:false,chooseMode:true,settingsOpen:false,selectedUnits:new Set(),plan:null,showAnalysis:false,reviewOrigin:'',blindAnswer:'',blindStarted:0,drawer:false,modal:null,subSearch:'',reviewAt:null,historyId:null,analysisFromAnalytics:false,analytics:analyticsDefaults(),analyticsLimit:10,historyFrom:'setup'};
+const UI={page:'setup',paperExam:P.config.exam==='xat'?'xat':'cat',builder:false,builderOpen:false,chooseMode:true,settingsOpen:false,selectedUnits:new Set(),plan:null,showAnalysis:false,reviewOrigin:'',reviewRevealed:false,blindAnswer:'',blindStarted:0,drawer:false,modal:null,subSearch:'',reviewAt:null,historyId:null,analysisFromAnalytics:false,analytics:analyticsDefaults(),analyticsLimit:10,historyFrom:'setup'};
 let lastClock=performance.now(),lastSave=performance.now(),toastTimeout=null;
 const $=s=>document.querySelector(s);
 const icon=n=>`<svg class="icon" aria-hidden="true"><use href="#i-${n}"/></svg>`;
@@ -19249,6 +19259,7 @@ function page(name) {
 function render() {
   renderExamSwitch();
   const main = $('#main');
+  if (!['review', 'history-review'].includes(UI.page)) UI.reviewRevealed = false;
   const views = { setup: setupHTML, practice: practiceHTML, result: resultHTML, review: reviewHTML, completing: completingHTML, 'save-error': saveErrorHTML,
     blind: blindHTML, progress: progressHTML, history: historyHTML, 'history-session': historySessionHTML,
     'history-review': historyReviewHTML, analytics: analyticsHTML };
@@ -19321,6 +19332,7 @@ function answerChoices(q, draft, submission, action = 'choose') {
       <span class="choice-key">${optionLabel(q, letter)}</span><span class="choice-value">${q.options_html?.[letter] || esc(q.options?.[letter])}</span><span class="choice-radio"></span></button>`;
   }).join('')}</div>`;
 }
+function calculatorLaunch(){return `<button type="button" class="btn icononly calculator-launch" data-action="calculator" title="Calculator" aria-label="Calculator" aria-controls="catCalculator" aria-expanded="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2"/><path d="M8 7h8M8 12h1m3 0h1m3 0h.01M8 16h1m3 0h1m3 0h.01"/></svg></button>`}
 function practiceHTML(){let s=session();if(!s)return `<div class="emptywrap">No session is active. <button class="btn primary" data-action="nav" data-page="setup">Configure a session</button></div>`;
 if(s.state==='paused')return `<div class="pausedcover card"><div class="pauseicon">${icon('pause')}</div><div class="eyebrow">PAUSED · CLOCK STOPPED</div><h1>Pick up where you left off.</h1><p class="subtitle" style="margin:13px auto 24px">Your responses, bookmarks and time spent are saved. The timer will not restart until you press Resume.</p><button class="btn primary lg" data-action="resume-session">${icon('play')} Resume this session</button><button class="btn ghost lg" data-action="nav" data-page="setup">Back to setup</button><div class="divider"></div><span class="muted small">${s.ids.length} questions · ${sessStats(s).answered} answered · ${duration(s.elapsed)} elapsed</span></div>`;
 if(s.state==='finished'){UI.page='result';return resultHTML()}
@@ -19330,7 +19342,7 @@ const steps=solutionSteps(q);
 let feedback=sub?`<div class="feedback ${sub.correct===false?'bad':''}"><h3>${sub.correct===null?'Unscored question':sub.correct?'✓ Correct':'Review your answer'}</h3><p>${sub.correct===null?'Response saved for review.':sub.correct?'Your answer matches an accepted answer.':`Accepted answer: ${esc(q.correct_answer)}`} · Time on question: ${pretty(s.times[id]||0)}</p></div><div class="solution"><h3>Solution</h3>${steps}${q.fig?`<div class="figure" style="margin-top:15px">${q.fig}</div>`:''}${q.source_solution_caveat?`<p class="helpernote">${esc(q.source_solution_caveat)}</p>`:''}</div>`:'';
 let first=stats.answered;let pct=100*first/s.ids.length;
 let dots=s.ids.length<=45?`<div class="dots ${exam?'mock-dots':''}">${s.ids.map((k,j)=>`<span class="dot ${isAnswered(s,k)?'done':''} ${j===s.index?'current':''} ${s.flagged[k]?'flagged':''}"></span>`).join('')}</div>`:`<div class="progressbar" style="width:210px;max-width:38vw"><span style="width:${pct}%"></span></div>`;
-return `<div class="sessiontop quant-test-controls"><div class="sessionleft"><button class="btn icononly" data-action="open-navigator" title="Question navigator" aria-label="Open question navigator">${icon('list')}</button><div class="sessiontext">${attemptModeLabel(s.config)} <small>Question ${i+1} of ${s.ids.length} · ${stats.answered} answered</small></div></div><div class="sessionright"><span class="sessionclock" id="sessionTimer">Session ${pretty(s.elapsed)}</span>${!exam && s.config.pacing ? `<span class="clockpill" id="qTimer" title="Time on this question">${icon('clock')} ${pretty(s.times[id]||0)}</span>` : ''}<button type="button" class="btn icononly calculator-launch" data-action="calculator" title="Calculator" aria-label="Calculator" aria-controls="catCalculator" aria-expanded="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2"/><path d="M8 7h8M8 12h1m3 0h1m3 0h.01M8 16h1m3 0h1m3 0h.01"/></svg></button><button class="btn icononly" data-action="pause-session" title="Pause" aria-label="Pause session">${icon('pause')}</button><button class="btn icononly" data-action="end-session" title="Finish session" aria-label="Finish session">${icon('flag')}</button></div></div>
+return `<div class="sessiontop quant-test-controls"><div class="sessionleft"><button class="btn icononly" data-action="open-navigator" title="Question navigator" aria-label="Open question navigator">${icon('list')}</button><div class="sessiontext">${attemptModeLabel(s.config)} <small>Question ${i+1} of ${s.ids.length} · ${stats.answered} answered</small></div></div><div class="sessionright"><span class="sessionclock" id="sessionTimer">Session ${pretty(s.elapsed)}</span>${!exam && s.config.pacing ? `<span class="clockpill" id="qTimer" title="Time on this question">${icon('clock')} ${pretty(s.times[id]||0)}</span>` : ''}${calculatorLaunch()}<button class="btn icononly" data-action="pause-session" title="Pause" aria-label="Pause session">${icon('pause')}</button><button class="btn icononly" data-action="end-session" title="Finish session" aria-label="Finish session">${icon('flag')}</button></div></div>
 <section class="questioncard" id="questionCard"><div class="warning" id="warningBar" role="status"><span>${icon('alert')} 200 seconds on this question. Consider moving on.</span><button data-action="skip">Skip for now</button></div>
 <div class="qinner"><div class="qmeta"><div class="tags"><span class="qnum">Question ${i+1}</span></div><div class="qactions"><button class="iconbtn ${P.bookmarks[id]?'active':''}" data-action="bookmark" title="${P.bookmarks[id]?'Remove bookmark':'Bookmark'}" aria-label="Bookmark question">${icon('bookmark')}</button><button class="iconbtn ${P.notes[id]?'active':''}" data-action="note" title="Add note" aria-label="Add private note">${icon('note')}</button></div></div>
 <div class="qbody" id="qBody">${questionBody(q, true)}</div>${opts}${q.question_post_html||''}<div class="inlineerror hidden" id="answerError">Select an option or enter an answer before checking.</div>${feedback}${!exam?attemptReasonsHTML(id,s.sessionId,true):''}
@@ -19447,13 +19459,31 @@ const scoredAttempts=submissions.filter(sub=>typeof sub.correct==='boolean').len
 const correctCount=submissions.filter(sub=>sub.correct===true).length;
 return {attempts:submissions.length,scoredAttempts,correctCount,wrong:scoredAttempts-correctCount,accuracy:scoredAttempts?Math.round(100*correctCount/scoredAttempts):null}}
 function metric(v,l){return `<div class="metric"><div class="v mono">${v}</div><div class="l">${l}</div></div>`}
-function reviewHTML(s=session(),fromHistory=false){if(!s||s.state!=='finished')return resultHTML();let i=Math.max(0,Math.min(s.ids.length-1,UI.reviewAt||0)),q=BY_ID.get(s.ids[i]),answer=s.submissions[q.id],raw=answer?.value??'',good=answer?.correct;
-let opts=q.question_type==='MCQ'?`<div class="answergrid">${optionKeys(q).map(k=>`<div class="choice ${accepted(q,k)?'correct':raw===k&&isScored(q)?'wrong':''}" style="cursor:default"><span class="choice-key">${optionLabel(q,k)}</span><span class="choice-value">${q.options_html?.[k]||esc(q.options?.[k])}</span>${accepted(q,k)?icon('check'):''}</div>`).join('')}</div>`:`<div class="feedback"><h3>Correct answer: ${esc(q.correct_answer)}</h3><p>Your response: ${esc(raw||'Not answered')}</p></div>`;
-let steps=solutionSteps(q);
-const backControl = UI.reviewOrigin === 'analysis' ? 'data-action="view-analysis"' : fromHistory ? 'data-action="nav" data-page="history-session"' : 'data-action="back-result"';
-const outcome = !isScored(q) ? 'Unscored question' : !answer ? (fromHistory && s.skipped[q.id] ? 'Skipped' : 'Not answered') : good ? '✓ Correct answer' : 'Incorrect answer';
-const response = fromHistory && !answer && s.drafts[q.id] ? `Draft: ${esc(s.drafts[q.id])}` : `Your response: ${esc(raw||'—')}`;
-return `<div class="reviewnav"><button class="btn ghost" ${backControl}>${icon('left')} ${UI.reviewOrigin === 'analysis' ? 'Test analysis' : fromHistory ? 'Session questions' : 'Session report'}</button><span class="pill">Review ${i+1} of ${s.ids.length}</span></div><article class="questioncard narrowcard"><div class="qinner"><div class="qmeta"><div class="tags"><strong class="qnum">Q${i+1}</strong><span class="pill">${esc(sourceLabel(q))}</span><span class="pill">${esc(q.topic)} · ${esc(q.subtopic)}</span></div><button class="iconbtn ${P.bookmarks[q.id]?'active':''}" data-action="bookmark" data-id="${attr(q.id)}" title="Bookmark">${icon('bookmark')}</button></div><div class="qbody">${questionBody(q)}</div>${opts}${q.question_post_html||''}<div class="feedback ${answer&&good===false?'bad':''}"><h3>${outcome}</h3><p>${isScored(q)?`Accepted: ${esc(q.correct_answer)} · `:''}${response} · Time: ${s.times[q.id] ? pretty(s.times[q.id]) : '—'}</p></div>${attemptReasonsHTML(q.id,analysisRecord()?.id||s.sessionId)}${reviewExtras(analysisRecord(), q)}<div class="solution"><h3>${q.exam==='xat'?'Refined solution':'Original bank solution'}</h3>${steps}${q.fig?`<div class="figure">${q.fig}</div>`:''}${q.source_solution_caveat?`<div class="helpernote">${esc(q.source_solution_caveat)}</div>`:''}</div><div class="qfooter"><button class="btn ghost" data-action="note" data-id="${attr(q.id)}">${icon('note')} Note</button><div class="qfooterright">${i>0?`<button class="btn" data-action="review-prev">Previous</button>`:''}${i+1<s.ids.length?`<button class="btn primary" data-action="review-next">Next ${icon('arrow')}</button>`:`<button class="btn primary" ${backControl}>${fromHistory?'Session questions':'Report'} ${icon('arrow')}</button>`}</div></div></div></article><div class="helptext" style="text-align:center">${q.exam==='xat'?esc(q.sources.label):`Source references: Cracku PDF page ${esc(q.sources?.cracku_page??'—')} · Career Launcher / 2IIM PDF page ${esc(q.sources?.cl_page??q.sources?.iim_page??'—')}`}</div>`}
+function reviewHTML(s=session(),fromHistory=false){
+  if(!s||s.state!=='finished')return resultHTML();
+  const i=Math.max(0,Math.min(s.ids.length-1,UI.reviewAt||0)),q=BY_ID.get(s.ids[i]),answer=s.submissions[q.id],raw=answer?.value??'',good=answer?.correct;
+  const revealed=UI.reviewRevealed,scored=isScored(q);
+  const state=!scored||good===null?'unscored':!answer?'skipped':good?'correct':'wrong';
+  const outcome=state==='unscored'?'Unscored question':state==='skipped'?(s.skipped?.[q.id]?'Skipped · Unanswered':'Unanswered'):state==='correct'?'Correct':'Incorrect';
+  const response=answer?(q.question_type==='MCQ'?optionLabel(q,raw):raw):'Not answered';
+  const opts=q.question_type==='MCQ'?`<div class="answergrid">${optionKeys(q).map(k=>{
+    const yours=Boolean(answer)&&raw===k;
+    const key=revealed&&scored&&accepted(q,k);
+    const style=key?'correct':yours?(state==='correct'?'correct':state==='wrong'?'wrong':'selected'):'';
+    return `<div class="choice ${style}" style="cursor:default"><span class="choice-key">${optionLabel(q,k)}</span><span class="choice-value">${q.options_html?.[k]||esc(q.options?.[k])}</span>${yours||key?`<span class="quant-choice-label">${yours?'Your answer':''}${yours&&key?' · ':''}${key?'Correct answer':''}</span>`:''}</div>`;
+  }).join('')}</div>`:'';
+  const steps=revealed?solutionSteps(q):'';
+  const backControl = UI.reviewOrigin === 'analysis' ? 'data-action="view-analysis"' : fromHistory ? 'data-action="nav" data-page="history-session"' : 'data-action="back-result"';
+  const statusSymbol={correct:'✓',wrong:'×',skipped:'–',unscored:'○'}[state];
+  return `<div class="reviewnav"><button class="btn ghost" ${backControl}>${icon('left')} ${UI.reviewOrigin === 'analysis' ? 'Test analysis' : fromHistory ? 'Session questions' : 'Session report'}</button><div class="quant-review-tools">${calculatorLaunch()}<span class="pill">Review ${i+1} of ${s.ids.length}</span></div></div>
+  <article class="questioncard narrowcard"><div class="qinner"><div class="qmeta"><div class="tags"><strong class="qnum">Q${i+1}</strong><span class="pill">${esc(sourceLabel(q))}</span><span class="pill">${esc(q.topic)} · ${esc(q.subtopic)}</span></div><button class="iconbtn ${P.bookmarks[q.id]?'active':''}" data-action="bookmark" data-id="${attr(q.id)}" title="Bookmark">${icon('bookmark')}</button></div>
+  <div class="quant-original-attempt"><span class="resultq ${state}">${statusSymbol} ${outcome}</span><span>Your response: ${esc(response)} · Time: ${s.times[q.id] ? pretty(s.times[q.id]) : '—'}</span></div>
+  <div class="qbody">${questionBody(q)}</div>${opts}${q.question_post_html||''}
+  <button class="btn soft quant-reveal" data-action="toggle-review-answer" aria-expanded="${revealed}" aria-controls="quantRevealedAnswer">${revealed?'Hide answer and solution':'Reveal answer and solution'}</button>
+  <div id="quantRevealedAnswer">${revealed?`${scored?`<div class="feedback"><h3>Correct answer: ${esc(q.correct_answer)}</h3></div>`:''}<div class="solution"><h3>${q.exam==='xat'?'Refined solution':'Original bank solution'}</h3>${steps}${q.fig?`<div class="figure">${q.fig}</div>`:''}${q.source_solution_caveat?`<div class="helpernote">${esc(q.source_solution_caveat)}</div>`:''}</div>`:''}</div>
+  ${attemptReasonsHTML(q.id,analysisRecord()?.id||s.sessionId)}${reviewExtras(analysisRecord(), q, revealed)}
+  <div class="qfooter"><button class="btn ghost" data-action="note" data-id="${attr(q.id)}">${icon('note')} Note</button><div class="qfooterright">${i>0?`<button class="btn" data-action="review-prev">Previous</button>`:''}${i+1<s.ids.length?`<button class="btn primary" data-action="review-next">Next ${icon('arrow')}</button>`:`<button class="btn primary" ${backControl}>${fromHistory?'Session questions':'Report'} ${icon('arrow')}</button>`}</div></div></div></article><div class="helptext" style="text-align:center">${q.exam==='xat'?esc(q.sources.label):`Source references: Cracku PDF page ${esc(q.sources?.cracku_page??'—')} · Career Launcher / 2IIM PDF page ${esc(q.sources?.cl_page??q.sources?.iim_page??'—')}`}</div>`
+}
 function snapshotHistory(s) {
   return s.ids.map(id => {
     const answer = s.submissions[id];
@@ -19657,7 +19687,7 @@ function doAction(a,el){let c=P.config,s=session(),q=currentQ(),id=q?.id;
  case 'discard-session':if(s&&['running','paused'].includes(s.state)&&confirm('Discard this unfinished session? Submitted practice answers remain in your progress.')){P.active=null;persist();render();}break;
  case 'open-navigator':openNavigator();break;
  case 'close-drawer':closeNavigator();break;
- case 'jump':closeNavigator();if(s?.state==='finished'){UI.reviewAt=Number(el.dataset.index);UI.page='review';render();}else jump(Number(el.dataset.index));break;
+ case 'jump':UI.reviewRevealed=false;closeNavigator();if(s?.state==='finished'){UI.reviewAt=Number(el.dataset.index);UI.page='review';render();}else jump(Number(el.dataset.index));break;
  case 'choose':setDraft(el.dataset.option);break;
  case 'submit':submitAnswer();break;
  case 'clear-draft':if(s&&id){delete s.drafts[id];persist();render()}break;
@@ -19675,10 +19705,11 @@ function doAction(a,el){let c=P.config,s=session(),q=currentQ(),id=q?.id;
  case 'back-result':UI.page='result';UI.reviewAt=null;render();break;
  case 'open-history':UI.historyFrom=el.dataset.from==='progress'?'progress':'setup';page('history');break;
  case 'history-session':UI.analysisFromAnalytics=false;UI.historyId=el.dataset.id;page('history-session');break;
- case 'history-question':UI.reviewOrigin='';UI.page='history-review';UI.reviewAt=Number(el.dataset.index);render();window.scrollTo({top:0,behavior:'instant'});break;
- case 'review-question':UI.reviewAt=Number(el.dataset.index);UI.page='review';render();window.scrollTo({top:0,behavior:'instant'});break;
- case 'review-prev':UI.reviewAt=Math.max(0,UI.reviewAt-1);render();window.scrollTo({top:0,behavior:'instant'});break;
- case 'review-next':{const count=UI.page==='history-review'?historyItems(selectedHistory()).length:s.ids.length;UI.reviewAt=Math.min(count-1,UI.reviewAt+1);}render();window.scrollTo({top:0,behavior:'instant'});break;
+ case 'history-question':UI.reviewRevealed=false;UI.reviewOrigin='';UI.page='history-review';UI.reviewAt=Number(el.dataset.index);render();window.scrollTo({top:0,behavior:'instant'});break;
+ case 'review-question':UI.reviewRevealed=false;UI.reviewAt=Number(el.dataset.index);UI.page='review';render();window.scrollTo({top:0,behavior:'instant'});break;
+ case 'review-prev':UI.reviewRevealed=false;UI.reviewAt=Math.max(0,UI.reviewAt-1);render();window.scrollTo({top:0,behavior:'instant'});break;
+ case 'review-next':UI.reviewRevealed=false;{const count=UI.page==='history-review'?historyItems(selectedHistory()).length:s.ids.length;UI.reviewAt=Math.min(count-1,UI.reviewAt+1);}render();window.scrollTo({top:0,behavior:'instant'});break;
+ case 'toggle-review-answer':UI.reviewRevealed=!UI.reviewRevealed;render();$('[data-action="toggle-review-answer"]')?.focus({preventScroll:true});break;
  case 'view-analysis':revealAnalysis();break;
  case 'analytics-reset':UI.analytics=analyticsDefaults();UI.analyticsLimit=10;render();$('#quantAnalyticsExam')?.focus();break;
  case 'analytics-more':UI.analyticsLimit+=10;render();break;
@@ -19704,7 +19735,7 @@ function doAction(a,el){let c=P.config,s=session(),q=currentQ(),id=q?.id;
    break;
  }
  case 'save-blind':saveBlind();break;
- case 'analysis-question':{
+ case 'analysis-question':UI.reviewRevealed=false;{
    UI.reviewOrigin='analysis';UI.reviewAt=Number(el.dataset.index);UI.page=UI.historyId?'history-review':'review';
    render();window.scrollTo({top:0,behavior:'instant'});break;
  }
@@ -20124,9 +20155,10 @@ function sessionAnalysisHTML(record) {
       ${metric(tries ? `${Math.round(100 * right.length / tries)}%` : '—', 'Scored-answer accuracy')}${metric(duration(record.seconds), 'Active time')}</div>
     ${record.mode === 'full' && record.exam === 'xat' ? '<p class="helptext">Section score excludes the XAT Part 1 penalty for unattempted questions.</p>' : ''}
     <div class="twocol quant-analysis-grid">
-      <section class="card data-card"><h3>Question review</h3>
+      <section class="card data-card">
+        <div class="quant-status-legend" role="group" aria-label="Question status legend"><strong>Question status</strong><div class="quant-legend-items"><span class="resultq correct">✓ Correct</span><span class="resultq wrong">× Incorrect</span><span class="resultq skipped">– Unanswered</span><span class="resultq unscored">○ Unscored</span></div></div>
+        <h3>Question review</h3>
         <div class="quant-question-links">${rows.map(row => questionButton(row)).join('')}</div>
-        <div class="navlegend"><span>✓ Correct</span><span>× Incorrect</span><span>– Unanswered</span><span>○ Unscored</span></div>
       </section>
       <section class="card data-card"><h3>Topics &amp; subtopics</h3>
         ${[...topics].map(([topic, group]) => {
@@ -20166,7 +20198,7 @@ function resultHTML(record = analysisRecord()) {
   const history = UI.historyId;
   return `<div class="quant-heading"><div><h1 class="title">${reportName(record)}</h1><p class="subtitle">${historySummary(record)}</p></div>
     <button class="btn ghost" data-action="nav" data-page="${UI.analysisFromAnalytics ? 'analytics' : history ? 'history-session' : 'setup'}">${UI.analysisFromAnalytics ? 'Back to Analytics' : history ? 'Session history details' : 'New session'} ${icon('arrow')}</button></div>
-    <div class="quant-report-actions"><button class="btn primary" data-action="view-analysis">View Test Analysis ${icon('arrow')}</button>
+    <div class="quant-report-actions">${calculatorLaunch()}<button class="btn primary" data-action="view-analysis">View Test Analysis ${icon('arrow')}</button>
     ${historyItems(record).length ? '<button class="btn soft" data-action="open-blind">Blind Reattempt</button>' : ''}</div>
     ${UI.showAnalysis ? sessionAnalysisHTML(record) : ''}`;
 }
@@ -20191,7 +20223,7 @@ function blindHTML() {
   const controls = q.question_type === 'MCQ' ? answerChoices(q, UI.blindAnswer, null, 'choose-blind')
     : `<label class="fieldlabel" for="quantBlindInput">Your numerical answer</label><input type="text" inputmode="decimal" id="quantBlindInput" autocomplete="off" class="fieldinput" value="${attr(UI.blindAnswer)}">`;
   return `<div class="quant-heading"><div><h1 class="title">Blind reattempt</h1><p class="subtitle">Question ${index + 1} of ${items.length}</p></div>
-    <button class="btn primary" data-action="view-analysis">View Test Analysis ${icon('arrow')}</button></div>
+    <div class="quant-review-tools">${calculatorLaunch()}<button class="btn primary" data-action="view-analysis">View Test Analysis ${icon('arrow')}</button></div></div>
     <label class="quant-blind-jump">Go to question <select class="select" id="quantBlindQuestion">${items.map((entry, position) => `<option value="${position}" ${position === index ? 'selected' : ''}>Question ${position + 1}${entry.reattempts?.length ? ' · Reattempted' : ''}</option>`).join('')}</select></label>
     <article class="questioncard narrowcard"><div class="qinner">
       <div class="qbody">${questionBody(q, true)}</div>${controls}${q.question_post_html || ''}
@@ -20253,7 +20285,7 @@ function startTargetedRevision(ids) {
   page('setup');
 }
 
-function reviewExtras(record, q) {
+function reviewExtras(record, q, revealed = false) {
   const item = historyItems(record).find(entry => entry.id === q.id);
   if (!item) return '';
   const retry = Array.isArray(item.reattempts) ? item.reattempts.at(-1) : null;
@@ -20262,7 +20294,7 @@ function reviewExtras(record, q) {
   return `<div class="quant-review-extras">
     ${Number.isInteger(item.visits) ? `<span>${item.visits} visit${item.visits === 1 ? '' : 's'}</span>` : ''}
     ${item.flagged ? '<span>Marked for review in the test</span>' : ''}
-    ${retry ? `<p>Latest blind reattempt: ${esc(response)} · ${retryOutcome} · ${pretty(retry.seconds)}</p>` : ''}
+    ${retry ? `<p>Latest blind reattempt: ${esc(response)}${revealed ? ` · ${retryOutcome}` : ''} · ${pretty(retry.seconds)}</p>` : ''}
     <label>Reason to revisit <select class="select" id="quantReviewReason" data-id="${attr(q.id)}"><option value="">Choose a reason</option>
       ${reviewReasons.map(reason => `<option ${item.reason === reason ? 'selected' : ''}>${reason}</option>`).join('')}</select></label>
   </div>`;
@@ -20437,8 +20469,9 @@ const calculator = (() => {
   function sync() {
     const active = session();
     const launcher = $('[data-action="calculator"]');
-    if (active?.sessionId !== sessionId) {
-      sessionId = active?.sessionId;
+    const contextId = ['result','review','history-review','blind'].includes(UI.page) ? `review:${analysisRecord()?.id ?? active?.sessionId ?? ''}` : `practice:${active?.sessionId ?? ''}`;
+    if (contextId !== sessionId) {
+      sessionId = contextId;
       memory = 0;
       panel.removeAttribute('style');
       hide({ reset: true });
