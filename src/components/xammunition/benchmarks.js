@@ -17,7 +17,7 @@ export const benchmarks = {
   2026: { source: cracku, VALR: [[80, 7.8], [90, 9.8], [95, 11.4], [99, 14.6]], DM: [[80, 11], [90, 12.4], [95, 13.5], [99, 15.8]] },
 }
 
-export const markingSource = 'https://xatonline.in/assets/pdf/Important_Instructions_XAT_2026.pdf#page=3'
+export const markingSource = 'https://xatonline.in/assets/pdf/xat-2027-overview.pdf#page=2'
 
 // A separate published estimate to make material source disagreement visible.
 export const alternate90 = {

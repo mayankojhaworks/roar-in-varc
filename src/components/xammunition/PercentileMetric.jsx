@@ -62,7 +62,9 @@ export default function PercentileMetric({ year, section, score, maximum, estima
         </div>
         {alternate90[year] && <p>Different sources can give different estimates. <a href={alternate90.url} target="_blank" rel="noreferrer">Tarkashastra</a> estimates the 90th percentile at {alternate90[year][section]} marks.</p>}
       </>}
-      <p>This is an estimate for practice, not an official XAT percentile or an admissions cutoff. It does not include the exam-wide penalty for unattempted questions. <a href={markingSource} target="_blank" rel="noreferrer">XAT marking rules</a>.</p>
+      <p>In this sectional mock, you get +1 for each correct answer, lose 0.25 for each wrong answer and get 0 for unanswered questions.</p>
+      <p>In XAT 2027, you can leave 12 questions unanswered across Part 1 without losing marks. Each additional unanswered question costs 0.10 marks. We do not apply that overall penalty to an individual sectional mock. <a href={markingSource} target="_blank" rel="noreferrer">Official XAT 2027 marking rules</a>.</p>
+      <p>This is a practice estimate, not an official XAT percentile or an admissions cutoff.</p>
     </dialog>
   </div>
 }
