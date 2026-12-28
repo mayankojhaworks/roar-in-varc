@@ -5,6 +5,7 @@ import { mistakeReasons } from './diagnostics'
 import { estimateSectionPercentile } from './benchmarks'
 import PercentileMetric from './PercentileMetric'
 import { papers } from './questionBank'
+import { fullPaperIdentity } from './fullPaper'
 import { buildAttemptIndex, clock, firstReveal, originalAnswer, outcomeFor, outcomes } from './reviewData'
 
 const letters = 'ABCDE'
@@ -94,15 +95,10 @@ export default function ReviewWorkspace({ session, questions, label, onBack, sto
     [reveal, store.exams, store.reviews])
   const totals = session.correct + session.wrong + session.skipped
   const attempted = session.correct + session.wrong
-  const percentile = useMemo(() => {
-    const { year, section } = questions[0]?.set ?? {}
-    const paper = papers[section]?.[year]
-    if (!paper || session.type !== 'full-paper' || session.attemptMode === 'practice' || questions.length !== totals) return null
-    const expected = paper.flatMap((set) => set.questions.map((question) => set.id + '-' + question.number))
-    const actual = new Set(questions.map((question) => question.id))
-    if (actual.size !== totals || expected.length !== totals || !expected.every((id) => actual.has(id))) return null
-    return estimateSectionPercentile(year, section, session.score)
-  }, [questions, session.type, session.attemptMode, session.score, totals])
+  const fullPaper = fullPaperIdentity(session, questions, papers)
+  const percentile = fullPaper && session.attemptMode !== 'practice'
+    ? estimateSectionPercentile(fullPaper.year, fullPaper.section, session.score)
+    : null
   const available = questions.map((question, index) => ({
     ...question, index, outcome: outcomeFor(session.answers?.[question.id], originalAnswer(session, question)),
     flagged: Boolean(session.flags?.[question.id]),
@@ -205,7 +201,7 @@ export default function ReviewWorkspace({ session, questions, label, onBack, sto
     </div>
     {reveal && <section className="xam-analysis-summary" aria-labelledby="xam-analysis-title">
       <h3 id="xam-analysis-title" ref={analysisFocus} tabIndex={-1}>Test analysis</h3>
-      {percentile ? <PercentileMetric year={questions[0]?.set.year} section={questions[0]?.set.section}
+      {percentile ? <PercentileMetric year={fullPaper.year} section={fullPaper.section}
         score={session.score} maximum={totals} estimate={percentile} />
         : <p className="xam-meta">Sectional percentile estimates are available for complete single-year mocks.</p>}
       <dl className="xam-metrics xam-review-metrics">
@@ -319,4 +315,5 @@ export default function ReviewWorkspace({ session, questions, label, onBack, sto
       onQuestion={(id) => navigate(id, true)} onRevision={onRevision} />}
   </section>
 }
+
 

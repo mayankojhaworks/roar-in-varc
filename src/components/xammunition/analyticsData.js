@@ -1,4 +1,5 @@
 import { questionList, papers } from './questionBank'
+import { fullPaperIdentity, sectionOf } from './fullPaper'
 import { sessionRows } from './diagnostics'
 import { indiaDate } from './practice'
 
@@ -28,7 +29,7 @@ export function buildAnalytics(exams, reviews = {}) {
       const revealedAt = earliestReveal.get(row.question.id)
       return {
         ...row,
-        section: row.question.set.section ?? 'DM',
+        section: sectionOf(row.question.set),
         year: row.question.set.year,
         repeat: prior.has(row.question.id) || Boolean(revealedAt && revealedAt < (session.startedAt ?? session.completedAt)),
         blind: reviews[session.sessionId]?.[row.question.id]?.reattempts?.find(({ type }) => type === 'blind'),
@@ -41,9 +42,7 @@ export function buildAnalytics(exams, reviews = {}) {
     const type = session.type ?? 'unknown'
     const year = rows[0]?.year
     const section = rows[0]?.section
-    const expected = papers[section]?.[year]?.map((set) => set.id)
-    const full = type === 'full-paper' && expected?.length === session.ids.length &&
-      new Set(session.ids).size === session.ids.length && expected.every((id) => session.ids.includes(id))
+    const full = Boolean(fullPaperIdentity(session, questions, papers))
     return {
       session, rows, year, section, type, attemptMode: session.attemptMode ?? 'mock', full: Boolean(full),
       day: indiaDate(Date.parse(session.completedAt)),
@@ -129,3 +128,4 @@ export function masteryGrid(sessions) {
   }
   return { weeks, categories: [...columns].sort(([a], [b]) => a.localeCompare(b)) }
 }
+
