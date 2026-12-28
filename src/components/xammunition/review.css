@@ -97,14 +97,23 @@
 }
 .xam-analysis-summary { scroll-margin-top: 12px; }
 .xam-analysis-summary h3 { margin: 0; }
-.xam-review-workspace .xam-review-metrics .xam-percentile-metric {
-  background: var(--xam-active); color: var(--xam-green);
-  border: 1px solid var(--xam-green); grid-column: span 2;
+.xam-percentile-summary {
+  display: grid; gap: 4px; padding: 12px 15px; margin: 10px 0;
+  border: 1px solid var(--xam-green); border-radius: 12px;
+  background: var(--xam-active); color: var(--xam-green); min-width: 0;
 }
-.xam-percentile-metric dd { white-space: nowrap; }
-@media (max-width: 360px) {
-  .xam-review-workspace .xam-review-metrics .xam-percentile-metric { grid-column: 1 / -1; }
+.xam-percentile-label { display: flex; align-items: center; gap: 8px; font-size: .88rem; font-weight: 650; }
+.xam-page button.xam-percentile-help {
+  display: inline-grid; place-items: center; flex: none; color: var(--xam-green);
+  width: 32px; min-height: 32px; padding: 0; border-radius: 50%;
+  border-color: var(--xam-green); font-weight: 750; font-size: 1rem;
 }
+.xam-percentile-value { font-size: clamp(1.65rem, 5vw, 2.35rem); line-height: 1.15; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.xam-percentile-summary small { font-size: .79rem; color: var(--xam-muted); }
+.xam-percentile-dialog p { margin: 10px 0; line-height: 1.55; }
+.xam-percentile-dialog a { text-decoration: underline; text-underline-offset: 2px; color: var(--xam-green); }
+.xam-percentile-dialog .xam-heading { align-items: center; }
+.xam-percentile-dialog .xam-review-table { margin: 10px 0; }
 
 .xam-attempt-reasons { margin: 16px 0; min-width: 0; overflow-wrap: anywhere; }
 .xam-attempt-reasons summary { cursor: pointer; font-weight: 700; }
@@ -114,3 +123,4 @@
 .xam-test-mode { display: grid; gap: 8px; margin-bottom: 14px; }
 .xam-reason-dialog textarea { width: 100%; box-sizing: border-box; min-height: 100px; resize: vertical; font: inherit; color: inherit; background: transparent; }
 .xam-practice-feedback { padding: 12px; margin-top: 14px; border: 1px solid currentColor; border-radius: 10px; }
+

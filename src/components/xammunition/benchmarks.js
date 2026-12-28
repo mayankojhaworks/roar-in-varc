@@ -47,7 +47,12 @@ function estimateFromRows(rows, score) {
 
 export function estimateSectionPercentile(year, section, score) {
   const direct = estimateFromRows(benchmarks[year]?.[section], score)
-  if (direct) return { ...direct, value: roundPercentile(direct.value), kind: 'year' }
+  if (direct) {
+    const rows = [...benchmarks[year][section]].sort((a, b) => a[1] - b[1])
+    const lower = rows.findLast(([, marks]) => marks <= score)?.[0] ?? 0
+    const upper = rows.find(([, marks]) => marks >= score)?.[0] ?? 100
+    return { ...direct, value: roundPercentile(direct.value), lower, upper, kind: 'year' }
+  }
   const estimates = Object.values(benchmarks)
     .map((reference) => estimateFromRows(reference[section], score)).filter(Boolean)
   if (!estimates.length) return null
@@ -60,3 +65,4 @@ export function estimateSectionPercentile(year, section, score) {
     years: estimates.length, extrapolated: estimates.some((estimate) => estimate.extrapolated),
   }
 }
+

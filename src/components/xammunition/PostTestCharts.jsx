@@ -1,6 +1,5 @@
 import { useMemo } from 'react'
 import { buildAnalytics, filterAnalytics } from './analyticsData'
-import BenchmarkPanel from './BenchmarkPanel'
 import { RecoveryChart, TimingChart } from './SessionGraphics'
 
 export default function PostTestCharts({ store, session, onQuestion }) {
@@ -22,6 +21,6 @@ export default function PostTestCharts({ store, session, onQuestion }) {
   return <div className="xam-post-test-charts">
     <TimingChart entry={entry} onQuestion={onQuestion} />
     <RecoveryChart entries={[entry]} />
-    <BenchmarkPanel section={entry.section} entries={[entry]} sessionOnly />
   </div>
 }
+

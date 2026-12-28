@@ -3,6 +3,7 @@ import { AttemptReasons } from './ReasonBank'
 import SessionDiagnosis from './SessionDiagnosis'
 import { mistakeReasons } from './diagnostics'
 import { estimateSectionPercentile } from './benchmarks'
+import PercentileMetric from './PercentileMetric'
 import { papers } from './questionBank'
 import { buildAttemptIndex, clock, firstReveal, originalAnswer, outcomeFor, outcomes } from './reviewData'
 
@@ -101,7 +102,7 @@ export default function ReviewWorkspace({ session, questions, label, onBack, sto
     const actual = new Set(questions.map((question) => question.id))
     if (actual.size !== totals || expected.length !== totals || !expected.every((id) => actual.has(id))) return null
     return estimateSectionPercentile(year, section, session.score)
-  }, [questions, session.type, session.score, totals])
+  }, [questions, session.type, session.attemptMode, session.score, totals])
   const available = questions.map((question, index) => ({
     ...question, index, outcome: outcomeFor(session.answers?.[question.id], originalAnswer(session, question)),
     flagged: Boolean(session.flags?.[question.id]),
@@ -204,26 +205,18 @@ export default function ReviewWorkspace({ session, questions, label, onBack, sto
     </div>
     {reveal && <section className="xam-analysis-summary" aria-labelledby="xam-analysis-title">
       <h3 id="xam-analysis-title" ref={analysisFocus} tabIndex={-1}>Test analysis</h3>
+      {percentile ? <PercentileMetric year={questions[0]?.set.year} section={questions[0]?.set.section}
+        score={session.score} maximum={totals} estimate={percentile} />
+        : <p className="xam-meta">Sectional percentile estimates are available for complete single-year mocks.</p>}
       <dl className="xam-metrics xam-review-metrics">
       <div><dt>Original score</dt><dd>{session.score} / {totals}</dd></div>
-      {percentile && <div className="xam-percentile-metric">
-        <dt>{percentile.kind === 'average' ? 'Estimated percentile range' : 'Estimated percentile'}</dt>
-        <dd>{percentile.kind === 'average' ? percentile.lower + '–' + percentile.upper : percentile.value}</dd>
-      </div>}
       <div><dt>Accuracy</dt><dd>{attempted ? Math.round(session.correct / attempted * 100) + '%' : '—'}</dd></div>
       <div><dt>Correct</dt><dd>{session.correct}</dd></div>
       <div><dt>Wrong</dt><dd>{session.wrong}</dd></div>
       <div><dt>Skipped</dt><dd>{session.skipped}</dd></div>
       </dl>
-      <p className="xam-meta">{percentile
-        ? (percentile.kind === 'average'
-          ? 'Average of ' + percentile.years + ' available yearly sectional estimates, ±1.5 percentile points (bounded to 0–100).'
-          : 'Based on this year’s published sectional score references.') +
-          (percentile.extrapolated ? ' Outside some published score points; extrapolated estimate.' : '') +
-          ' Practice estimate, not an official XAT percentile.'
-        : 'Sectional percentile is available for complete single-year papers only.'}</p>
       <div className="xam-review-controls">
-        <button type="button" onClick={openCharts}>View session charts and benchmark</button>
+        <button type="button" onClick={openCharts}>View session charts</button>
       </div>
     </section>}
     <div className="xam-review-controls">
@@ -317,7 +310,7 @@ export default function ReviewWorkspace({ session, questions, label, onBack, sto
       </div>
     </article> : <p className="xam-empty">{questions.length ? 'No questions match this filter.' : 'The questions in this session are unavailable.'}</p>}
     {reveal && <details ref={chartsFocus} className="xam-session-charts" onToggle={(event) => setShowCharts(event.currentTarget.open)}>
-      <summary>Session charts and benchmark</summary>
+      <summary>Session charts</summary>
       {showCharts && <Suspense fallback={<p role="status">Loading session charts…</p>}>
         <PostTestCharts store={store} session={session} onQuestion={(id) => navigate(id, true)} />
       </Suspense>}
@@ -326,3 +319,4 @@ export default function ReviewWorkspace({ session, questions, label, onBack, sto
       onQuestion={(id) => navigate(id, true)} onRevision={onRevision} />}
   </section>
 }
+

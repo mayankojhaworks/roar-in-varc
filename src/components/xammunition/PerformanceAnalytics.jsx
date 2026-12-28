@@ -156,6 +156,7 @@ export default function PerformanceAnalytics({ store, onReview, onRevision }) {
       <button type="button" onClick={() => setFilters({ ...defaults, section: filters.section })}>Clear analytics filters</button>
     </div>
     <p role="status">{entries.length} matching {entries.length === 1 ? 'session' : 'sessions'}</p>
+    <BenchmarkPanel section={filters.section} entries={entries} filterYear={filters.year} />
     {entries.length ? <div className="xam-analytics-grid">
       <Trend entries={entries} score onSession={onReview} />
       <Trend entries={entries} onSession={onReview} />
@@ -171,6 +172,6 @@ export default function PerformanceAnalytics({ store, onReview, onRevision }) {
       <RecoveryChart entries={entries} onSession={onReview} />
       <Mastery entries={entries} onRevision={onRevision} />
     </div> : <p className="xam-empty">{all.length ? 'No sessions match these filters.' : 'Complete an XAT practice session to see your performance here.'}</p>}
-    <BenchmarkPanel section={filters.section} entries={entries} filterYear={filters.year} />
   </section>
 }
+
