@@ -19320,7 +19320,7 @@ function markPaused(reason='Session paused. Resume when ready.'){flushClock();le
 function flushClock(){let now=performance.now();let delta=Math.min(5,Math.max(0,(now-lastClock)/1000));lastClock=now;let s=session();if(!s||s.state!=='running'||UI.page!=='practice'||document.hidden||UI.modal==='attempt-reason')return;
 s.elapsed=(s.elapsed||0)+delta;let q=currentQ();if(q&&!UI.drawer&&!UI.modal&&!$('#quantDialog').open&&(isMock(s)||isUnanswered(s,q.id)))s.times[q.id]=(s.times[q.id]||0)+delta;
 let max=s.config.duration==='none'?null:Number(s.config.duration)*60;if(max!==null&&s.elapsed>=max){s.elapsed=max;finishSession(true);return;}}
-function clockTick(){flushClock();if(UI.page==='practice'&&session()?.state==='running')updateClockUI();if(performance.now()-lastSave>=2100){lastSave=performance.now();persist()}}
+function clockTick(){if (UI.plan?.waitUntil && $('#quantDialog').open) validateTestPlan();flushClock();if(UI.page==='practice'&&session()?.state==='running')updateClockUI();if(performance.now()-lastSave>=2100){lastSave=performance.now();persist()}}
 function updateClockUI(){let s=session();if(!s||UI.page!=='practice'||s.state!=='running')return;let q=currentQ(),raw=s.times[q.id]||0,over=!isMock(s)&&s.config.pacing&&raw>=200&&isUnanswered(s,q.id),timer=$('#qTimer'),tot=$('#sessionTimer'),warning=$('#warningBar'),card=$('#questionCard');if(timer){timer.textContent=pretty(raw);timer.classList.toggle('over',over)}if(tot){let limit=s.config.duration==='none'?null:Number(s.config.duration)*60;tot.textContent=limit===null?`Session ${pretty(s.elapsed)}`:`Remaining ${pretty(Math.max(0,limit-s.elapsed))}`}
 if(warning)warning.classList.toggle('on',over);if(card)card.classList.toggle('over',over)}
 function attemptStatus(s,id){if(s.state==='finished'||!isMock(s)){let sub=s.submissions[id];if(sub)return sub.correct===null?'unscored':sub.correct?'correct':'wrong'}if(isAnswered(s,id))return 'answered';if(s.flagged[id])return 'flagged';if(s.skipped[id])return 'skipped';return 'unseen'}
@@ -19329,7 +19329,7 @@ function answerChoices(q, draft, submission, action = 'choose') {
     const selected = draft === letter;
     const state = submission ? (accepted(q, letter) ? 'correct' : selected && isScored(q) ? 'wrong' : '') : selected ? 'selected' : '';
     return `<button type="button" class="choice ${state}" data-action="${action}" data-option="${letter}" ${submission ? 'disabled' : ''} aria-pressed="${selected}">
-      <span class="choice-key">${optionLabel(q, letter)}</span><span class="choice-value">${q.options_html?.[letter] || esc(q.options?.[letter])}</span><span class="choice-radio"></span></button>`;
+      <span class="choice-key">${optionLabel(q, letter)}${/^[A-E]$/.test(optionLabel(q, letter)) ? "." : ""}</span><span class="choice-radio" aria-hidden="true"></span><span class="choice-value">${q.options_html?.[letter] || esc(q.options?.[letter])}</span></button>`;
   }).join('')}</div>`;
 }
 function calculatorLaunch(){return `<button type="button" class="btn icononly calculator-launch" data-action="calculator" title="Calculator" aria-label="Calculator" aria-controls="catCalculator" aria-expanded="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2"/><path d="M8 7h8M8 12h1m3 0h1m3 0h.01M8 16h1m3 0h1m3 0h.01"/></svg></button>`}
@@ -19662,7 +19662,7 @@ function doAction(a,el){let c=P.config,s=session(),q=currentQ(),id=q?.id;
  case 'prepare-paper':preparePaper(Number(el.dataset.year),Number(el.dataset.slot)||null);break;
  case 'prepare-drill':prepareDrill();break;
  case 'attempt-mode':if(UI.plan?.step===1&&['mock','practice'].includes(el.dataset.value)){UI.plan.config.attemptMode=el.dataset.value;renderTestPlan();$('#quantDialog').querySelector('[data-action=attempt-mode][aria-pressed=true]')?.focus();}break;
- case 'plan-next':case 'plan-back':UI.plan.step=a==='plan-next'?2:1;renderTestPlan();$('#quantDialogTitle').focus();break;
+ case 'plan-next':case 'plan-back':UI.plan.step=a==='plan-next'?2:1;UI.plan.waitUntil=null;renderTestPlan();$('#quantDialogTitle').focus();break;
  case 'cancel-plan':$('#quantDialog').close();break;
  case 'confirm-finish':finishSession(false);break;
  case 'retry-finish':finishSession(UI.finishExpired);break;
@@ -19913,7 +19913,7 @@ function prepareDrill() {
 
 function openTestPlan(config, questions, label, expandedCaselet = false) {
   config = {...config, attemptMode: config.mode==='full'?'mock':'practice'};
-  UI.plan = { config, questions, label, expandedCaselet, step: 1 };
+  UI.plan = { config, questions, label, expandedCaselet, step: 1, waitEnabled: false, waitUntil: null };
   renderTestPlan();
   $('#quantDialog').showModal();
   $('#quantDialogTitle').focus();
@@ -19937,7 +19937,7 @@ function renderTestPlan() {
     <p class="quant-dialog-label">${esc(plan.label)} · ${questions.length} question${questions.length === 1 ? '' : 's'}</p>
     ${plan.step === 1 ? `<div class="quant-attempt-modes" role="group" aria-label="Attempt mode">
       ${[['practice','Practice Mode','Check each answer and see its solution immediately.'],['mock','Mock Mode','Attempt freely; see answers and solutions only on submission.']].map(([id,name,description])=>`<button type="button" data-action="attempt-mode" data-value="${id}" aria-pressed="${attemptModeFor(config)===id}"><strong>${name}</strong><small>${description}</small></button>`).join('')}
-      </div><ul class="quant-instructions">
+      </div>${full ? `<label class="quant-checkbox"><input id="quantWaitEnabled" type="checkbox" ${plan.waitEnabled ? "checked" : ""}> Enable 8-minute pre-test waiting period</label>` : ""}<ul class="quant-instructions">
       <li>${full ? esc(marking) : 'The original marking scheme applies to each question’s exam.'}</li>
       ${full && exam === 'xat' ? '<li>The XAT Part 1 penalty for unattempted questions is outside this sectional score.</li>' : ''}
       <li>${mock ? 'Answers and solutions appear only after you finish; responses can be changed until submission.' : 'Checked answers are locked and their solutions are shown immediately.'}</li><li>${full ? 'Questions follow the original paper order.' : 'Your selected questions are fixed when you confirm the session.'}</li>
@@ -19950,7 +19950,8 @@ function renderTestPlan() {
         <span id="quantMinutesField" ${config.duration === 'none' ? 'hidden' : ''}><input class="fieldinput" aria-label="Countdown minutes" type="number" min="1" max="180" id="quantMinutes" value="${config.duration === 'none' ? (full && exam === 'xat' ? 55 : 40) : attr(config.duration)}"> min</span>
       </label>
       ${active ? `<label class="quant-checkbox quant-replace"><input id="quantReplace" type="checkbox"> Replace the paused ${esc(active.config.mode==='full' ? paperLabel(active.config) : sessionTitle(active.config))} session.</label>` : ''}
-      <label class="quant-checkbox"><input id="quantAgree" type="checkbox"> I have read the instructions and am ready to begin.</label>`}
+      <label class="quant-checkbox"><input id="quantAgree" type="checkbox"> I have read the instructions and am ready to begin.</label>
+      ${full && plan.waitEnabled ? `<div class="quant-pretest-wait" id="quantPretestWait" hidden><p role="status" id="quantPretestStatus"></p><strong role="timer" aria-label="Time until test opens" id="quantPretestCountdown"></strong></div>` : ""}`}
     <div class="modalactions"><button class="btn ghost" data-action="${plan.step === 1 ? 'cancel-plan' : 'plan-back'}">${plan.step === 1 ? 'Cancel' : 'Back'}</button>
       <button class="btn primary" data-action="${plan.step === 1 ? 'plan-next' : 'start'}" ${plan.step === 2 ? 'disabled' : ''}>${plan.step === 1 ? 'Continue' : 'Begin Test'} ${icon('arrow')}</button></div>`;
 }
@@ -19963,7 +19964,21 @@ function validateTestPlan() {
   const minutes = $('#quantMinutes');
   $('#quantMinutesField').hidden = !countdown;
   const timerValid = !countdown || (minutes.value && minutes.validity.valid);
-  const valid = $('#quantAgree').checked && (!resumableSession() || $('#quantReplace')?.checked) && timerValid;
+  const plan = UI.plan;
+  const agreed = $('#quantAgree').checked;
+  const gated = plan.config.mode === 'full' && plan.waitEnabled;
+  const remaining = plan.waitUntil === null ? null : Math.max(0, Math.ceil((plan.waitUntil - Date.now()) / 1000));
+  const waitPanel = $('#quantPretestWait');
+  if (waitPanel) {
+    waitPanel.hidden = !agreed || remaining === null;
+    const status = $('#quantPretestStatus'), digits = $('#quantPretestCountdown');
+    const message = remaining === 0 ? 'You can now start the test.' : 'Your test is not yet available. You can start in:';
+    if (status.textContent !== message) status.textContent = message;
+    digits.hidden = remaining === null || remaining === 0;
+    const value = remaining === null ? '' : `${Math.floor(remaining / 60)}:${String(remaining % 60).padStart(2, '0')}`;
+    if (digits.textContent !== value) digits.textContent = value;
+  }
+  const valid = agreed && (!resumableSession() || $('#quantReplace')?.checked) && timerValid && (!gated || remaining === 0);
   start.disabled = !valid;
   if (timerValid) UI.plan.config.duration = countdown ? minutes.value : 'none';
   return Boolean(valid);
@@ -20548,7 +20563,12 @@ document.addEventListener('change',e=>{
    if(t.id==='quantCount')t.value=P.config.count;
    persist();
  }
- else if(['quantTimerMode','quantAgree','quantReplace'].includes(t.id))validateTestPlan();
+ else if(t.id==='quantWaitEnabled' && UI.plan) UI.plan.waitEnabled=t.checked;
+ else if(t.id==='quantAgree' && UI.plan){
+   UI.plan.waitUntil=t.checked && UI.plan.config.mode==='full' && UI.plan.waitEnabled ? Date.now()+8*60*1000 : null;
+   validateTestPlan();
+ }
+ else if(['quantTimerMode','quantReplace'].includes(t.id))validateTestPlan();
  else if(t.id==='quantBlindQuestion')openBlind(Number(t.value));
  else if(t.id==='quantReviewReason'){
    const item=historyItems(analysisRecord()).find(entry=>entry.id===t.dataset.id);

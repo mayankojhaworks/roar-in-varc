@@ -33,3 +33,8 @@
   background: var(--xam-green); color: var(--xam-white); border-color: var(--xam-green);
 }
 .xam-test-bridge .xam-test-actions .xam-test-primary:disabled { opacity: .45; }
+
+.xam-test-wait-toggle { margin: 12px 0; }
+.xam-test-wait { margin-top: 12px; padding: 12px; border: 1px solid var(--xam-line); border-radius: 8px; background: var(--xam-tint); text-align: center; }
+.xam-test-wait p { margin: 0; }
+.xam-test-countdown { display: block; margin-top: 3px; font-size: 1.65rem; font-variant-numeric: tabular-nums; }

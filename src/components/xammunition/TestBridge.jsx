@@ -1,4 +1,4 @@
-import { useLayoutEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { questionCategory } from './diagnostics'
 import { sections } from './questionBank'
 import { practiceMarking, timerPresets } from './testSetup'
@@ -11,6 +11,12 @@ export default function TestBridge({ plan, onCancel, onStart }) {
   const [timer, setTimer] = useState(String(plan.minutes))
   const [custom, setCustom] = useState('')
   const [agreed, setAgreed] = useState(false)
+  const [waitEnabled, setWaitEnabled] = useState(false)
+  const [waitUntil, setWaitUntil] = useState(null)
+  const [now, setNow] = useState(0)
+  const fullPaper = plan.type === 'full-paper'
+  const waiting = fullPaper && waitEnabled
+  const remaining = waitUntil === null ? null : Math.max(0, Math.ceil((waitUntil - now) / 1000))
   const [error, setError] = useState('')
   const minutes = timer === 'custom' ? Number(custom) : Number(timer)
   const validTimer = Number.isSafeInteger(minutes) && (timer === 'custom' ? minutes >= 1 && minutes <= 999 : minutes >= 0)
@@ -39,14 +45,33 @@ export default function TestBridge({ plan, onCancel, onStart }) {
     dialog.current.scrollTop = 0
   }, [page])
 
+  useEffect(() => {
+    if (waitUntil === null) return
+    const tick = () => setNow(Date.now())
+    tick()
+    const interval = window.setInterval(tick, 250)
+    return () => window.clearInterval(interval)
+  }, [waitUntil])
+
+  function agree(checked) {
+    setAgreed(checked)
+    if (checked && waiting) {
+      const at = Date.now()
+      setNow(at)
+      setWaitUntil(at + 8 * 60 * 1000)
+    } else {
+      setWaitUntil(null)
+    }
+  }
+
   function start(event) {
     event.preventDefault()
-    if (page !== 2 || !agreed || !validTimer) return
+    if (page !== 2 || !agreed || !validTimer || (waiting && (waitUntil === null || Date.now() < waitUntil))) return
     if (!onStart(minutes, attemptMode)) setError('A saved session may already be open. Cancel and check your practice setup.')
   }
 
   function back() {
-    setAgreed(false)
+    agree(false)
     setError('')
     setPage(1)
   }
@@ -62,6 +87,10 @@ export default function TestBridge({ plan, onCancel, onStart }) {
           <label><input type="radio" checked={attemptMode === 'practice'} onChange={() => setAttemptMode('practice')} /> Practice Mode · Check answers during the session</label>
           <label><input type="radio" checked={attemptMode === 'mock'} onChange={() => setAttemptMode('mock')} /> Mock Mode · Answers after submission</label>
         </fieldset>
+        {fullPaper && <label className="xam-test-agree xam-test-wait-toggle">
+          <input type="checkbox" checked={waitEnabled} onChange={event => setWaitEnabled(event.target.checked)} />
+          Enable 8-minute pre-test waiting period
+        </label>}
         <table className="xam-test-rules">
           <caption>Practice marking scheme</caption>
           <tbody>
@@ -106,14 +135,18 @@ export default function TestBridge({ plan, onCancel, onStart }) {
           <p>{validTimer && minutes ? 'The countdown begins when you start the test.' : 'The timer starts when you begin the test.'}</p>
         </div>
         <label className="xam-test-agree">
-          <input type="checkbox" checked={agreed} onChange={(event) => setAgreed(event.target.checked)} />
+          <input type="checkbox" checked={agreed} onChange={(event) => agree(event.target.checked)} />
           I have read the instructions and am ready to begin.
         </label>
+        {waiting && agreed && remaining !== null && <div className="xam-test-wait">
+          <p role="status">{remaining > 0 ? 'Your test is not yet available. You can start in:' : 'You can now start the test.'}</p>
+          {remaining > 0 && <strong className="xam-test-countdown" role="timer" aria-label="Time until test opens">{Math.floor(remaining / 60)}:{String(remaining % 60).padStart(2, '0')}</strong>}
+        </div>}
         {error && <p role="alert">{error}</p>}
         <div className="xam-test-actions">
           <button type="button" onClick={onCancel}>Cancel</button>
           <button type="button" onClick={back}>Back</button>
-          <button type="submit" className="xam-test-primary" disabled={!agreed || !validTimer}>Begin test</button>
+          <button type="submit" className="xam-test-primary" disabled={!agreed || !validTimer || (waiting && remaining !== 0)}>Begin test</button>
         </div>
       </>}
     </form>

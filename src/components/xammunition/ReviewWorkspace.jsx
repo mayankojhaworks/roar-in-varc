@@ -282,9 +282,10 @@ export default function ReviewWorkspace({ session, questions, label, onBack, sto
           <fieldset>
             <legend>Choose an answer</legend>
             {question.options.map((option, i) => <label key={letters[i]} className="xam-review-option">
+              <strong className="xam-option-key">{letters[i]}.</strong>
               <input type="radio" name="xam-retry-answer" checked={retry.answer === letters[i]}
                 onChange={() => setRetry({ ...retry, answer: letters[i] })} />
-              <span><strong>{letters[i]}. </strong>{option[0]}
+              <span>{option[0]}
                 {option.slice(1).map((line, index) => <span className="xam-dm-line" key={index}>{line}</span>)}
               </span>
             </label>)}

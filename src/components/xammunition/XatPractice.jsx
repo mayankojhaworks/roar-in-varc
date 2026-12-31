@@ -183,8 +183,9 @@ function Exam({ run, questions, seconds, storageError, completionError, store, p
             <legend className="xam-dm-sr">Answer options</legend>
             {question.options.map((option, i) => (
               <label key={letters[i]} className="xam-dm-option">
+                <strong className="xam-option-key">{letters[i]}.</strong>
                 <input type="radio" name="xam-dm-answer" checked={choice === letters[i]} disabled={completionError || checked} onChange={() => onChoose(question.id, letters[i])} />
-                <span>{letters[i]}. {option[0]}{option.slice(1).map((line, j) => <span className="xam-dm-line" key={j}>{line}</span>)}</span>
+                <span>{option[0]}{option.slice(1).map((line, j) => <span className="xam-dm-line" key={j}>{line}</span>)}</span>
               </label>
             ))}
           </fieldset>
