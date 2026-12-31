@@ -6,6 +6,7 @@ import { estimateSectionPercentile } from './benchmarks'
 import PercentileMetric from './PercentileMetric'
 import { papers } from './questionBank'
 import { fullPaperIdentity } from './fullPaper'
+import { openSessionPdf, sessionPdfRows } from './sessionPdf'
 import { buildAttemptIndex, clock, firstReveal, originalAnswer, outcomeFor, outcomes } from './reviewData'
 
 const letters = 'ABCDE'
@@ -79,6 +80,8 @@ export default function ReviewWorkspace({ session, questions, label, onBack, sto
   const [retry, setRetry] = useState(null)
   const [notice, setNotice] = useState('')
   const [showCharts, setShowCharts] = useState(false)
+  const [pdfOpen, setPdfOpen] = useState(false)
+  const [pdfNotice, setPdfNotice] = useState('')
   const questionFocus = useRef(null)
   const analysisFocus = useRef(null)
   const chartsFocus = useRef(null)
@@ -95,6 +98,7 @@ export default function ReviewWorkspace({ session, questions, label, onBack, sto
     [reveal, store.exams, store.reviews])
   const totals = session.correct + session.wrong + session.skipped
   const attempted = session.correct + session.wrong
+  const pdfRows = pdfOpen ? sessionPdfRows(session, questions) : null
   const fullPaper = fullPaperIdentity(session, questions, papers)
   const percentile = fullPaper && session.attemptMode !== 'practice'
     ? estimateSectionPercentile(fullPaper.year, fullPaper.section, session.score)
@@ -212,8 +216,24 @@ export default function ReviewWorkspace({ session, questions, label, onBack, sto
       <div><dt>Skipped</dt><dd>{session.skipped}</dd></div>
       </dl>
       <div className="xam-review-controls">
+        <button type="button" className="xam-view-analysis" aria-expanded={pdfOpen} aria-controls="xam-pdf-options" onClick={() => { setPdfOpen(!pdfOpen); setPdfNotice('') }}>Download Test PDF</button>
         <button type="button" onClick={openCharts}>View session charts</button>
       </div>
+      {pdfOpen && <div id="xam-pdf-options" className="xam-pdf-options" role="group" aria-label="PDF export options">
+        {!pdfRows ? <p className="xam-meta">PDF unavailable: the original session question list is incomplete.</p> : <>
+          {[
+            ['paper', 'Question Paper', 'Questions only'],
+            ['solutions', 'Question Paper with Solutions', 'Questions, answer key and detailed solutions'],
+            ['revision', 'Revision PDF', 'Incorrect, skipped and marked-for-review questions'],
+          ].map(([id, title, description]) => <button key={id} type="button"
+            disabled={id === 'revision' && !pdfRows.some(row => row.revision)}
+            onClick={() => setPdfNotice(openSessionPdf(session, questions, id, label))}>
+            <strong>{title}</strong><small>{description}</small>
+          </button>)}
+          <p className="xam-meta">All PDFs include your original marked answers on the final page. Save from the print preview.</p>
+        </>}
+        {pdfNotice && <p role="status">{pdfNotice}</p>}
+      </div>}
     </section>}
     <div className="xam-review-controls">
       <label>Question filter <select value={filter} disabled={Boolean(retry)} onChange={(event) => changeFilter(event.target.value)}>
