@@ -124,3 +124,8 @@
 .xam-reason-dialog textarea { width: 100%; box-sizing: border-box; min-height: 100px; resize: vertical; font: inherit; color: inherit; background: transparent; }
 .xam-practice-feedback { padding: 12px; margin-top: 14px; border: 1px solid currentColor; border-radius: 10px; }
 
+
+.xam-pdf-options { display:grid; gap:8px; padding:12px; border:1px solid var(--xam-line, #d6dfd5); border-radius:10px; margin:8px 0; }
+.xam-pdf-options button { display:grid; text-align:left; gap:4px; white-space:normal; }
+.xam-pdf-options small { font-size:.8rem; font-weight:400; }
+.xam-pdf-options p { margin:4px 0 0; }
