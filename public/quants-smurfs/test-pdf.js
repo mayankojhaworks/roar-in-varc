@@ -63,6 +63,16 @@
     }
     return escape(q.correct_answer);
   }
+  function markedAnswers(record) {
+    return '<section class="marked-answers"><h2>Your marked answers</h2><p class="paper-note">Original session responses in question order. Later reattempts are not included.</p><div class="marked-grid">'+
+      getRows(record).map(({item,q,number})=>{
+        const response = item.response;
+        const marked = response === undefined || response === null || String(response).trim() === '' ? 'Not marked' :
+          q.question_type === 'MCQ' ? optionLabel(q,response) : String(response);
+        const draft = marked !== 'Not marked' && item.correct === undefined && !item.skipped ? ' (draft)' : '';
+        return '<div><strong>Q'+number+'</strong><span>'+escape(marked+draft)+'</span></div>';
+      }).join('')+'</div></section>';
+  }
   function documentHTML(record, mode) {
     const rows = rowsFor(record, mode);
     if (!rows?.length) return null;
@@ -83,7 +93,7 @@
       '<main id="main" class="paper"><header class="paper-header"><div class="brand">ROAR IN VARC <span>·</span> QUANT SMURFS</div>'+
       '<h1>'+escape(title)+'</h1><p>'+escape(exam)+' · '+reportName(record)+' · '+escape(questionCount)+'</p><p class="date">Session completed: '+summary+'</p></header>'+
       (mode==='revision' ? '<p class="paper-note">Incorrect, unanswered, skipped or marked-for-review questions from this session. Original session numbering is retained. Answers and solutions follow the question paper.</p>' : '')+
-      '<section class="questions-section">'+rows.map(question).join('')+'</section>'+solutions+
+      '<section class="questions-section">'+rows.map(question).join('')+'</section>'+solutions+markedAnswers(record)+
       '</main></body></html>';
   }
   function openPreview(record, mode) {
